@@ -20,7 +20,6 @@
 
 const fs = require('fs');
 const path = require('path');
-const readline = require('readline');
 const { chromium } = require('playwright');
 
 const ROOT = path.join(__dirname, '..');
@@ -70,11 +69,28 @@ async function login() {
   const page = await ctx.newPage();
   await page.goto('https://www.facebook.com/', { waitUntil: 'domcontentloaded' });
   console.log('\nLog in to Facebook in the opened window (complete any 2FA).');
-  console.log('When you see your News Feed, come back here and press Enter.');
-  await new Promise(res => { const rl = readline.createInterface({ input: process.stdin, output: process.stdout }); rl.question('', () => { rl.close(); res(); }); });
-  await ctx.storageState({ path: SESSION_FILE });
-  await browser.close();
-  console.log('Session saved to', SESSION_FILE);
+  console.log('Session saves automatically once login is detected — you can just watch it close.');
+
+  // c_user cookie is set by Facebook only after a successful login;
+  // check both the cookie jar and the page's document.cookie
+  for (let i = 0; i < 120; i++) {          // up to 10 minutes
+    let loggedIn = false;
+    const cookies = await ctx.cookies().catch(() => []);
+    if (cookies.some(c => c.name === 'c_user' && /facebook/.test(c.domain))) loggedIn = true;
+    if (!loggedIn) {
+      const dc = await page.evaluate(() => document.cookie).catch(() => '');
+      if (/\bc_user=/.test(dc)) loggedIn = true;
+    }
+    if (loggedIn) {
+      await ctx.storageState({ path: SESSION_FILE });
+      await browser.close();
+      console.log('Logged in — session saved to', SESSION_FILE);
+      return;
+    }
+    if (!browser.isConnected()) { console.log('Browser closed before login was detected.'); return; }
+    await sleep(3000);
+  }
+  console.log('Timed out waiting for login.');
 }
 
 async function dump(page, tag) {
@@ -88,55 +104,59 @@ async function dump(page, tag) {
 // ── Business Suite composer ──
 async function createPost(page, post) {
   await page.goto(COMPOSER, { waitUntil: 'domcontentloaded', timeout: 60000 });
-  await sleep(4000);
+  await sleep(5000);
 
   if (/login|checkpoint/i.test(page.url()) || await page.locator('input[name="email"]').count()) {
     throw new Error('Session expired — re-run with --login');
   }
 
-  // open the composer dialog if it didn't open automatically
-  const dialog = page.getByRole('dialog').last();
-  const createBtn = page.getByRole('button', { name: /create post/i }).first();
-  if (!(await dialog.isVisible().catch(() => false)) && await createBtn.count()) {
-    await createBtn.click();
-    await sleep(3000);
+  // dismiss the "Want to create an ad post?" nux and similar popups
+  for (const sel of ['[aria-label="Close"]', 'div[role="button"]:has-text("Not now")', 'div[role="button"]:has-text("×")']) {
+    const el = page.locator(sel).first();
+    if (await el.count()) await el.click().catch(() => {});
   }
+  await sleep(800);
 
-  // ── Post to: select all pages ──
-  const selectAll = page.getByRole('checkbox', { name: /select all/i }).first();
-  if (await selectAll.count() && !(await selectAll.isChecked().catch(() => true))) {
-    await selectAll.check().catch(() => selectAll.click());
-    await sleep(500);
-  } else if (!(await selectAll.count())) {
-    // no "select all" — check every unchecked checkbox in the Post to panel
-    const boxes = page.locator('[role="dialog"] [role="checkbox"], [role="dialog"] input[type="checkbox"]');
-    const n = await boxes.count();
+  // ── Post to: open the page selector and tick every page ──
+  const postTo = page.locator('div[role="combobox"][tabindex="0"]').first();
+  if (await postTo.count()) {
+    await postTo.click().catch(() => {});
+    await sleep(1500);
+    const options = page.locator('[role="listbox"] [role="option"], [role="listbox"] [role="checkbox"]');
+    const n = await options.count();
     for (let i = 0; i < n; i++) {
-      const b = boxes.nth(i);
-      if (!(await b.isChecked().catch(() => true))) await b.check().catch(() => b.click().catch(() => {}));
+      const o = options.nth(i);
+      const checked = (await o.getAttribute('aria-checked')) === 'true' || await o.locator('input[type="checkbox"]:checked').count();
+      if (!checked) await o.click().catch(() => {});
+      await sleep(250);
     }
-    await sleep(500);
+    await page.keyboard.press('Escape').catch(() => {});
+    await page.locator('h3:has-text("Text"), div:has-text("Post details")').first().click({ position: { x: 5, y: 5 } }).catch(() => {});
+    await sleep(800);
   }
 
-  // ── write the message ──
-  const editor = page.locator('[role="dialog"] [contenteditable="true"]').first();
+  // ── write the message (the editor is a contenteditable div on the page) ──
+  const editor = page.locator('[contenteditable="true"][aria-label*="dialogue box"], [contenteditable="true"].notranslate').first();
   if (!(await editor.count())) throw new Error('Composer text box not found');
   await editor.click();
-  // paste multi-line text via clipboard for reliability
   await page.evaluate(t => navigator.clipboard.writeText(t), post.text).catch(() => {});
-  await page.keyboard.press('ControlOrMeta+v').catch(async () => {
-    await editor.fill('').catch(() => {});
-    await page.keyboard.insertText(post.text);
-  });
-  await sleep(2500); // let the link preview card render
+  await page.keyboard.press('ControlOrMeta+v');
+  await sleep(3000); // let the link preview card render
 
-  // ── publish ──
-  const shareBtn = page.getByRole('button', { name: /^(share now|share|publish)$/i }).first()
-    .or(page.locator('[role="dialog"] [role="button"]:has-text("Share now")').first())
-    .or(page.locator('[role="dialog"] [role="button"]:has-text("Publish")').first());
-  if (!(await shareBtn.count())) throw new Error('Share button not found');
-  await shareBtn.first().click();
-  await sleep(5000);
+  // ── publish (disabled until text exists; it is a div[role=button]) ──
+  const publish = page.locator('div[role="button"]:has-text("Publish")').last();
+  if (!(await publish.count())) throw new Error('Publish button not found');
+  for (let i = 0; i < 20; i++) {                       // wait for it to enable
+    if ((await publish.getAttribute('aria-disabled')) !== 'true') break;
+    await sleep(1000);
+  }
+  await publish.click();
+  await sleep(6000);
+
+  // confirm: editor cleared or composer closed
+  const ed = page.locator('[contenteditable="true"][aria-label*="dialogue box"]').first();
+  const remaining = await ed.count() ? (await ed.innerText().catch(() => '')) : '';
+  if (remaining.trim().length > 10) throw new Error('Publish did not confirm — text still in composer');
 }
 
 async function main() {
