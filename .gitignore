@@ -14,3 +14,4 @@ remove-styles.ps1
 # Local secrets & state
 .env
 fb-posted.json
+fb-browser-session.json
