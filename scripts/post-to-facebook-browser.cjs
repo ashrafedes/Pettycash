@@ -28,6 +28,18 @@ const STATE_FILE = path.join(ROOT, 'fb-posted.json');
 const LOG_DIR = path.join(ROOT, 'logs');
 const SITE = 'https://pettycash.site';
 const COMPOSER = 'https://business.facebook.com/latest/composer';
+const BUSINESS_ID = '1574623099304069';
+
+// Facebook pages to post to (Business Suite asset IDs).
+// The other 7 managed pages are pending business approval — add their
+// asset IDs here once they appear under Settings > Pages.
+const PAGES = [
+  { id: '204200590285980', name: 'قناة مصرتيوب' },
+  { id: '1102470273174321', name: 'Pharmacies' },
+  { id: '1471446543133662', name: 'ماجستير ادارة الاعمال جامعة هيريوت وات' },
+  { id: '286109428204168', name: 'مشتريات اونلاين' },
+  { id: '221107428245505', name: 'H2o STORE' },
+];
 
 const args = process.argv.slice(2);
 const flag = n => args.includes('--' + n);
@@ -93,6 +105,8 @@ async function login() {
   console.log('Timed out waiting for login.');
 }
 
+const p_text = page => page.innerText('body').catch(() => '');
+
 async function dump(page, tag) {
   fs.mkdirSync(LOG_DIR, { recursive: true });
   const stamp = `${tag}-${Date.now()}`;
@@ -102,8 +116,8 @@ async function dump(page, tag) {
 }
 
 // ── Business Suite composer ──
-async function createPost(page, post) {
-  await page.goto(COMPOSER, { waitUntil: 'domcontentloaded', timeout: 60000 });
+async function createPost(page, post, assetId) {
+  await page.goto(`${COMPOSER}?business_id=${BUSINESS_ID}&asset_id=${assetId}`, { waitUntil: 'domcontentloaded', timeout: 60000 });
   await sleep(5000);
 
   if (/login|checkpoint/i.test(page.url()) || await page.locator('input[name="email"]').count()) {
@@ -117,23 +131,11 @@ async function createPost(page, post) {
   }
   await sleep(800);
 
-  // ── Post to: open the page selector and tick every page ──
+  // ── verify the Post-to selector shows the page we targeted ──
   const postTo = page.locator('div[role="combobox"][tabindex="0"]').first();
-  if (await postTo.count()) {
-    await postTo.click().catch(() => {});
-    await sleep(1500);
-    const options = page.locator('[role="listbox"] [role="option"], [role="listbox"] [role="checkbox"]');
-    const n = await options.count();
-    for (let i = 0; i < n; i++) {
-      const o = options.nth(i);
-      const checked = (await o.getAttribute('aria-checked')) === 'true' || await o.locator('input[type="checkbox"]:checked').count();
-      if (!checked) await o.click().catch(() => {});
-      await sleep(250);
-    }
-    await page.keyboard.press('Escape').catch(() => {});
-    await page.locator('h3:has-text("Text"), div:has-text("Post details")').first().click({ position: { x: 5, y: 5 } }).catch(() => {});
-    await sleep(800);
-  }
+  if (!(await postTo.count())) throw new Error('Post-to selector not found');
+  const selText = await postTo.innerText().catch(() => '');
+  if (!selText.trim()) throw new Error('Post-to is empty (asset not in business?)');
 
   // ── write the message (the editor is a contenteditable div on the page) ──
   const editor = page.locator('[contenteditable="true"][aria-label*="dialogue box"], [contenteditable="true"].notranslate').first();
@@ -151,12 +153,22 @@ async function createPost(page, post) {
     await sleep(1000);
   }
   await publish.click();
-  await sleep(6000);
+  await sleep(3000);
+  // a confirmation dialog may appear ("Publish now?" / "Are you sure?")
+  const confirm = page.locator('div[role="dialog"] div[role="button"]:has-text("Publish"), div[role="dialog"] div[role="button"]:has-text("Confirm"), div[role="dialog"] div[role="button"]:has-text("OK")').last();
+  if (await confirm.count()) { await confirm.click().catch(() => {}); }
+  if (HEADED) { await dump(page, 'post-publish'); }
 
-  // confirm: editor cleared or composer closed
-  const ed = page.locator('[contenteditable="true"][aria-label*="dialogue box"]').first();
-  const remaining = await ed.count() ? (await ed.innerText().catch(() => '')) : '';
-  if (remaining.trim().length > 10) throw new Error('Publish did not confirm — text still in composer');
+  // success signals: "Publishing your post" overlay, a publish toast,
+  // or navigation away from the composer — FB completes async server-side.
+  for (let i = 0; i < 30; i++) {
+    if (!/composer/.test(page.url())) return;                       // navigated to posts list
+    const body = await p_text(page);
+    if (/Publishing your post|may take a few minutes to publish|post (was|has been) published|Post published/i.test(body)) return;
+    if (/couldn.t be published|something went wrong|couldn.t post/i.test(body)) throw new Error('Facebook reported a publish error');
+    await sleep(2000);
+  }
+  throw new Error('Publish did not confirm — no success signal seen');
 }
 
 async function main() {
@@ -165,14 +177,21 @@ async function main() {
   const articles = loadArticles();
   const state = loadState();
   const sorted = [...articles].sort((a, b) => (b.date || '').localeCompare(a.date || ''));
-  const pending = sorted.filter(a => !(state[a.slug] && state[a.slug].browser));
 
-  console.log(`Articles: ${articles.length} | pending: ${pending.length} | lang=${LANG}`);
-  if (!pending.length) { console.log('All articles already posted.'); return; }
+  // work list: newest articles first, each article to every pending page
+  const queue = [];
+  for (const art of sorted) {
+    for (const pg of PAGES) {
+      if (state[art.slug] && state[art.slug][pg.id]) continue;
+      queue.push({ art, pg });
+    }
+  }
 
-  const queue = pending.slice(0, MAX === Infinity ? pending.length : MAX);
+  console.log(`Articles: ${articles.length} | pages: ${PAGES.length} | pending posts: ${queue.length} | lang=${LANG}`);
+  if (!queue.length) { console.log('All articles already posted to all pages.'); return; }
+
   if (DRY) {
-    queue.forEach(a => { const p = buildPost(a, LANG); console.log(`[DRY] ${a.slug}\n${p.text.split('\n').slice(0, 4).join('\n')}\n`); });
+    queue.slice(0, 10).forEach(({ art, pg }) => { const p = buildPost(art, LANG); console.log(`[DRY] ${pg.name} <- ${art.slug}\n${p.text.split('\n').slice(0, 4).join('\n')}\n`); });
     return;
   }
   if (!fs.existsSync(SESSION_FILE)) { console.error('No saved session — run: node scripts/post-to-facebook-browser.cjs --login'); process.exit(1); }
@@ -187,25 +206,25 @@ async function main() {
   const page = await ctx.newPage();
 
   let done = 0, failed = 0;
-  for (const art of queue) {
+  for (const { art, pg } of queue) {
+    if (done >= MAX) break;
     const post = buildPost(art, LANG);
     try {
-      await createPost(page, post);
-      (state[art.slug] = state[art.slug] || {}).browser = new Date().toISOString();
+      await createPost(page, post, pg.id);
+      (state[art.slug] = state[art.slug] || {})[pg.id] = new Date().toISOString();
       saveState(state);
       done++;
-      console.log(`[OK ${done}] ${art.slug}`);
+      console.log(`[OK ${done}] ${pg.name} <- ${art.slug}`);
     } catch (e) {
       failed++;
-      console.error(`[FAIL] ${art.slug}: ${e.message}`);
+      console.error(`[FAIL] ${pg.name} <- ${art.slug}: ${e.message}`);
       await dump(page, 'fb-fail');
       if (/session expired/i.test(e.message)) break;
     }
-    if (done >= MAX) break;
     await sleep(DELAY_MS);
   }
   await browser.close();
-  console.log(`Done. posted=${done} failed=${failed}`);
+  console.log(`Done. posted=${done} failed=${failed} remaining=${queue.length - done - failed}`);
 }
 
 main().catch(e => { console.error('Fatal:', e.message); process.exit(1); });
