@@ -59,13 +59,14 @@ async function generate() {
   const { articles } = await import(pathToFileURL(articlesPath).href);
   console.log(`Found ${articles.length} articles`);
 
+  const published = articles.filter(a => a && a.slug && a.published !== false);
   const staticEntries = STATIC_PAGES.map(p => urlEntry(p)).join('\n');
-  const articleEntries = articles.flatMap(a => [articleEntry(a, 'en'), articleEntry(a, 'ar')]).join('\n');
+  const articleEntries = published.flatMap(a => [articleEntry(a, 'en'), articleEntry(a, 'ar')]).join('\n');
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${staticEntries}\n${articleEntries}\n</urlset>\n`;
 
   fs.writeFileSync(OUTPUT_PATH, xml, 'utf8');
-  console.log(`sitemap.xml written with ${STATIC_PAGES.length + articles.length * 2} URLs`);
+  console.log(`sitemap.xml written with ${STATIC_PAGES.length + published.length * 2} URLs`);
 }
 
 generate().catch(err => {

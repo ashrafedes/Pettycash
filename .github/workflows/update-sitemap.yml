@@ -19,8 +19,10 @@ jobs:
           node-version: 20
       - name: Update sitemap
         run: node update-sitemap.js
+      - name: Generate static article pages
+        run: node generate-articles.cjs
       - name: Commit and push changes
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: 'Auto-update sitemap.xml'
-          file_pattern: 'sitemap.xml'
+          commit_message: 'Auto-update sitemap.xml and article pages'
+          file_pattern: 'sitemap.xml en/articles/*.html ar/articles/*.html'

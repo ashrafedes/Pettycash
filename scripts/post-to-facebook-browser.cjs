@@ -1,21 +1,22 @@
 #!/usr/bin/env node
 /**
- * Post blog articles to Facebook pages via browser automation
- * (Meta Business Suite composer — no Graph API token needed).
+ * Post blog articles to Facebook pages via browser automation —
+ * posts directly on each page (facebook.com), no Business Suite.
  *
- * One "Create post" publishes to ALL selected pages at once.
+ * Flow per page: open page -> "Switch Now" (act as the page) ->
+ * "What's on your mind?" -> paste text -> Next -> Post.
  *
  * FIRST TIME — save your Facebook session:
  *   node scripts/post-to-facebook-browser.cjs --login
- *   (a browser opens -> log in to facebook.com -> press Enter here)
+ *   (a browser opens -> log in -> session saves automatically on detection)
  *
  * Then:
  *   node scripts/post-to-facebook-browser.cjs --dry        # preview
- *   node scripts/post-to-facebook-browser.cjs --max=10     # post 10 articles
+ *   node scripts/post-to-facebook-browser.cjs --max=10     # post 10
  *   node scripts/post-to-facebook-browser.cjs --lang=ar    # Arabic versions
  *   node scripts/post-to-facebook-browser.cjs --headed     # watch it work
  *
- * State is kept in fb-posted.json — re-runs only post NEW articles.
+ * State is kept in fb-posted.json — re-runs only post what's missing.
  */
 
 const fs = require('fs');
@@ -27,18 +28,21 @@ const SESSION_FILE = path.join(ROOT, 'fb-browser-session.json');
 const STATE_FILE = path.join(ROOT, 'fb-posted.json');
 const LOG_DIR = path.join(ROOT, 'logs');
 const SITE = 'https://pettycash.site';
-const COMPOSER = 'https://business.facebook.com/latest/composer';
-const BUSINESS_ID = '1574623099304069';
 
-// Facebook pages to post to (Business Suite asset IDs).
-// The other 7 managed pages are pending business approval — add their
-// asset IDs here once they appear under Settings > Pages.
+// All 12 pages you manage (facebook.com URLs)
 const PAGES = [
-  { id: '204200590285980', name: 'قناة مصرتيوب' },
-  { id: '1102470273174321', name: 'Pharmacies' },
-  { id: '1471446543133662', name: 'ماجستير ادارة الاعمال جامعة هيريوت وات' },
-  { id: '286109428204168', name: 'مشتريات اونلاين' },
-  { id: '221107428245505', name: 'H2o STORE' },
+  { id: 'masrtube', name: 'قناة مصرتيوب', url: 'https://www.facebook.com/profile.php?id=100063949755538' },
+  { id: 'akbarbaladnamasr', name: 'اخبار بلدنا مصر', url: 'https://www.facebook.com/akbarbaladnamasr' },
+  { id: 'schoolonline', name: 'القناة التعليمية للمتفوقين', url: 'https://www.facebook.com/schoolonline.eg' },
+  { id: 'mcent1channel', name: 'قناة نص مشكل', url: 'https://www.facebook.com/mcent1channel' },
+  { id: 'onlineschool', name: 'تعليم الابتدائى المتوسط الثانوى السعودية', url: 'https://www.facebook.com/onlineschool.sa' },
+  { id: 'na3mal', name: 'هيا نعمل', url: 'https://www.facebook.com/na3mal' },
+  { id: 'fivestarsmart', name: 'مشتريات اونلاين', url: 'https://www.facebook.com/fivestarsmart' },
+  { id: 'h2ostore', name: 'H2o STORE', url: 'https://www.facebook.com/marwan2ldesoky' },
+  { id: 'camerasegypt', name: 'كاميرات المراقبة فى مصر', url: 'https://www.facebook.com/profile.php?id=61584450954608' },
+  { id: 'masrpharm', name: 'Pharmacies', url: 'https://www.facebook.com/masrpharm' },
+  { id: 'housecleaning', name: 'شركات صيانة المنازل', url: 'https://www.facebook.com/Housescleanereg' },
+  { id: 'ebsmba', name: 'ماجستير ادارة الاعمال هيريوت وات', url: 'https://www.facebook.com/EBS.MBA.Arabic' },
 ];
 
 const args = process.argv.slice(2);
@@ -50,11 +54,12 @@ const LOGIN = flag('login');
 const HEADED = flag('headed');
 const MAX = parseInt(opt('max', '0'), 10) || Infinity;
 const LANG = opt('lang', 'en');
-const DELAY_MS = parseInt(opt('delay', '20000'), 10);
+const DELAY_MS = parseInt(opt('delay', '25000'), 10);
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const loadState = () => fs.existsSync(STATE_FILE) ? JSON.parse(fs.readFileSync(STATE_FILE, 'utf8')) : {};
 const saveState = s => fs.writeFileSync(STATE_FILE, JSON.stringify(s, null, 2));
+const p_text = page => page.innerText('body').catch(() => '');
 
 function loadArticles() {
   const src = fs.readFileSync(path.join(ROOT, 'js', 'articles-data.js'), 'utf8');
@@ -81,10 +86,8 @@ async function login() {
   const page = await ctx.newPage();
   await page.goto('https://www.facebook.com/', { waitUntil: 'domcontentloaded' });
   console.log('\nLog in to Facebook in the opened window (complete any 2FA).');
-  console.log('Session saves automatically once login is detected — you can just watch it close.');
+  console.log('Session saves automatically once login is detected.');
 
-  // c_user cookie is set by Facebook only after a successful login;
-  // check both the cookie jar and the page's document.cookie
   for (let i = 0; i < 120; i++) {          // up to 10 minutes
     let loggedIn = false;
     const cookies = await ctx.cookies().catch(() => []);
@@ -105,8 +108,6 @@ async function login() {
   console.log('Timed out waiting for login.');
 }
 
-const p_text = page => page.innerText('body').catch(() => '');
-
 async function dump(page, tag) {
   fs.mkdirSync(LOG_DIR, { recursive: true });
   const stamp = `${tag}-${Date.now()}`;
@@ -115,60 +116,55 @@ async function dump(page, tag) {
   console.log(`  debug dump: logs/${stamp}.{png,html}`);
 }
 
-// ── Business Suite composer ──
-async function createPost(page, post, assetId) {
-  await page.goto(`${COMPOSER}?business_id=${BUSINESS_ID}&asset_id=${assetId}`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+// ── direct page posting (New Pages Experience) ──
+async function createPost(page, post, pg) {
+  await page.goto(pg.url, { waitUntil: 'domcontentloaded', timeout: 60000 });
   await sleep(5000);
 
   if (/login|checkpoint/i.test(page.url()) || await page.locator('input[name="email"]').count()) {
     throw new Error('Session expired — re-run with --login');
   }
 
-  // dismiss the "Want to create an ad post?" nux and similar popups
-  for (const sel of ['[aria-label="Close"]', 'div[role="button"]:has-text("Not now")', 'div[role="button"]:has-text("×")']) {
-    const el = page.locator(sel).first();
-    if (await el.count()) await el.click().catch(() => {});
-  }
-  await sleep(800);
+  // act as the page if a switch is offered (only needed on first page per run)
+  const sw = page.locator('[aria-label="Switch Now"]').first();
+  if (await sw.count()) { await sw.click(); await sleep(3500); }
 
-  // ── verify the Post-to selector shows the page we targeted ──
-  const postTo = page.locator('div[role="combobox"][tabindex="0"]').first();
-  if (!(await postTo.count())) throw new Error('Post-to selector not found');
-  const selText = await postTo.innerText().catch(() => '');
-  if (!selText.trim()) throw new Error('Post-to is empty (asset not in business?)');
+  // open the composer
+  const prompt = page.locator('[aria-label*="on your mind"], div[role=button]:has-text("What\'s on your mind")').first();
+  if (!(await prompt.count())) throw new Error('Composer prompt not found (not acting as page?)');
+  await prompt.click();
+  await sleep(3000);
 
-  // ── write the message (the editor is a contenteditable div on the page) ──
-  const editor = page.locator('[contenteditable="true"][aria-label*="dialogue box"], [contenteditable="true"].notranslate').first();
-  if (!(await editor.count())) throw new Error('Composer text box not found');
-  await editor.click();
+  // write the message
+  const ed = page.locator('[role=dialog] [contenteditable=true]').first();
+  if (!(await ed.count())) throw new Error('Dialog editor not found');
+  await ed.click();
   await page.evaluate(t => navigator.clipboard.writeText(t), post.text).catch(() => {});
   await page.keyboard.press('ControlOrMeta+v');
-  await sleep(3000); // let the link preview card render
+  await sleep(3000); // link preview renders
 
-  // ── publish (disabled until text exists; it is a div[role=button]) ──
-  const publish = page.locator('div[role="button"]:has-text("Publish")').last();
-  if (!(await publish.count())) throw new Error('Publish button not found');
-  for (let i = 0; i < 20; i++) {                       // wait for it to enable
-    if ((await publish.getAttribute('aria-disabled')) !== 'true') break;
-    await sleep(1000);
+  // Next -> Post
+  for (const label of ['Next', 'Post', 'Share', 'Publish']) {
+    const btn = page.locator(`[role=dialog] div[role=button]:has-text("${label}")`).last();
+    if (await btn.count()) {
+      for (let i = 0; i < 20; i++) {
+        if ((await btn.getAttribute('aria-disabled')) !== 'true') break;
+        await sleep(1000);
+      }
+      await btn.click().catch(() => {});
+      await sleep(2500);
+    }
   }
-  await publish.click();
-  await sleep(3000);
-  // a confirmation dialog may appear ("Publish now?" / "Are you sure?")
-  const confirm = page.locator('div[role="dialog"] div[role="button"]:has-text("Publish"), div[role="dialog"] div[role="button"]:has-text("Confirm"), div[role="dialog"] div[role="button"]:has-text("OK")').last();
-  if (await confirm.count()) { await confirm.click().catch(() => {}); }
-  if (HEADED) { await dump(page, 'post-publish'); }
 
-  // success signals: "Publishing your post" overlay, a publish toast,
-  // or navigation away from the composer — FB completes async server-side.
-  for (let i = 0; i < 30; i++) {
-    if (!/composer/.test(page.url())) return;                       // navigated to posts list
+  // success: dialog closed or a success toast appears
+  for (let i = 0; i < 20; i++) {
+    const dialogOpen = await page.locator('[role=dialog] [contenteditable=true]').count();
+    if (!dialogOpen) return;
     const body = await p_text(page);
-    if (/Publishing your post|may take a few minutes to publish|post (was|has been) published|Post published/i.test(body)) return;
-    if (/couldn.t be published|something went wrong|couldn.t post/i.test(body)) throw new Error('Facebook reported a publish error');
-    await sleep(2000);
+    if (/post is now published|was published|post is shared|Your post is now/i.test(body)) return;
+    await sleep(1500);
   }
-  throw new Error('Publish did not confirm — no success signal seen');
+  throw new Error('Post did not confirm — dialog still open');
 }
 
 async function main() {
@@ -178,14 +174,10 @@ async function main() {
   const state = loadState();
   const sorted = [...articles].sort((a, b) => (b.date || '').localeCompare(a.date || ''));
 
-  // work list: newest articles first, each article to every pending page
   const queue = [];
-  for (const art of sorted) {
-    for (const pg of PAGES) {
-      if (state[art.slug] && state[art.slug][pg.id]) continue;
-      queue.push({ art, pg });
-    }
-  }
+  for (const art of sorted)
+    for (const pg of PAGES)
+      if (!(state[art.slug] && state[art.slug][pg.id])) queue.push({ art, pg });
 
   console.log(`Articles: ${articles.length} | pages: ${PAGES.length} | pending posts: ${queue.length} | lang=${LANG}`);
   if (!queue.length) { console.log('All articles already posted to all pages.'); return; }
@@ -210,7 +202,7 @@ async function main() {
     if (done >= MAX) break;
     const post = buildPost(art, LANG);
     try {
-      await createPost(page, post, pg.id);
+      await createPost(page, post, pg);
       (state[art.slug] = state[art.slug] || {})[pg.id] = new Date().toISOString();
       saveState(state);
       done++;
