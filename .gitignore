@@ -15,3 +15,4 @@ remove-styles.ps1
 .env
 fb-posted.json
 fb-browser-session.json
+logs/
