@@ -311,13 +311,6 @@ services:
       - type: redirect
         source: /tools/vat-calculator.html
         destination: /en/tools/vat-calculator.html
-      # Article URL rewrites — serve article.html at clean URL
-      - type: rewrite
-        source: /en/articles/*
-        destination: /en/article.html
-      - type: rewrite
-        source: /ar/articles/*
-        destination: /ar/article.html
     headers:
       # HTML pages — no cache
       - path: /*.html
