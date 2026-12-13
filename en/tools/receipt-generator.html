@@ -119,58 +119,109 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="alternate" hreflang="x-default" href="https://pettycash.site/">
 </head>
 <body class="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
-  <nav id="pctool-nav" data-base="../" class="bg-white/80 dark:bg-slate-900/80 backdrop-blur border-b border-slate-200 dark:border-slate-700 sticky top-0 z-50"></nav>
+  <nav id="pctool-nav" data-base="../" class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-100 shadow-sm">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex items-center justify-between h-16">
+          <a href="../" class="flex items-center gap-2 font-bold text-xl text-blue-600">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path></svg>
+            <span>Petty Cash</span>
+          </a>
+          <nav class="hidden md:flex items-center gap-1">
+            <a href="../" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">الرئيسية</a><a href="../features.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">المميزات</a><a href="../pricing.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">الأسعار</a><a href="../blog.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">المدونة</a><a href="../help.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">المساعدة</a><a href="../about.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">من نحن</a><a href="../contact.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">اتصل بنا</a>
+            <div class="relative">
+              <button id="pctool-tools-btn" class="flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
+                <span>الأدوات المجانية</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div id="pctool-tools-menu" class="hidden absolute top-full start-0 mt-1 w-auto bg-white border border-slate-200 rounded-lg shadow-lg p-1 z-50">
+                <a href="../tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات الأعمال</a><a href="../pdf-tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات PDF</a><a href="../templates/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">القوالب</a><a href="../industries/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">الصناعات</a><a href="../compare/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">المقارنة</a><a href="../ai/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مركز الذكاء الاصطناعي</a><a href="../tools/ai-presentation-generator.html" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مولد العروض التقديمية بالذكاء الاصطناعي</a>
+              </div>
+            </div>
+          </nav>
+          <div class="hidden md:flex items-center gap-2">
+            <a href="https://pattycashsystem.web.app/login" class="px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 rounded-lg transition-colors">تسجيل الدخول</a>
+            <a href="https://pattycashsystem.web.app/register" class="px-4 py-2 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors">ابدأ الآن</a>
+            <button id="pctool-theme" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300" aria-label="Toggle theme">🌙</button>
+            <label class="sr-only" for="pctool-lang-select">اللغة</label>
+            <select id="pctool-lang-select" class="text-xs font-semibold rounded-md border border-slate-200 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-100 px-2 py-1">
+              <option value="en">English</option>
+              <option value="ar" selected="">العربية</option>
+            </select>
+          </div>
+          <button id="pctool-mobile-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Toggle menu">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+      <div id="pctool-mobile-menu" class="hidden md:hidden border-t border-slate-100 bg-white px-4 py-4 space-y-1">
+        <a href="../" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">الرئيسية</a><a href="../features.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">المميزات</a><a href="../pricing.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">الأسعار</a><a href="../blog.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">المدونة</a><a href="../help.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">المساعدة</a><a href="../about.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">من نحن</a><a href="../contact.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">اتصل بنا</a>
+        <div class="px-3 py-2 text-sm font-semibold text-slate-900">الأدوات المجانية</div>
+        <a href="../tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات الأعمال</a><a href="../pdf-tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات PDF</a><a href="../templates/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">القوالب</a><a href="../industries/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">الصناعات</a><a href="../compare/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">المقارنة</a><a href="../ai/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مركز الذكاء الاصطناعي</a><a href="../tools/ai-presentation-generator.html" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مولد العروض التقديمية بالذكاء الاصطناعي</a>
+        <div class="pt-3 border-t border-slate-100 flex flex-col gap-2">
+          <a href="https://pattycashsystem.web.app/login" class="block text-center px-4 py-2.5 text-sm font-medium text-slate-700 border border-slate-200 rounded-lg">تسجيل الدخول</a>
+          <a href="https://pattycashsystem.web.app/register" class="block text-center px-4 py-2.5 text-sm font-semibold text-white bg-blue-600 rounded-lg">ابدأ الآن</a>
+          <button id="pctool-mobile-theme" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-center" aria-label="Toggle theme">🌙</button>
+          <div class="flex flex-col gap-1">
+            <label class="text-xs font-medium text-slate-500" for="pctool-mobile-lang">اللغة</label>
+            <select id="pctool-mobile-lang" class="w-full text-xs font-semibold rounded-md border border-slate-200 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-100 px-2 py-1">
+              <option value="en">English</option>
+              <option value="ar" selected="">العربية</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </nav>
 
   <main class="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 py-8 grid lg:grid-cols-12 gap-8">
     <!-- Form -->
     <section class="lg:col-span-5 space-y-6 no-print" aria-label="Receipt form">
       <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 p-6 animate-fade-in">
-        <h1 class="text-2xl font-extrabold mb-1" data-i18n="receipt.title">Receipt Generator</h1>
-        <p class="text-sm text-slate-500 dark:text-slate-400" data-i18n="receipt.metaDescription">Generate professional receipts.</p>
+        <h1 class="text-2xl font-extrabold mb-1" data-i18n="receipt.title">منشئ الإيصالات</h1>
+        <p class="text-sm text-slate-500 dark:text-slate-400" data-i18n="receipt.metaDescription">أنشئ إيصالات احترافية مع QR والمبلغ بالحروف وتصدير PDF أو PNG.</p>
       </div>
 
       <form id="receipt-form" class="space-y-6">
         <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 p-6 animate-fade-in">
-          <h2 class="text-lg font-bold mb-4" data-i18n="common.companyInfo">Company Information</h2>
+          <h2 class="text-lg font-bold mb-4" data-i18n="common.companyInfo">common.companyInfo</h2>
           <div class="grid sm:grid-cols-2 gap-4">
-            <div class="sm:col-span-2"><label class="block text-sm font-medium mb-1" data-i18n="common.companyLogo">Company Logo</label><input type="file" id="logo-input" accept="image/*" class="form-input text-sm file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:bg-blue-50 dark:file:bg-slate-700 file:text-blue-700 dark:file:text-blue-300"></div>
-            <div class="sm:col-span-2"><label class="block text-sm font-medium mb-1" data-i18n="invoice.companyName">Company Name</label><input required="" name="companyName" class="form-input"></div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="invoice.vatReg">VAT Registration Number</label><input name="companyVat" class="form-input"></div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="common.phone">Phone</label><input name="companyPhone" type="tel" class="form-input"></div>
-            <div class="sm:col-span-2"><label class="block text-sm font-medium mb-1" data-i18n="common.address">Address</label><input name="companyAddress" class="form-input"></div>
+            <div class="sm:col-span-2"><label class="block text-sm font-medium mb-1" data-i18n="common.companyLogo">شعار الشركة</label><input type="file" id="logo-input" accept="image/*" class="form-input text-sm file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:bg-blue-50 dark:file:bg-slate-700 file:text-blue-700 dark:file:text-blue-300"></div>
+            <div class="sm:col-span-2"><label class="block text-sm font-medium mb-1" data-i18n="invoice.companyName">اسم الشركة</label><input required="" name="companyName" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="invoice.vatReg">رقم التسجيل الضريبي</label><input name="companyVat" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="common.phone">الهاتف</label><input name="companyPhone" type="tel" class="form-input"></div>
+            <div class="sm:col-span-2"><label class="block text-sm font-medium mb-1" data-i18n="common.address">العنوان</label><input name="companyAddress" class="form-input"></div>
           </div>
         </div>
 
         <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 p-6 animate-fade-in">
-          <h2 class="text-lg font-bold mb-4" data-i18n="receipt.title">Receipt Details</h2>
+          <h2 class="text-lg font-bold mb-4" data-i18n="receipt.title">منشئ الإيصالات</h2>
           <div class="grid sm:grid-cols-2 gap-4">
-            <div><label class="block text-sm font-medium mb-1" data-i18n="receipt.receiptNumber">Receipt Number</label><input required="" name="receiptNumber" class="form-input"></div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="receipt.receiptDate">Receipt Date</label><input required="" name="receiptDate" type="date" class="form-input"></div>
-            <div class="sm:col-span-2"><label class="block text-sm font-medium mb-1" data-i18n="receipt.receivedFrom">Received From</label><input required="" name="receivedFrom" class="form-input"></div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="common.amount">Amount</label><input required="" name="amount" type="number" min="0" step="0.01" class="form-input"></div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="invoice.currency">Currency</label><select name="currency" class="form-input"><option value="SAR">SAR</option><option value="USD">USD</option><option value="EUR">EUR</option><option value="GBP">GBP</option></select></div>
-            <div class="sm:col-span-2"><label class="block text-sm font-medium mb-1" data-i18n="receipt.paymentMethod">Payment Method</label>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="receipt.receiptNumber">رقم الإيصال</label><input required="" name="receiptNumber" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="receipt.receiptDate">تاريخ الإيصال</label><input required="" name="receiptDate" type="date" class="form-input"></div>
+            <div class="sm:col-span-2"><label class="block text-sm font-medium mb-1" data-i18n="receipt.receivedFrom">المستلم من</label><input required="" name="receivedFrom" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="common.amount">المبلغ</label><input required="" name="amount" type="number" min="0" step="0.01" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="invoice.currency">العملة</label><select name="currency" class="form-input"><option value="SAR">SAR</option><option value="USD">USD</option><option value="EUR">EUR</option><option value="GBP">GBP</option></select></div>
+            <div class="sm:col-span-2"><label class="block text-sm font-medium mb-1" data-i18n="receipt.paymentMethod">طريقة الدفع</label>
               <div class="flex flex-wrap gap-3 mt-2">
-                <label class="inline-flex items-center gap-2"><input type="radio" name="paymentMethod" value="Cash" checked=""><span data-i18n="receipt.cash">Cash</span></label>
-                <label class="inline-flex items-center gap-2"><input type="radio" name="paymentMethod" value="Bank Transfer"><span data-i18n="receipt.bankTransfer">Bank Transfer</span></label>
-                <label class="inline-flex items-center gap-2"><input type="radio" name="paymentMethod" value="Card"><span data-i18n="receipt.card">Card</span></label>
-                <label class="inline-flex items-center gap-2"><input type="radio" name="paymentMethod" value="Cheque"><span data-i18n="receipt.cheque">Cheque</span></label>
+                <label class="inline-flex items-center gap-2"><input type="radio" name="paymentMethod" value="Cash" checked=""><span data-i18n="receipt.cash">نقداً</span></label>
+                <label class="inline-flex items-center gap-2"><input type="radio" name="paymentMethod" value="Bank Transfer"><span data-i18n="receipt.bankTransfer">تحويل بنكي</span></label>
+                <label class="inline-flex items-center gap-2"><input type="radio" name="paymentMethod" value="Card"><span data-i18n="receipt.card">بطاقة</span></label>
+                <label class="inline-flex items-center gap-2"><input type="radio" name="paymentMethod" value="Cheque"><span data-i18n="receipt.cheque">شيك</span></label>
               </div>
             </div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="receipt.referenceNumber">Reference Number</label><input name="referenceNumber" class="form-input"></div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="common.description">Description</label><input name="description" class="form-input"></div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="receipt.receivedBy">Received By</label><input name="receivedBy" class="form-input"></div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="receipt.approvedBy">Approved By</label><input name="approvedBy" class="form-input"></div>
-            <div class="sm:col-span-2"><label class="block text-sm font-medium mb-1" data-i18n="common.notes">Notes</label><textarea name="notes" rows="3" class="form-input"></textarea></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="receipt.referenceNumber">رقم المرجع</label><input name="referenceNumber" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="common.description">الوصف</label><input name="description" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="receipt.receivedBy">المستلم</label><input name="receivedBy" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="receipt.approvedBy">معتمد من</label><input name="approvedBy" class="form-input"></div>
+            <div class="sm:col-span-2"><label class="block text-sm font-medium mb-1" data-i18n="common.notes">ملاحظات</label><textarea name="notes" rows="3" class="form-input"></textarea></div>
           </div>
         </div>
       </form>
 
       <div class="flex flex-wrap gap-3">
-        <button type="button" id="btn-save" class="btn-secondary text-sm"><span data-i18n="common.save">Save</span></button>
-        <button type="button" id="btn-reset" class="btn-secondary text-sm"><span data-i18n="common.reset">Reset</span></button>
-        <button type="button" id="btn-copy" class="btn-secondary text-sm"><span data-i18n="common.copy">Copy</span></button>
-        <button type="button" id="btn-share" class="btn-secondary text-sm"><span data-i18n="common.share">Share</span></button>
+        <button type="button" id="btn-save" class="btn-secondary text-sm"><span data-i18n="common.save">حفظ</span></button>
+        <button type="button" id="btn-reset" class="btn-secondary text-sm"><span data-i18n="common.reset">إعادة تعيين</span></button>
+        <button type="button" id="btn-copy" class="btn-secondary text-sm"><span data-i18n="common.copy">نسخ</span></button>
+        <button type="button" id="btn-share" class="btn-secondary text-sm"><span data-i18n="common.share">مشاركة</span></button>
       </div>
     </section>
 
@@ -178,14 +229,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <section class="lg:col-span-7 flex flex-col gap-4" aria-label="Receipt preview">
       <div class="sticky top-20 space-y-4">
         <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 p-4 flex flex-wrap items-center gap-3 animate-fade-in">
-          <button type="button" id="btn-print" class="btn-secondary text-sm"><span data-i18n="common.print">Print</span></button>
-          <button type="button" id="btn-pdf" class="btn-primary text-sm"><span data-i18n="common.downloadPDF">Download PDF</span></button>
-          <button type="button" id="btn-png" class="btn-secondary text-sm"><span data-i18n="common.downloadPNG">Download PNG</span></button>
+          <button type="button" id="btn-print" class="btn-secondary text-sm"><span data-i18n="common.print">طباعة</span></button>
+          <button type="button" id="btn-pdf" class="btn-primary text-sm"><span data-i18n="common.downloadPDF">تحميل PDF</span></button>
+          <button type="button" id="btn-png" class="btn-secondary text-sm"><span data-i18n="common.downloadPNG">تحميل PNG</span></button>
         </div>
         <div class="text-center text-xs sm:text-sm text-blue-700 dark:text-blue-300 bg-blue-50 dark:bg-slate-800/60 border border-blue-100 dark:border-slate-700 rounded-xl p-3 animate-fade-in">
-          <span data-i18n-en="Go paperless! " data-i18n-ar="تخلص من الورق! "></span>
-          <a href="https://pattycashsystem.web.app" target="_blank" rel="noopener noreferrer" class="font-semibold underline hover:text-blue-900 dark:hover:text-blue-100" data-i18n-en="Try the Petty Cash System" data-i18n-ar="جرّب نظام Petty Cash">Try the Petty Cash System</a>
-          <span data-i18n-en=" to manage expenses and receipts." data-i18n-ar=" لإدارة المصروفات والإيصالات."></span>
+          <span data-i18n-en="Go paperless! " data-i18n-ar="تخلص من الورق! ">تخلص من الورق! </span>
+          <a href="https://pattycashsystem.web.app" target="_blank" rel="noopener noreferrer" class="font-semibold underline hover:text-blue-900 dark:hover:text-blue-100" data-i18n-en="Try the Petty Cash System" data-i18n-ar="جرّب نظام Petty Cash">جرّب نظام Petty Cash</a>
+          <span data-i18n-en=" to manage expenses and receipts." data-i18n-ar=" لإدارة المصروفات والإيصالات."> لإدارة المصروفات والإيصالات.</span>
         </div>
         <div id="preview-container" class="overflow-auto rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-200 dark:bg-slate-900 p-4">
           <div id="receipt-preview" class="paper" style="width:148mm; min-height:210mm; padding:15mm;">
@@ -195,32 +246,32 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
               <p class="text-sm text-slate-600" id="preview-company-details"></p>
             </div>
             <div class="text-center mb-6">
-              <h2 class="text-3xl font-extrabold tracking-wider text-blue-700" data-i18n-en="RECEIPT" data-i18n-ar="إيصال">RECEIPT</h2>
-              <p class="text-sm text-slate-500 mt-1" id="preview-receipt-number"></p>
+              <h2 class="text-3xl font-extrabold tracking-wider text-blue-700" data-i18n-en="RECEIPT" data-i18n-ar="إيصال">إيصال</h2>
+              <p class="text-sm text-slate-500 mt-1" id="preview-receipt-number">رقم الإيصال: </p>
             </div>
 
             <div class="space-y-3 text-sm mb-6">
-              <div class="flex justify-between border-b border-dashed border-slate-200 py-2"><span data-i18n-en="Receipt Date:" data-i18n-ar="تاريخ الإيصال:">Receipt Date:</span><span id="preview-date"></span></div>
-              <div class="flex justify-between border-b border-dashed border-slate-200 py-2"><span data-i18n-en="Received From:" data-i18n-ar="المستلم من:">Received From:</span><span id="preview-received-from"></span></div>
-              <div class="flex justify-between border-b border-dashed border-slate-200 py-2"><span data-i18n-en="Payment Method:" data-i18n-ar="طريقة الدفع:">Payment Method:</span><span id="preview-payment-method"></span></div>
-              <div class="flex justify-between border-b border-dashed border-slate-200 py-2"><span data-i18n-en="Reference:" data-i18n-ar="المرجع:">Reference:</span><span id="preview-reference"></span></div>
-              <div class="flex justify-between border-b border-dashed border-slate-200 py-2"><span data-i18n-en="Description:" data-i18n-ar="الوصف:">Description:</span><span id="preview-description"></span></div>
+              <div class="flex justify-between border-b border-dashed border-slate-200 py-2"><span data-i18n-en="Receipt Date:" data-i18n-ar="تاريخ الإيصال:">تاريخ الإيصال:</span><span id="preview-date">2026-11-28</span></div>
+              <div class="flex justify-between border-b border-dashed border-slate-200 py-2"><span data-i18n-en="Received From:" data-i18n-ar="المستلم من:">المستلم من:</span><span id="preview-received-from"></span></div>
+              <div class="flex justify-between border-b border-dashed border-slate-200 py-2"><span data-i18n-en="Payment Method:" data-i18n-ar="طريقة الدفع:">طريقة الدفع:</span><span id="preview-payment-method">نقداً</span></div>
+              <div class="flex justify-between border-b border-dashed border-slate-200 py-2"><span data-i18n-en="Reference:" data-i18n-ar="المرجع:">المرجع:</span><span id="preview-reference"></span></div>
+              <div class="flex justify-between border-b border-dashed border-slate-200 py-2"><span data-i18n-en="Description:" data-i18n-ar="الوصف:">الوصف:</span><span id="preview-description"></span></div>
             </div>
 
             <div class="bg-slate-50 rounded-xl p-4 text-center mb-6">
-              <p class="text-sm text-slate-500" data-i18n-en="Amount Received" data-i18n-ar="المبلغ المستلم">Amount Received</p>
-              <p id="preview-amount" class="text-3xl font-extrabold text-slate-900 my-1"></p>
-              <p id="preview-words" class="text-sm italic text-slate-600"></p>
+              <p class="text-sm text-slate-500" data-i18n-en="Amount Received" data-i18n-ar="المبلغ المستلم">المبلغ المستلم</p>
+              <p id="preview-amount" class="text-3xl font-extrabold text-slate-900 my-1">0.0 sar</p>
+              <p id="preview-words" class="text-sm italic text-slate-600">صفر</p>
             </div>
 
             <div class="grid grid-cols-2 gap-6 text-sm mb-6">
               <div>
-                <p class="font-semibold mb-1" data-i18n-en="Received By" data-i18n-ar="المستلم">Received By</p>
+                <p class="font-semibold mb-1" data-i18n-en="Received By" data-i18n-ar="المستلم">المستلم</p>
                 <p id="preview-received-by"></p>
                 <div class="h-16 border-b border-slate-300 mt-2"></div>
               </div>
               <div>
-                <p class="font-semibold mb-1" data-i18n-en="Approved By" data-i18n-ar="معتمد من">Approved By</p>
+                <p class="font-semibold mb-1" data-i18n-en="Approved By" data-i18n-ar="معتمد من">معتمد من</p>
                 <p id="preview-approved-by"></p>
                 <div class="h-16 border-b border-slate-300 mt-2"></div>
               </div>
@@ -228,8 +279,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
             <div class="flex justify-between items-end border-t border-slate-200 pt-4">
               <div>
-                <p class="font-semibold text-sm" data-i18n-en="Company Stamp" data-i18n-ar="ختم الشركة">Company Stamp</p>
-                <div class="w-24 h-24 rounded-full border-2 border-dashed border-slate-300 mt-2 flex items-center justify-center text-slate-400 text-xs text-center" data-i18n-en="Stamp" data-i18n-ar="ختم">Stamp</div>
+                <p class="font-semibold text-sm" data-i18n-en="Company Stamp" data-i18n-ar="ختم الشركة">ختم الشركة</p>
+                <div class="w-24 h-24 rounded-full border-2 border-dashed border-slate-300 mt-2 flex items-center justify-center text-slate-400 text-xs text-center" data-i18n-en="Stamp" data-i18n-ar="ختم">ختم</div>
               </div>
             </div>
 
@@ -260,15 +311,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <footer class="bg-white dark:bg-slate-800 border-t border-slate-200 dark:border-slate-700 py-8 no-print">
     <div class="max-w-7xl mx-auto px-4 grid sm:grid-cols-2 gap-6 text-sm text-slate-500 dark:text-slate-400">
       <div>
-        <h4 class="font-semibold text-slate-700 dark:text-slate-200 mb-3" data-i18n-en="Free Tools" data-i18n-ar="أدوات مجانية">Free Tools</h4>
+        <h4 class="font-semibold text-slate-700 dark:text-slate-200 mb-3" data-i18n-en="Free Tools" data-i18n-ar="أدوات مجانية">أدوات مجانية</h4>
         <ul class="space-y-1">
-          <li><a href="/en/tools/saudi-invoice-generator.html" class="hover:text-blue-600 dark:hover:text-blue-400" data-i18n-en="Saudi Invoice Generator" data-i18n-ar="منشئ الفواتير السعودية">Saudi Invoice Generator</a></li>
-          <li><a href="/en/tools/receipt-generator.html" class="hover:text-blue-600 dark:hover:text-blue-400" data-i18n-en="Receipt Generator" data-i18n-ar="منشئ الإيصالات">Receipt Generator</a></li>
-          <li><a href="/en/tools/petty-cash-voucher-generator.html" class="hover:text-blue-600 dark:hover:text-blue-400" data-i18n-en="Petty Cash Voucher" data-i18n-ar="قسيمة الصندوق الصغير">Petty Cash Voucher</a></li>
+          <li><a href="/en/tools/saudi-invoice-generator.html" class="hover:text-blue-600 dark:hover:text-blue-400" data-i18n-en="Saudi Invoice Generator" data-i18n-ar="منشئ الفواتير السعودية">منشئ الفواتير السعودية</a></li>
+          <li><a href="/en/tools/receipt-generator.html" class="hover:text-blue-600 dark:hover:text-blue-400" data-i18n-en="Receipt Generator" data-i18n-ar="منشئ الإيصالات">منشئ الإيصالات</a></li>
+          <li><a href="/en/tools/petty-cash-voucher-generator.html" class="hover:text-blue-600 dark:hover:text-blue-400" data-i18n-en="Petty Cash Voucher" data-i18n-ar="قسيمة الصندوق الصغير">قسيمة الصندوق الصغير</a></li>
         </ul>
       </div>
       <div>
-        <h4 class="font-semibold text-slate-700 dark:text-slate-200 mb-3" data-i18n-en="Company" data-i18n-ar="الشركة">Company</h4>
+        <h4 class="font-semibold text-slate-700 dark:text-slate-200 mb-3" data-i18n-en="Company" data-i18n-ar="الشركة">الشركة</h4>
         <ul class="space-y-1">
           <li><a href="/en/./" class="hover:text-blue-600 dark:hover:text-blue-400">Home</a></li>
           <li><a href="/en/features.html" class="hover:text-blue-600 dark:hover:text-blue-400">Features</a></li>
@@ -280,7 +331,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       </div>
     </div>
     <div class="max-w-7xl mx-auto px-4 mt-6 text-center text-xs text-slate-500 dark:text-slate-400">
-      <p data-i18n="tools.footer">© 2026 PettyCash.site — Free business tools.</p>
+      <p data-i18n="tools.footer">© 2026 PettyCash.site — أدوات الأعمال المجانية.</p>
     </div>
   </footer>
 

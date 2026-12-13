@@ -75,3 +75,22 @@ Then visit `http://localhost:8000`.
 - This is a static version of the main Petty Cash marketing site.
 - The contact form uses a hidden Google Form endpoint.
 - Links to the actual app point to `https://pattycashsystem.web.app`.
+
+## SEO build pipeline (run before every deploy)
+
+The site ships fully pre-rendered HTML — nav, footer, and blog lists are baked into
+the static files so crawlers see real links without executing JavaScript.
+
+```bash
+npm run build:static   # inject-layout.cjs + generate-sitemap.cjs
+```
+
+- `inject-layout.cjs` renders each page headlessly and writes the runtime DOM
+  (navbar, footer, lists) back into the HTML files.
+- `generate-sitemap.cjs` emits `sitemap_index.xml` + `sitemap-pages.xml`,
+  `sitemap-tools.xml`, `sitemap-articles.xml` with `lastmod` and hreflang
+  alternates. `robots.txt` points at `sitemap_index.xml`.
+- Articles are curated: only the slugs in `js/articles-data.js` ship. Pruned
+  near-duplicate article URLs 301 to their canonical counterpart via
+  `render.yaml` (`reports/article_clusters.json` records the mapping).
+- Never re-add root-level stub pages — legacy URLs are 301'd in `render.yaml`.

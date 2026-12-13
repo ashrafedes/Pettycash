@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "description": "Petty Cash static website",
   "scripts": {
-    "update-sitemap": "node update-sitemap.js"
+    "update-sitemap": "node update-sitemap.js",
+    "build:static": "node inject-layout.cjs && node generate-sitemap.cjs",
+    "sitemap": "node generate-sitemap.cjs"
   },
   "private": true,
   "dependencies": {

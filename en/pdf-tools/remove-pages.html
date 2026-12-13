@@ -63,7 +63,60 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="alternate" hreflang="x-default" href="https://pettycash.site/">
 </head>
 <body class="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
-  <nav id="pdftool-nav" data-base="../" class="bg-white/80 dark:bg-slate-900/80 backdrop-blur border-b border-slate-200 dark:border-slate-700 sticky top-0 z-50"></nav>
+  <nav id="pdftool-nav" data-base="../" class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-100 shadow-sm">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex items-center justify-between h-16">
+          <a href="../" class="flex items-center gap-2 font-bold text-xl text-blue-600">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path></svg>
+            <span>Petty Cash</span>
+          </a>
+          <nav class="hidden md:flex items-center gap-1">
+            <a href="../" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">Home</a><a href="../features.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">Features</a><a href="../pricing.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">Pricing</a><a href="../blog.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">Blog</a><a href="../help.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">Help</a><a href="../about.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">About</a><a href="../contact.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">Contact</a>
+            <div class="relative">
+              <button id="pdftool-tools-btn" class="flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
+                <span>Free Tools</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div id="pdftool-tools-menu" class="hidden absolute top-full start-0 mt-1 w-auto bg-white border border-slate-200 rounded-lg shadow-lg p-1 z-50">
+                <a href="../tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">Business Tools</a><a href="../pdf-tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">All Tools</a><a href="../templates/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">Templates</a><a href="../industries/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">Industries</a><a href="../compare/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">Compare</a><a href="../ai/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">AI Center</a><a href="../tools/ai-presentation-generator.html" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">AI Presentation Generator</a>
+              </div>
+            </div>
+          </nav>
+          <div class="hidden md:flex items-center gap-2">
+            <a href="https://pattycashsystem.web.app/login" class="px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 rounded-lg transition-colors">Login</a>
+            <a href="https://pattycashsystem.web.app/register" class="px-4 py-2 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors">Get Started</a>
+            <button id="pdftool-theme" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300" aria-label="Toggle theme">
+              🌙
+            </button>
+            <label class="sr-only" for="pdftool-lang-select">Language</label>
+            <select id="pdftool-lang-select" class="text-xs font-semibold rounded-md border border-slate-200 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-100 px-2 py-1">
+              <option value="en" selected="">English</option>
+              <option value="ar">العربية</option>
+            </select>
+          </div>
+          <button id="pdftool-mobile-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Toggle menu">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+      <div id="pdftool-mobile-menu" class="hidden md:hidden border-t border-slate-100 bg-white px-4 py-4 space-y-1">
+        <a href="../" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Home</a><a href="../features.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Features</a><a href="../pricing.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Pricing</a><a href="../blog.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Blog</a><a href="../help.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Help</a><a href="../about.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">About</a><a href="../contact.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Contact</a>
+        <div class="px-3 py-2 text-sm font-semibold text-slate-900">Free Tools</div>
+        <a href="../tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">Business Tools</a><a href="../pdf-tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">All Tools</a><a href="../templates/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">Templates</a><a href="../industries/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">Industries</a><a href="../compare/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">Compare</a><a href="../ai/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">AI Center</a><a href="../tools/ai-presentation-generator.html" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">AI Presentation Generator</a>
+        <div class="pt-3 border-t border-slate-100 flex flex-col gap-2">
+          <a href="https://pattycashsystem.web.app/login" class="block text-center px-4 py-2.5 text-sm font-medium text-slate-700 border border-slate-200 rounded-lg">Login</a>
+          <a href="https://pattycashsystem.web.app/register" class="block text-center px-4 py-2.5 text-sm font-semibold text-white bg-blue-600 rounded-lg">Get Started</a>
+          <button id="pdftool-mobile-theme" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-center" aria-label="Toggle theme">🌙</button>
+          <div class="flex flex-col gap-1">
+            <label class="text-xs font-medium text-slate-500" for="pdftool-mobile-lang">Language</label>
+            <select id="pdftool-mobile-lang" class="w-full text-xs font-semibold rounded-md border border-slate-200 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-100 px-2 py-1">
+              <option value="en" selected="">English</option>
+              <option value="ar">العربية</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </nav>
   <main class="flex-1">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 pt-6">
       <nav class="text-xs text-slate-500 dark:text-slate-400 flex items-center gap-2">
@@ -82,7 +135,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <div id="drop-zone" class="drop-zone">
           <input type="file" id="file-input" class="hidden" accept=".pdf">
           <div class="text-4xl mb-3">≡ƒôä</div>
-          <p class="font-semibold text-slate-700 dark:text-slate-200" data-pt="common.dropHere">Drop your PDF file here</p>
+          <p class="font-semibold text-slate-700 dark:text-slate-200" data-pt="common.dropHere">Drop your PDF files here</p>
           <p class="text-sm text-slate-500 mt-1" data-pt="common.orClick">or click to browse</p>
         </div>
         <div id="file-info" class="hidden file-item">
@@ -127,16 +180,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       </div>
       <div class="mt-16">
         <h2 class="text-xl font-bold mb-6" data-pt="common.faq">FAQ</h2>
-        <div id="faq-list" class="space-y-3"></div>
+        <div id="faq-list" class="space-y-3"><details class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-4"><summary class="font-semibold cursor-pointer text-sm">Is removing PDF pages free?</summary><p class="text-sm text-slate-600 dark:text-slate-400 mt-2">Yes, completely free.</p></details><details class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-4"><summary class="font-semibold cursor-pointer text-sm">Are my files uploaded?</summary><p class="text-sm text-slate-600 dark:text-slate-400 mt-2">No. All processing happens in your browser.</p></details><details class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-4"><summary class="font-semibold cursor-pointer text-sm">Can I select from preview?</summary><p class="text-sm text-slate-600 dark:text-slate-400 mt-2">Yes, click on page thumbnails to select pages to remove.</p></details></div>
       </div>
       <div class="mt-12">
         <h2 class="text-xl font-bold mb-4" data-pt="common.relatedTools">Related Tools</h2>
-        <div id="related-tools" class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-          <a href="./extract-pages.html" class="tool-card text-center"><div class="text-2xl">📄</div><p class="text-xs font-semibold mt-1">Extract Pages</p></a>
-          <a href="./split-pdf.html" class="tool-card text-center"><div class="text-2xl">✂️</div><p class="text-xs font-semibold mt-1">Split PDF</p></a>
-          <a href="./rotate-pdf.html" class="tool-card text-center"><div class="text-2xl">🔄</div><p class="text-xs font-semibold mt-1">Rotate PDF</p></a>
-          <a href="./merge-pdf.html" class="tool-card text-center"><div class="text-2xl">🔗</div><p class="text-xs font-semibold mt-1">Merge PDF</p></a>
-        </div>
+        <div id="related-tools" class="grid grid-cols-2 sm:grid-cols-4 gap-3"><a href="./extract-pages.html" class="tool-card text-center"><div class="text-2xl">📄</div><p class="text-xs font-semibold mt-1">Extract Pages</p></a><a href="./split-pdf.html" class="tool-card text-center"><div class="text-2xl">✂️</div><p class="text-xs font-semibold mt-1">Split PDF</p></a><a href="./rotate-pdf.html" class="tool-card text-center"><div class="text-2xl">🔄</div><p class="text-xs font-semibold mt-1">Rotate PDF</p></a><a href="./merge-pdf.html" class="tool-card text-center"><div class="text-2xl">🔗</div><p class="text-xs font-semibold mt-1">Merge PDF</p></a></div>
       </div>
     </section>
   </main>

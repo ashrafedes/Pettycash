@@ -98,7 +98,55 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="alternate" hreflang="x-default" href="https://pettycash.site/">
 </head>
 <body class="min-h-screen flex flex-col bg-white">
-  <div id="navbar"></div>
+  <div id="navbar">
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-100 shadow-sm">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex items-center justify-between h-16">
+          <a href="./" class="flex items-center gap-2 font-bold text-xl text-blue-600">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path></svg>
+            <span>Petty Cash</span>
+          </a>
+          <nav class="hidden md:flex items-center gap-1"><a href="./" class="text-slate-600 hover:text-slate-900 hover:bg-slate-50 px-3 py-2 rounded-lg text-sm font-medium transition-colors">الرئيسية</a><a href="./features.html" class="text-slate-600 hover:text-slate-900 hover:bg-slate-50 px-3 py-2 rounded-lg text-sm font-medium transition-colors">المميزات</a><a href="./pricing.html" class="text-slate-600 hover:text-slate-900 hover:bg-slate-50 px-3 py-2 rounded-lg text-sm font-medium transition-colors">الأسعار</a><div class="relative">
+        <button id="tools-btn" class="flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
+          <span>الأدوات المجانية</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div id="tools-menu" class="hidden absolute top-full start-0 mt-1 w-auto bg-white border border-slate-200 rounded-lg shadow-lg p-1 z-50">
+          <a href="./tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات الأعمال</a><a href="./pdf-tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات PDF</a><a href="./templates/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">القوالب</a><a href="./industries/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">الصناعات</a><a href="./compare/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">المقارنة</a><a href="./ai/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مركز الذكاء الاصطناعي</a><a href="./tools/ai-presentation-generator.html" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مولد العروض التقديمية بالذكاء الاصطناعي</a>
+        </div>
+      </div><a href="./blog.html" class="text-slate-600 hover:text-slate-900 hover:bg-slate-50 px-3 py-2 rounded-lg text-sm font-medium transition-colors">المدونة</a><a href="./help.html" class="text-blue-600 bg-blue-50 px-3 py-2 rounded-lg text-sm font-medium transition-colors">المساعدة</a><a href="./about.html" class="text-slate-600 hover:text-slate-900 hover:bg-slate-50 px-3 py-2 rounded-lg text-sm font-medium transition-colors">من نحن</a><a href="./contact.html" class="text-slate-600 hover:text-slate-900 hover:bg-slate-50 px-3 py-2 rounded-lg text-sm font-medium transition-colors">اتصل بنا</a></nav>
+          <div class="hidden md:flex items-center gap-2">
+            <a href="https://pattycashsystem.web.app/login" class="px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 rounded-lg transition-colors">تسجيل الدخول</a>
+            <a href="https://pattycashsystem.web.app/register" class="px-4 py-2 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors">ابدأ الآن</a>
+            <div class="relative ml-2" id="lang-dropdown">
+              <button id="lang-btn" class="flex items-center gap-1 px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 rounded-lg transition-colors">
+                <span>العربية</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div id="lang-menu" class="hidden absolute end-0 mt-1 w-32 bg-white border border-slate-200 rounded-lg shadow-lg p-1 z-50"><button data-lang="en" class="w-full text-start px-3 py-2 text-sm hover:bg-slate-100 rounded-md text-slate-700">English</button><button data-lang="ar" class="w-full text-start px-3 py-2 text-sm hover:bg-slate-100 rounded-md font-semibold text-blue-600">العربية</button></div>
+            </div>
+          </div>
+          <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Toggle menu">
+            <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden border-t border-slate-100 bg-white px-4 py-4 space-y-1">
+        <a href="./" class="text-slate-700 hover:bg-slate-50 block px-3 py-2.5 rounded-lg text-sm font-medium">الرئيسية</a><a href="./features.html" class="text-slate-700 hover:bg-slate-50 block px-3 py-2.5 rounded-lg text-sm font-medium">المميزات</a><a href="./pricing.html" class="text-slate-700 hover:bg-slate-50 block px-3 py-2.5 rounded-lg text-sm font-medium">الأسعار</a><div class="px-3 py-2 text-sm font-semibold text-slate-900">الأدوات المجانية</div><a href="./tools/" class="text-slate-700 hover:bg-slate-50 block px-6 py-2 rounded-lg text-sm font-medium">أدوات الأعمال</a><a href="./pdf-tools/" class="text-slate-700 hover:bg-slate-50 block px-6 py-2 rounded-lg text-sm font-medium">أدوات PDF</a><a href="./templates/" class="text-slate-700 hover:bg-slate-50 block px-6 py-2 rounded-lg text-sm font-medium">القوالب</a><a href="./industries/" class="text-slate-700 hover:bg-slate-50 block px-6 py-2 rounded-lg text-sm font-medium">الصناعات</a><a href="./compare/" class="text-slate-700 hover:bg-slate-50 block px-6 py-2 rounded-lg text-sm font-medium">المقارنة</a><a href="./ai/" class="text-slate-700 hover:bg-slate-50 block px-6 py-2 rounded-lg text-sm font-medium">مركز الذكاء الاصطناعي</a><a href="./tools/ai-presentation-generator.html" class="text-slate-700 hover:bg-slate-50 block px-6 py-2 rounded-lg text-sm font-medium">مولد العروض التقديمية بالذكاء الاصطناعي</a><a href="./blog.html" class="text-slate-700 hover:bg-slate-50 block px-3 py-2.5 rounded-lg text-sm font-medium">المدونة</a><a href="./help.html" class="text-blue-600 bg-blue-50 block px-3 py-2.5 rounded-lg text-sm font-medium">المساعدة</a><a href="./about.html" class="text-slate-700 hover:bg-slate-50 block px-3 py-2.5 rounded-lg text-sm font-medium">من نحن</a><a href="./contact.html" class="text-slate-700 hover:bg-slate-50 block px-3 py-2.5 rounded-lg text-sm font-medium">اتصل بنا</a>
+        <div class="pt-3 border-t border-slate-100 flex flex-col gap-2">
+          <div class="relative" id="mobile-lang-dropdown">
+            <button id="mobile-lang-btn" class="w-full flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-700 border border-slate-200 rounded-lg">
+              <span>العربية</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div id="mobile-lang-menu" class="hidden mt-1 w-full bg-white border border-slate-200 rounded-lg shadow-lg p-1"><button data-lang="en" class="w-full text-start px-3 py-2 text-sm hover:bg-slate-100 rounded-md text-slate-700">English</button><button data-lang="ar" class="w-full text-start px-3 py-2 text-sm hover:bg-slate-100 rounded-md font-semibold text-blue-600">العربية</button></div>
+          </div>
+          <a href="https://pattycashsystem.web.app/login" class="block text-center px-4 py-2.5 text-sm font-medium text-slate-700 border border-slate-200 rounded-lg">تسجيل الدخول</a>
+          <a href="https://pattycashsystem.web.app/register" class="block text-center px-4 py-2.5 text-sm font-semibold text-white bg-blue-600 rounded-lg">ابدأ الآن</a>
+        </div>
+      </div>
+    </header><div id="pettycash-promo" class="text-center text-xs sm:text-sm text-blue-700 dark:text-blue-300 bg-blue-50 dark:bg-slate-800/60 border-b border-blue-100 dark:border-slate-700 p-2">تخلص من الورق! <a href="https://pattycashsystem.web.app" target="_blank" rel="noopener noreferrer" class="font-semibold underline hover:text-blue-900 dark:hover:text-blue-100">جرّب نظام Petty Cash</a> لإدارة المصروفات والإيصالات.</div>
+  </div>
   <main class="flex-1">
     <section class="bg-gradient-to-br from-blue-600 to-indigo-700 text-white py-16 text-center">
       <div class="max-w-2xl mx-auto px-4 sm:px-6">
@@ -109,11 +157,195 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <section class="py-16 sm:py-20 bg-slate-50">
       <div class="max-w-3xl mx-auto px-4 sm:px-6">
         <h2 data-i18n="helpCenter.sections" class="text-xl font-bold text-slate-900 mb-6">الأقسام</h2>
-        <div id="help-sections" class="space-y-3"></div>
+        <div id="help-sections" class="space-y-3">
+    <div class="border border-slate-200 rounded-2xl overflow-hidden">
+      <button data-faq-toggle="" class="w-full flex items-center justify-between px-5 py-4 text-start font-semibold text-slate-800 hover:bg-slate-50 transition-colors bg-slate-50">
+        <span>مقدمة</span>
+        <svg data-faq-icon="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      <div class="hidden px-5 py-4 text-sm text-slate-600 leading-relaxed whitespace-pre-line border-t border-slate-100">ما هو نظام إدارة الصندوق الصغير؟ نظام إدارة الصندوق الصغير هو نظام إلكتروني سحابي متكامل مصمم للشركات الصغيرة والمتوسطة.
+لماذا نحتاج هذا النظام؟
+لإدارة المصروفات اليومية والعهود النقدية بكفاءة وشفافية.
+مشاكل الطريقة الورقية التقليدية
+• فقدان الفواتير الورقية
+• تأخير في استرداد المبالغ
+• عدم وضوح الرصيد
+• صعوبة التتبع والرقابة
+• أخطاء في الحسابات
+• تراكم الأوراق
+كيف يحل النظام هذه المشاكل؟
+• صور الفواتير مرفقة رقمياً
+• الموافقة بنقرة واحدة
+• رؤية الرصيد الفورية
+• رقابة كاملة في الوقت الفعلي
+• حسابات تلقائية دقيقة
+• أرشيف رقمي قابل للبحث</div>
+    </div>
+  
+    <div class="border border-slate-200 rounded-2xl overflow-hidden">
+      <button data-faq-toggle="" class="w-full flex items-center justify-between px-5 py-4 text-start font-semibold text-slate-800 hover:bg-slate-50 transition-colors bg-slate-50">
+        <span>المميزات والخصائص التقنية</span>
+        <svg data-faq-icon="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      <div class="hidden px-5 py-4 text-sm text-slate-600 leading-relaxed whitespace-pre-line border-t border-slate-100">النظام السحابي: وصول من أي مكان وأي وقت
+تطبيق PWA على الهاتف: تطبيق ويب متقدم يعمل على الهاتف
+دعم متعدد اللغات: العربية، الإنجليزية، الأوردو، الهندية
+الأمان والحماية: مصادقة آمنة وتشفير البيانات
+خطط الاشتراك: مجاني، أساسي، Pro، Premium</div>
+    </div>
+  
+    <div class="border border-slate-200 rounded-2xl overflow-hidden">
+      <button data-faq-toggle="" class="w-full flex items-center justify-between px-5 py-4 text-start font-semibold text-slate-800 hover:bg-slate-50 transition-colors bg-slate-50">
+        <span>أنواع المستخدمين والصلاحيات</span>
+        <svg data-faq-icon="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      <div class="hidden px-5 py-4 text-sm text-slate-600 leading-relaxed whitespace-pre-line border-t border-slate-100">المدير: يضيف الموظفين ويوزع الأرصدة ويوافق على المصروفات.
+الموظف: يقدم المصروفات ويرفع الفواتير ويراقب رصيده.
+المشرف العام: يملك صلاحيات إدارية شاملة على النظام.</div>
+    </div>
+  
+    <div class="border border-slate-200 rounded-2xl overflow-hidden">
+      <button data-faq-toggle="" class="w-full flex items-center justify-between px-5 py-4 text-start font-semibold text-slate-800 hover:bg-slate-50 transition-colors bg-slate-50">
+        <span>التسجيل وإعداد الشركة</span>
+        <svg data-faq-icon="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      <div class="hidden px-5 py-4 text-sm text-slate-600 leading-relaxed whitespace-pre-line border-t border-slate-100">1. فتح صفحة التسجيل
+2. اختيار اللغة
+3. تعبئة بيانات الشركة
+4. إنشاء الحساب
+5. تسجيل الدخول</div>
+    </div>
+  
+    <div class="border border-slate-200 rounded-2xl overflow-hidden">
+      <button data-faq-toggle="" class="w-full flex items-center justify-between px-5 py-4 text-start font-semibold text-slate-800 hover:bg-slate-50 transition-colors bg-slate-50">
+        <span>لوحة تحكم المدير</span>
+        <svg data-faq-icon="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      <div class="hidden px-5 py-4 text-sm text-slate-600 leading-relaxed whitespace-pre-line border-t border-slate-100">الرصيد الإجمالي: إجمالي الأرصدة المتاحة لجميع الموظفين
+إجمالي المصروفات: إجمالي المصروفات المسجلة
+المصروفات المعلقة: المصروفات بانتظار الموافقة
+عدد الموظفين: عدد الموظفين النشطين</div>
+    </div>
+  
+    <div class="border border-slate-200 rounded-2xl overflow-hidden">
+      <button data-faq-toggle="" class="w-full flex items-center justify-between px-5 py-4 text-start font-semibold text-slate-800 hover:bg-slate-50 transition-colors bg-slate-50">
+        <span>نظام المصروفات والموافقات</span>
+        <svg data-faq-icon="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      <div class="hidden px-5 py-4 text-sm text-slate-600 leading-relaxed whitespace-pre-line border-t border-slate-100">معلقة: مصروفات بانتظار قرار المدير
+معتمدة: مصروفات تم اعتمادها وتخصيمها من الرصيد
+مرفوضة: مصروفات تم رفضها مع إمكانية إعادة التقديم
+خطوات الموافقة على مصروف: افتح المصروف من لوحة التحكم وانقر 'موافق'.</div>
+    </div>
+  
+    <div class="border border-slate-200 rounded-2xl overflow-hidden">
+      <button data-faq-toggle="" class="w-full flex items-center justify-between px-5 py-4 text-start font-semibold text-slate-800 hover:bg-slate-50 transition-colors bg-slate-50">
+        <span>تثبيت التطبيق على الهاتف</span>
+        <svg data-faq-icon="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      <div class="hidden px-5 py-4 text-sm text-slate-600 leading-relaxed whitespace-pre-line border-t border-slate-100">على أندرويد: افتح الموقع في Chrome ثم اختر 'إضافة إلى الشاشة الرئيسية'.
+على آيفون: افتح الموقع في Safari ثم اختر 'مشاركة' و'إضافة إلى الشاشة الرئيسية'.
+مميزات التطبيق على الهاتف: وصول سريع، إشعارات فورية، تجربة مثل التطبيق الأصلي.</div>
+    </div>
+  
+    <div class="border border-slate-200 rounded-2xl overflow-hidden">
+      <button data-faq-toggle="" class="w-full flex items-center justify-between px-5 py-4 text-start font-semibold text-slate-800 hover:bg-slate-50 transition-colors bg-slate-50">
+        <span>الأمان وحماية البيانات</span>
+        <svg data-faq-icon="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      <div class="hidden px-5 py-4 text-sm text-slate-600 leading-relaxed whitespace-pre-line border-t border-slate-100">أمان المصادقة: تسجيل الدخول بكلمة مرور قوية، تسجيل خروج تلقائي.
+أمان البيانات: تخزين آمن على Google Firebase مع تشفير ونسخ احتياطي.
+نصائح الأمان: لا تشارك كلمة المرور. استخدم بريداً رسمياً للشركة.</div>
+    </div>
+  
+    <div class="border border-slate-200 rounded-2xl overflow-hidden">
+      <button data-faq-toggle="" class="w-full flex items-center justify-between px-5 py-4 text-start font-semibold text-slate-800 hover:bg-slate-50 transition-colors bg-slate-50">
+        <span>الأسئلة الشائعة</span>
+        <svg data-faq-icon="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      <div class="hidden px-5 py-4 text-sm text-slate-600 leading-relaxed whitespace-pre-line border-t border-slate-100">كيف أبدأ باستخدام النظام؟
+1. قم بالتسجيل على الرابط: https://pattycashsystem.web.app
+2. أنشئ حساب شركة جديدة
+3. أضف موظفيك للنظام
+4. ابدأ بإضافة الأرصدة وإدارة المصروفات
+
+هل النظام مجاني؟
+نعم! هناك خطة مجانية (Free) تدعم حتى 3 موظفين بدون أي تكلفة. للشركات الأكبر، هناك خطط مدفوعة بأسعار منافسة.
+
+كيف يمكن للموظف تقديم مصروف؟
+1. يدخل الموظف بحسابه
+2. ينقر على 'مصروف جديد'
+3. يدخل المبلغ والوصف
+4. يلتقط صورة للفاتورة (اختياري)
+5. يرسل للمدير
+
+هل يدعم النظام اللغة العربية؟
+نعم بالكامل! النظام يدعم العربية مع واجهة من اليمين لليسار (RTL)، بالإضافة للإنجليزية والأوردو والهندية.
+
+هل يمكن استخدام النظام على الهاتف؟
+نعم! النظام تطبيق ويب متقدم (PWA) يمكن تثبيته على أي هاتف. يعمل على iOS و Android بدون الحاجة لمتجر التطبيقات.
+
+كيف أضيف رصيد لموظف؟
+1. من لوحة التحكم، اذهب لقسم 'الموظفين'
+2. ابحث عن الموظف وانقر 'إضافة رصيد'
+3. أدخل المبلغ
+4. أكد العملية
+5. سيرى الموظف الرصيد فوراً في حسابه</div>
+    </div>
+  </div>
       </div>
     </section>
   </main>
-  <div id="footer"></div>
+  <div id="footer">
+    <footer class="bg-slate-900 text-slate-300 mt-auto">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div>
+            <div class="flex items-center gap-2 text-white font-bold text-lg mb-3">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path></svg>
+              <span>Petty Cash</span>
+            </div>
+            <p class="text-sm text-slate-400 leading-relaxed">إدارة ذكية للمصروفات للفرق الحديثة.</p>
+          </div>
+          <div>
+            <h3 class="text-white font-semibold mb-3 text-sm">روابط سريعة</h3>
+            <ul class="space-y-2 text-sm">
+              <li><a href="./" class="hover:text-white transition-colors">الرئيسية</a></li>
+              <li><a href="./features.html" class="hover:text-white transition-colors">المميزات</a></li>
+              <li><a href="./pricing.html" class="hover:text-white transition-colors">الأسعار</a></li>
+              <li><a href="./tools/" class="hover:text-white transition-colors">الأدوات المجانية</a></li>
+              <li><a href="./blog.html" class="hover:text-white transition-colors">المدونة</a></li>
+              <li><a href="./help.html" class="hover:text-white transition-colors">المساعدة</a></li>
+              <li><a href="./about.html" class="hover:text-white transition-colors">من نحن</a></li>
+              <li><a href="./contact.html" class="hover:text-white transition-colors">اتصل بنا</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-white font-semibold mb-3 text-sm">الموارد</h3>
+            <ul class="space-y-2 text-sm">
+              <li><a href="./tools/" class="hover:text-white transition-colors">أدوات الأعمال</a></li>
+              <li><a href="./pdf-tools/" class="hover:text-white transition-colors">أدوات PDF</a></li>
+              <li><a href="./templates/" class="hover:text-white transition-colors">القوالب</a></li>
+              <li><a href="./industries/" class="hover:text-white transition-colors">القطاعات</a></li>
+              <li><a href="./compare/" class="hover:text-white transition-colors">المقارنات</a></li>
+              <li><a href="./ai/" class="hover:text-white transition-colors">مركز الذكاء الاصطناعي</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-white font-semibold mb-3 text-sm">اتصل بنا</h3>
+            <ul class="space-y-2 text-sm">
+              <li><span class="text-slate-400">ashrafede@gmail.com</span></li>
+              <li><span class="text-slate-400"></span></li>
+            </ul>
+            <p class="mt-4 text-sm text-slate-400">2026 صندوق العهدة. جميع الحقوق محفوظة.</p>
+          </div>
+        </div>
+        <div class="border-t border-slate-800 mt-10 pt-6 text-center text-sm text-slate-400">
+          © 2026 Petty Cash.
+        </div>
+      </div>
+    </footer>
+  </div>
   <script defer="" src="/js/translations.js"></script>
   <script defer="" src="/js/main.js"></script>
   <script defer="" src="/js/help.js"></script>

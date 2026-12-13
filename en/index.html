@@ -147,12 +147,60 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   gtag('config', 'G-4E21GQ00FC');
 </script>
 
-  <link rel="alternate" hreflang="en" href="https://pettycash.site/en/" />
-  <link rel="alternate" hreflang="ar" href="https://pettycash.site/ar/" />
-  <link rel="alternate" hreflang="x-default" href="https://pettycash.site/" />
+  <link rel="alternate" hreflang="en" href="https://pettycash.site/en/">
+  <link rel="alternate" hreflang="ar" href="https://pettycash.site/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://pettycash.site/en/">
 </head>
 <body class="min-h-screen flex flex-col bg-white">
-  <div id="navbar"></div>
+  <div id="navbar">
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-100 shadow-sm">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex items-center justify-between h-16">
+          <a href="./" class="flex items-center gap-2 font-bold text-xl text-blue-600">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path></svg>
+            <span>Petty Cash</span>
+          </a>
+          <nav class="hidden md:flex items-center gap-1"><a href="./" class="text-blue-600 bg-blue-50 px-3 py-2 rounded-lg text-sm font-medium transition-colors">Home</a><a href="./features.html" class="text-slate-600 hover:text-slate-900 hover:bg-slate-50 px-3 py-2 rounded-lg text-sm font-medium transition-colors">Features</a><a href="./pricing.html" class="text-slate-600 hover:text-slate-900 hover:bg-slate-50 px-3 py-2 rounded-lg text-sm font-medium transition-colors">Pricing</a><div class="relative">
+        <button id="tools-btn" class="flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
+          <span>Free Tools</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div id="tools-menu" class="hidden absolute top-full start-0 mt-1 w-auto bg-white border border-slate-200 rounded-lg shadow-lg p-1 z-50">
+          <a href="./tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">Business Tools</a><a href="./pdf-tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">PDF Tools</a><a href="./templates/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">Templates</a><a href="./industries/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">Industries</a><a href="./compare/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">Compare</a><a href="./ai/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">AI Center</a><a href="./tools/ai-presentation-generator.html" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">AI Presentation Generator</a>
+        </div>
+      </div><a href="./blog.html" class="text-slate-600 hover:text-slate-900 hover:bg-slate-50 px-3 py-2 rounded-lg text-sm font-medium transition-colors">Blog</a><a href="./help.html" class="text-slate-600 hover:text-slate-900 hover:bg-slate-50 px-3 py-2 rounded-lg text-sm font-medium transition-colors">Help</a><a href="./about.html" class="text-slate-600 hover:text-slate-900 hover:bg-slate-50 px-3 py-2 rounded-lg text-sm font-medium transition-colors">About</a><a href="./contact.html" class="text-slate-600 hover:text-slate-900 hover:bg-slate-50 px-3 py-2 rounded-lg text-sm font-medium transition-colors">Contact</a></nav>
+          <div class="hidden md:flex items-center gap-2">
+            <a href="https://pattycashsystem.web.app/login" class="px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 rounded-lg transition-colors">Login</a>
+            <a href="https://pattycashsystem.web.app/register" class="px-4 py-2 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors">Get Started</a>
+            <div class="relative ml-2" id="lang-dropdown">
+              <button id="lang-btn" class="flex items-center gap-1 px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 rounded-lg transition-colors">
+                <span>English</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div id="lang-menu" class="hidden absolute end-0 mt-1 w-32 bg-white border border-slate-200 rounded-lg shadow-lg p-1 z-50"><button data-lang="en" class="w-full text-start px-3 py-2 text-sm hover:bg-slate-100 rounded-md font-semibold text-blue-600">English</button><button data-lang="ar" class="w-full text-start px-3 py-2 text-sm hover:bg-slate-100 rounded-md text-slate-700">العربية</button></div>
+            </div>
+          </div>
+          <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Toggle menu">
+            <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden border-t border-slate-100 bg-white px-4 py-4 space-y-1">
+        <a href="./" class="text-blue-600 bg-blue-50 block px-3 py-2.5 rounded-lg text-sm font-medium">Home</a><a href="./features.html" class="text-slate-700 hover:bg-slate-50 block px-3 py-2.5 rounded-lg text-sm font-medium">Features</a><a href="./pricing.html" class="text-slate-700 hover:bg-slate-50 block px-3 py-2.5 rounded-lg text-sm font-medium">Pricing</a><div class="px-3 py-2 text-sm font-semibold text-slate-900">Free Tools</div><a href="./tools/" class="text-slate-700 hover:bg-slate-50 block px-6 py-2 rounded-lg text-sm font-medium">Business Tools</a><a href="./pdf-tools/" class="text-slate-700 hover:bg-slate-50 block px-6 py-2 rounded-lg text-sm font-medium">PDF Tools</a><a href="./templates/" class="text-slate-700 hover:bg-slate-50 block px-6 py-2 rounded-lg text-sm font-medium">Templates</a><a href="./industries/" class="text-slate-700 hover:bg-slate-50 block px-6 py-2 rounded-lg text-sm font-medium">Industries</a><a href="./compare/" class="text-slate-700 hover:bg-slate-50 block px-6 py-2 rounded-lg text-sm font-medium">Compare</a><a href="./ai/" class="text-slate-700 hover:bg-slate-50 block px-6 py-2 rounded-lg text-sm font-medium">AI Center</a><a href="./tools/ai-presentation-generator.html" class="text-slate-700 hover:bg-slate-50 block px-6 py-2 rounded-lg text-sm font-medium">AI Presentation Generator</a><a href="./blog.html" class="text-slate-700 hover:bg-slate-50 block px-3 py-2.5 rounded-lg text-sm font-medium">Blog</a><a href="./help.html" class="text-slate-700 hover:bg-slate-50 block px-3 py-2.5 rounded-lg text-sm font-medium">Help</a><a href="./about.html" class="text-slate-700 hover:bg-slate-50 block px-3 py-2.5 rounded-lg text-sm font-medium">About</a><a href="./contact.html" class="text-slate-700 hover:bg-slate-50 block px-3 py-2.5 rounded-lg text-sm font-medium">Contact</a>
+        <div class="pt-3 border-t border-slate-100 flex flex-col gap-2">
+          <div class="relative" id="mobile-lang-dropdown">
+            <button id="mobile-lang-btn" class="w-full flex items-center justify-between px-4 py-2.5 text-sm font-medium text-slate-700 border border-slate-200 rounded-lg">
+              <span>English</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div id="mobile-lang-menu" class="hidden mt-1 w-full bg-white border border-slate-200 rounded-lg shadow-lg p-1"><button data-lang="en" class="w-full text-start px-3 py-2 text-sm hover:bg-slate-100 rounded-md font-semibold text-blue-600">English</button><button data-lang="ar" class="w-full text-start px-3 py-2 text-sm hover:bg-slate-100 rounded-md text-slate-700">العربية</button></div>
+          </div>
+          <a href="https://pattycashsystem.web.app/login" class="block text-center px-4 py-2.5 text-sm font-medium text-slate-700 border border-slate-200 rounded-lg">Login</a>
+          <a href="https://pattycashsystem.web.app/register" class="block text-center px-4 py-2.5 text-sm font-semibold text-white bg-blue-600 rounded-lg">Get Started</a>
+        </div>
+      </div>
+    </header><div id="pettycash-promo" class="text-center text-xs sm:text-sm text-blue-700 dark:text-blue-300 bg-blue-50 dark:bg-slate-800/60 border-b border-blue-100 dark:border-slate-700 p-2">Go paperless! <a href="https://pattycashsystem.web.app" target="_blank" rel="noopener noreferrer" class="font-semibold underline hover:text-blue-900 dark:hover:text-blue-100">Try the Petty Cash System</a> to manage expenses and receipts.</div>
+  </div>
 
   <main class="flex-1">
   <h1 class="sr-only">Petty Cash Software for Small Business</h1>
@@ -161,12 +209,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <div id="hero-content" class="max-w-6xl mx-auto px-4 sm:px-6 py-20 sm:py-28">
     <div class="grid lg:grid-cols-2 gap-10 items-center text-center lg:text-start">
       <div>
-        <span class="inline-block bg-white/20 text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-6" data-i18n="hero.badge">Simple &amp; Powerful</span>
-        <h2 class="text-3xl sm:text-5xl font-extrabold leading-tight mb-6" data-i18n="hero.title">Manage Petty Cash the Smart Way</h2>
-        <p class="text-lg sm:text-xl text-blue-100 max-w-2xl mx-auto lg:mx-0 mb-10 leading-relaxed" data-i18n="hero.subtitle">Stop chasing paper receipts. Let your team submit expenses from their phone and approve them in seconds.</p>
+        <span class="inline-block bg-white/20 text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-6" data-i18n="hero.badge">Free Forever • No Credit Card</span>
+        <h2 class="text-3xl sm:text-5xl font-extrabold leading-tight mb-6" data-i18n="hero.title">Stop Managing Expenses with Excel</h2>
+        <p class="text-lg sm:text-xl text-blue-100 max-w-2xl mx-auto lg:mx-0 mb-10 leading-relaxed" data-i18n="hero.subtitle">The all-in-one petty cash system for modern teams. Submit expenses from your phone, approve in one tap, and export reports instantly. Say goodbye to paper receipts forever.</p>
         <div class="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
           <a href="https://pattycashsystem.web.app/register" class="inline-flex items-center justify-center gap-2 bg-white text-blue-700 font-bold px-8 py-3.5 rounded-xl hover:bg-blue-50 transition-colors text-base shadow-lg">
-            <span data-i18n="hero.cta">Get Started Free</span>
+            <span data-i18n="hero.cta">Start Free Now</span>
             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
           </a>
           <a href="https://pattycashsystem.web.app/login" class="inline-flex items-center justify-center gap-2 border-2 border-white/50 text-white font-semibold px-8 py-3.5 rounded-xl hover:bg-white/10 transition-colors text-base">
@@ -188,7 +236,27 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <!-- 2. Stats Bar -->
     <section id="stats-bar" class="py-8 bg-white border-b border-slate-100">
       <div class="max-w-5xl mx-auto px-4 sm:px-6">
-        <div id="stats-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-6 min-h-[80px]"></div>
+        <div id="stats-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-6 min-h-[80px]">
+    <div class="text-center">
+      <div class="text-3xl sm:text-4xl font-extrabold text-blue-600">100%</div>
+      <div class="text-sm text-slate-500 mt-1">Free to Start</div>
+    </div>
+  
+    <div class="text-center">
+      <div class="text-3xl sm:text-4xl font-extrabold text-blue-600">4</div>
+      <div class="text-sm text-slate-500 mt-1">Languages</div>
+    </div>
+  
+    <div class="text-center">
+      <div class="text-3xl sm:text-4xl font-extrabold text-blue-600">&lt; 2 min</div>
+      <div class="text-sm text-slate-500 mt-1">Setup Time</div>
+    </div>
+  
+    <div class="text-center">
+      <div class="text-3xl sm:text-4xl font-extrabold text-blue-600">0</div>
+      <div class="text-sm text-slate-500 mt-1">Paper Receipts</div>
+    </div>
+  </div>
       </div>
     </section>
 
@@ -196,10 +264,35 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <section id="problem-section" class="py-16 sm:py-20 bg-slate-50">
       <div class="max-w-4xl mx-auto px-4 sm:px-6">
         <div class="text-center mb-12">
-          <h2 data-i18n="problem.title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3"></h2>
-          <p data-i18n="problem.subtitle" class="text-slate-500"></p>
+          <h2 data-i18n="problem.title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3">Sound familiar?</h2>
+          <p data-i18n="problem.subtitle" class="text-slate-500">Most companies still manage petty cash the old way.</p>
         </div>
-        <div id="problem-list" class="grid sm:grid-cols-2 gap-4 max-w-2xl mx-auto min-h-[200px]"></div>
+        <div id="problem-list" class="grid sm:grid-cols-2 gap-4 max-w-2xl mx-auto min-h-[200px]">
+    <div class="flex items-start gap-3 bg-white border border-red-100 rounded-xl p-4">
+      <svg class="text-red-400 shrink-0 mt-0.5" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>
+      <span class="text-slate-700 text-sm">Stacks of paper receipts you cannot track</span>
+    </div>
+  
+    <div class="flex items-start gap-3 bg-white border border-red-100 rounded-xl p-4">
+      <svg class="text-red-400 shrink-0 mt-0.5" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>
+      <span class="text-slate-700 text-sm">Waiting days for expense approval</span>
+    </div>
+  
+    <div class="flex items-start gap-3 bg-white border border-red-100 rounded-xl p-4">
+      <svg class="text-red-400 shrink-0 mt-0.5" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>
+      <span class="text-slate-700 text-sm">No idea how much cash is left</span>
+    </div>
+  
+    <div class="flex items-start gap-3 bg-white border border-red-100 rounded-xl p-4">
+      <svg class="text-red-400 shrink-0 mt-0.5" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>
+      <span class="text-slate-700 text-sm">Manual spreadsheets with errors</span>
+    </div>
+  
+    <div class="flex items-start gap-3 bg-white border border-red-100 rounded-xl p-4">
+      <svg class="text-red-400 shrink-0 mt-0.5" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>
+      <span class="text-slate-700 text-sm">No proof of spending</span>
+    </div>
+  </div>
       </div>
     </section>
 
@@ -207,12 +300,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <section id="roi-calculator-section" class="py-16 sm:py-20 bg-white">
       <div class="max-w-4xl mx-auto px-4 sm:px-6">
         <div class="text-center mb-12">
-          <h2 data-i18n="roi.title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3"></h2>
-          <p data-i18n="roi.subtitle" class="text-slate-500"></p>
+          <h2 data-i18n="roi.title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3">How Much Could You Save?</h2>
+          <p data-i18n="roi.subtitle" class="text-slate-500">Drag the sliders to see your potential savings with PettyCash.</p>
         </div>
         <div class="grid lg:grid-cols-2 gap-8">
           <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8">
-            <h3 data-i18n="roi.inputsTitle" class="text-lg font-bold text-slate-900 mb-6"></h3>
+            <h3 data-i18n="roi.inputsTitle" class="text-lg font-bold text-slate-900 mb-6">Your Current Setup</h3>
             <div class="space-y-5">
               <div>
                 <label for="roi-employees" data-i18n="roi.employees" class="block text-sm font-medium text-slate-700 mb-2">Number of Employees</label>
@@ -237,27 +330,27 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             </div>
           </div>
           <div class="bg-gradient-to-br from-blue-600 to-indigo-700 rounded-2xl p-6 sm:p-8 text-white flex flex-col justify-center">
-            <h3 data-i18n="roi.resultsTitle" class="text-lg font-bold mb-6"></h3>
+            <h3 data-i18n="roi.resultsTitle" class="text-lg font-bold mb-6">Your Estimated Savings</h3>
             <div class="space-y-5">
               <div>
-                <p data-i18n="roi.hoursSaved" class="text-blue-100 text-sm"></p>
-                <p id="roi-hours-saved" class="text-3xl font-extrabold">0h</p>
+                <p data-i18n="roi.hoursSaved" class="text-blue-100 text-sm">Hours Saved Per Month</p>
+                <p id="roi-hours-saved" class="text-3xl font-extrabold">26h</p>
               </div>
               <div>
-                <p data-i18n="roi.monthlySavings" class="text-blue-100 text-sm"></p>
-                <p id="roi-monthly-savings" class="text-3xl font-extrabold">SAR 0</p>
+                <p data-i18n="roi.monthlySavings" class="text-blue-100 text-sm">Monthly Cost Savings</p>
+                <p id="roi-monthly-savings" class="text-3xl font-extrabold">SAR 1,949</p>
               </div>
               <div class="pt-4 border-t border-white/20">
-                <p data-i18n="roi.annualSavings" class="text-blue-100 text-sm"></p>
-                <p id="roi-annual-savings" class="text-4xl font-extrabold text-green-300">SAR 0</p>
+                <p data-i18n="roi.annualSavings" class="text-blue-100 text-sm">Annual Savings</p>
+                <p id="roi-annual-savings" class="text-4xl font-extrabold text-green-300">SAR 23,388</p>
               </div>
               <div class="pt-2">
-                <p data-i18n="roi.errorReduction" class="text-blue-100 text-sm"></p>
+                <p data-i18n="roi.errorReduction" class="text-blue-100 text-sm">Error Reduction Rate</p>
                 <p id="roi-error-reduction" class="text-2xl font-bold">95%</p>
               </div>
             </div>
             <a href="https://pattycashsystem.web.app/register" class="mt-6 inline-flex items-center justify-center gap-2 bg-white text-blue-700 font-bold px-6 py-3 rounded-xl hover:bg-blue-50 transition-colors text-sm">
-              <span data-i18n="roi.cta"></span>
+              <span data-i18n="roi.cta">Start Saving Now</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
             </a>
           </div>
@@ -268,9 +361,27 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <!-- 5. How it works (demo) -->
     <section id="how-it-works-section" class="py-16 sm:py-20 bg-slate-50">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
-        <h2 data-i18n="howItWorks.title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3"></h2>
-        <p data-i18n="howItWorks.subtitle" class="text-slate-500 mb-12"></p>
-        <div id="how-it-works-grid" class="grid sm:grid-cols-3 gap-8 min-h-[200px]"></div>
+        <h2 data-i18n="howItWorks.title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3">How it works</h2>
+        <p data-i18n="howItWorks.subtitle" class="text-slate-500 mb-12">Up and running in 3 simple steps.</p>
+        <div id="how-it-works-grid" class="grid sm:grid-cols-3 gap-8 min-h-[200px]">
+    <div class="flex flex-col items-center text-center">
+      <div class="w-14 h-14 bg-blue-600 text-white rounded-2xl flex items-center justify-center text-2xl font-extrabold mb-4 shadow-lg">1</div>
+      <h3 class="font-bold text-slate-900 mb-2">Sign Up</h3>
+      <p class="text-sm text-slate-500">Create your company account in under 2 minutes.</p>
+    </div>
+  
+    <div class="flex flex-col items-center text-center">
+      <div class="w-14 h-14 bg-blue-600 text-white rounded-2xl flex items-center justify-center text-2xl font-extrabold mb-4 shadow-lg">2</div>
+      <h3 class="font-bold text-slate-900 mb-2">Add Your Team</h3>
+      <p class="text-sm text-slate-500">Invite employees and set their starting balance.</p>
+    </div>
+  
+    <div class="flex flex-col items-center text-center">
+      <div class="w-14 h-14 bg-blue-600 text-white rounded-2xl flex items-center justify-center text-2xl font-extrabold mb-4 shadow-lg">3</div>
+      <h3 class="font-bold text-slate-900 mb-2">Start Tracking</h3>
+      <p class="text-sm text-slate-500">Employees submit expenses. You approve. Done.</p>
+    </div>
+  </div>
       </div>
     </section>
 
@@ -278,11 +389,67 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <section id="social-proof-section" class="py-16 sm:py-20 bg-white">
       <div class="max-w-5xl mx-auto px-4 sm:px-6">
         <div class="text-center mb-12">
-          <h2 data-i18n="socialProof.title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3"></h2>
-          <p data-i18n="socialProof.subtitle" class="text-slate-500"></p>
+          <h2 data-i18n="socialProof.title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3">Trusted by Modern Teams</h2>
+          <p data-i18n="socialProof.subtitle" class="text-slate-500">Join businesses across Saudi Arabia and beyond who switched to PettyCash.</p>
         </div>
-        <div id="social-proof-stats" class="grid grid-cols-2 lg:grid-cols-4 gap-6 mb-12 min-h-[80px]"></div>
-        <div id="social-proof-testimonials" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 min-h-[200px]"></div>
+        <div id="social-proof-stats" class="grid grid-cols-2 lg:grid-cols-4 gap-6 mb-12 min-h-[80px]">
+    <div class="text-center">
+      <div class="text-3xl sm:text-4xl font-extrabold text-blue-600">500+</div>
+      <div class="text-sm text-slate-500 mt-1">Active Users</div>
+    </div>
+  
+    <div class="text-center">
+      <div class="text-3xl sm:text-4xl font-extrabold text-blue-600">50K+</div>
+      <div class="text-sm text-slate-500 mt-1">Expenses Tracked</div>
+    </div>
+  
+    <div class="text-center">
+      <div class="text-3xl sm:text-4xl font-extrabold text-blue-600">99.9%</div>
+      <div class="text-sm text-slate-500 mt-1">Uptime</div>
+    </div>
+  
+    <div class="text-center">
+      <div class="text-3xl sm:text-4xl font-extrabold text-blue-600">4.8/5</div>
+      <div class="text-sm text-slate-500 mt-1">User Rating</div>
+    </div>
+  </div>
+        <div id="social-proof-testimonials" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 min-h-[200px]">
+    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6">
+      <div class="flex gap-1 mb-3"><svg class="text-yellow-400" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg class="text-yellow-400" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg class="text-yellow-400" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg class="text-yellow-400" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg class="text-yellow-400" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></div>
+      <p class="text-slate-700 text-sm leading-relaxed mb-4">"PettyCash cut our expense processing time by 80%. Approvals that took days now take seconds."</p>
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 font-bold text-sm">A</div>
+        <div>
+          <p class="font-semibold text-slate-900 text-sm">Ahmed Al-Qahtani</p>
+          <p class="text-xs text-slate-500">Finance Manager, Riyadh</p>
+        </div>
+      </div>
+    </div>
+  
+    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6">
+      <div class="flex gap-1 mb-3"><svg class="text-yellow-400" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg class="text-yellow-400" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg class="text-yellow-400" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg class="text-yellow-400" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg class="text-yellow-400" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></div>
+      <p class="text-slate-700 text-sm leading-relaxed mb-4">"Finally, no more lost receipts. Everything is tracked and reportable in real time."</p>
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 font-bold text-sm">S</div>
+        <div>
+          <p class="font-semibold text-slate-900 text-sm">Sara Al-Otaibi</p>
+          <p class="text-xs text-slate-500">Operations Director, Jeddah</p>
+        </div>
+      </div>
+    </div>
+  
+    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6">
+      <div class="flex gap-1 mb-3"><svg class="text-yellow-400" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg class="text-yellow-400" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg class="text-yellow-400" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg class="text-yellow-400" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg class="text-yellow-400" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></div>
+      <p class="text-slate-700 text-sm leading-relaxed mb-4">"The free plan is perfect for my team of 5. Setup took 2 minutes and we never looked back."</p>
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 font-bold text-sm">K</div>
+        <div>
+          <p class="font-semibold text-slate-900 text-sm">Khalid Al-Shehri</p>
+          <p class="text-xs text-slate-500">Small Business Owner, Dammam</p>
+        </div>
+      </div>
+    </div>
+  </div>
       </div>
     </section>
 
@@ -290,10 +457,46 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <section id="tools-showcase-section" class="py-16 sm:py-20 bg-slate-50">
       <div class="max-w-5xl mx-auto px-4 sm:px-6">
         <div class="text-center mb-12">
-          <h2 data-i18n="toolsShowcase.title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3"></h2>
-          <p data-i18n="toolsShowcase.subtitle" class="text-slate-500"></p>
+          <h2 data-i18n="toolsShowcase.title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3">Free Business Tools</h2>
+          <p data-i18n="toolsShowcase.subtitle" class="text-slate-500">Beyond the Petty Cash System, we offer free tools to help your business grow.</p>
         </div>
-        <div id="tools-showcase-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 min-h-[200px]"></div>
+        <div id="tools-showcase-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 min-h-[200px]">
+    <a href="./tools/saudi-invoice-generator.html" class="group block bg-gradient-to-br from-slate-50 to-blue-50 border border-slate-200 rounded-2xl p-6 hover:shadow-lg hover:border-blue-300 transition-all">
+      <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center mb-4 shadow-sm group-hover:scale-110 transition-transform"><svg class="text-blue-600" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg></div>
+      <h3 class="font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">Saudi Invoice Generator</h3>
+      <p class="text-sm text-slate-500 leading-relaxed">Create VAT-compliant invoices with QR codes. Free PDF and PNG export.</p>
+    </a>
+  
+    <a href="./tools/receipt-generator.html" class="group block bg-gradient-to-br from-slate-50 to-blue-50 border border-slate-200 rounded-2xl p-6 hover:shadow-lg hover:border-blue-300 transition-all">
+      <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center mb-4 shadow-sm group-hover:scale-110 transition-transform"><svg class="text-blue-600" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg></div>
+      <h3 class="font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">Receipt Generator</h3>
+      <p class="text-sm text-slate-500 leading-relaxed">Generate professional receipts in seconds. Bilingual with PDF export.</p>
+    </a>
+  
+    <a href="./tools/petty-cash-voucher-generator.html" class="group block bg-gradient-to-br from-slate-50 to-blue-50 border border-slate-200 rounded-2xl p-6 hover:shadow-lg hover:border-blue-300 transition-all">
+      <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center mb-4 shadow-sm group-hover:scale-110 transition-transform"><svg class="text-blue-600" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"></path><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"></path><path d="M18 12a2 2 0 0 0 0 4h4v-4z"></path></svg></div>
+      <h3 class="font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">Petty Cash Voucher</h3>
+      <p class="text-sm text-slate-500 leading-relaxed">Create petty cash vouchers with QR codes. Print or export as PDF.</p>
+    </a>
+  
+    <a href="./pdf-tools/index.html" class="group block bg-gradient-to-br from-slate-50 to-blue-50 border border-slate-200 rounded-2xl p-6 hover:shadow-lg hover:border-blue-300 transition-all">
+      <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center mb-4 shadow-sm group-hover:scale-110 transition-transform"><svg class="text-blue-600" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></div>
+      <h3 class="font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">PDF Tools</h3>
+      <p class="text-sm text-slate-500 leading-relaxed">Merge, split, compress, convert, and edit PDF files - all free, all online.</p>
+    </a>
+  
+    <a href="#" class="group block bg-gradient-to-br from-slate-50 to-blue-50 border border-slate-200 rounded-2xl p-6 hover:shadow-lg hover:border-blue-300 transition-all">
+      <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center mb-4 shadow-sm group-hover:scale-110 transition-transform"><svg class="text-blue-600" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z"></path><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z"></path></svg></div>
+      <h3 class="font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">AI Assistant</h3>
+      <p class="text-sm text-slate-500 leading-relaxed">Get instant answers about petty cash, invoices, and expense management.</p>
+    </a>
+  
+    <a href="./blog.html" class="group block bg-gradient-to-br from-slate-50 to-blue-50 border border-slate-200 rounded-2xl p-6 hover:shadow-lg hover:border-blue-300 transition-all">
+      <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center mb-4 shadow-sm group-hover:scale-110 transition-transform"><svg class="text-blue-600" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg></div>
+      <h3 class="font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">Business Blog</h3>
+      <p class="text-sm text-slate-500 leading-relaxed">Tips, guides, and best practices for managing company expenses.</p>
+    </a>
+  </div>
       </div>
     </section>
 
@@ -301,13 +504,37 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <section id="templates-teaser-section" class="py-16 sm:py-20 bg-white">
       <div class="max-w-5xl mx-auto px-4 sm:px-6">
         <div class="text-center mb-12">
-          <h2 data-i18n="templatesTeaser.title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3"></h2>
-          <p data-i18n="templatesTeaser.subtitle" class="text-slate-500"></p>
+          <h2 data-i18n="templatesTeaser.title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3">Free Templates &amp; Downloads</h2>
+          <p data-i18n="templatesTeaser.subtitle" class="text-slate-500">Professional templates for petty cash, expense tracking, and financial reporting — all free.</p>
         </div>
-        <div id="templates-teaser-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 min-h-[150px]"></div>
+        <div id="templates-teaser-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 min-h-[150px]">
+    <div class="bg-gradient-to-br from-slate-50 to-blue-50 border border-slate-200 rounded-2xl p-5 hover:shadow-md hover:border-blue-200 transition-all">
+      <div class="w-10 h-10 bg-white rounded-xl flex items-center justify-center mb-3 shadow-sm"><svg class="text-blue-600" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg></div>
+      <h3 class="font-bold text-slate-900 text-sm mb-1">Petty Cash Excel Template</h3>
+      <p class="text-xs text-slate-500 leading-relaxed">Track balances and expenses in Excel.</p>
+    </div>
+  
+    <div class="bg-gradient-to-br from-slate-50 to-blue-50 border border-slate-200 rounded-2xl p-5 hover:shadow-md hover:border-blue-200 transition-all">
+      <div class="w-10 h-10 bg-white rounded-xl flex items-center justify-center mb-3 shadow-sm"><svg class="text-blue-600" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg></div>
+      <h3 class="font-bold text-slate-900 text-sm mb-1">Expense Approval Form</h3>
+      <p class="text-xs text-slate-500 leading-relaxed">Standard approval form template.</p>
+    </div>
+  
+    <div class="bg-gradient-to-br from-slate-50 to-blue-50 border border-slate-200 rounded-2xl p-5 hover:shadow-md hover:border-blue-200 transition-all">
+      <div class="w-10 h-10 bg-white rounded-xl flex items-center justify-center mb-3 shadow-sm"><svg class="text-blue-600" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg></div>
+      <h3 class="font-bold text-slate-900 text-sm mb-1">Petty Cash Policy PDF</h3>
+      <p class="text-xs text-slate-500 leading-relaxed">Ready-to-use policy document.</p>
+    </div>
+  
+    <div class="bg-gradient-to-br from-slate-50 to-blue-50 border border-slate-200 rounded-2xl p-5 hover:shadow-md hover:border-blue-200 transition-all">
+      <div class="w-10 h-10 bg-white rounded-xl flex items-center justify-center mb-3 shadow-sm"><svg class="text-blue-600" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg></div>
+      <h3 class="font-bold text-slate-900 text-sm mb-1">Internal Audit Checklist</h3>
+      <p class="text-xs text-slate-500 leading-relaxed">Ensure compliance with this checklist.</p>
+    </div>
+  </div>
         <div class="text-center mt-8">
           <a href="/en/templates/" class="inline-flex items-center gap-2 text-blue-600 font-semibold text-sm hover:underline">
-            <span data-i18n="templatesTeaser.viewAll"></span>
+            <span data-i18n="templatesTeaser.viewAll">Browse All Templates</span>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
           </a>
         </div>
@@ -319,13 +546,31 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
         <div class="inline-flex items-center gap-2 bg-white/20 rounded-full px-4 py-1.5 mb-6">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z"></path><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z"></path></svg>
-          <span data-i18n="aiTeaser.badge" class="text-xs font-semibold"></span>
+          <span data-i18n="aiTeaser.badge" class="text-xs font-semibold">AI-Powered</span>
         </div>
-        <h2 data-i18n="aiTeaser.title" class="text-2xl sm:text-4xl font-extrabold mb-4"></h2>
-        <p data-i18n="aiTeaser.subtitle" class="text-lg text-purple-100 max-w-2xl mx-auto mb-10"></p>
-        <div id="ai-teaser-grid" class="grid sm:grid-cols-3 gap-5 mb-10 min-h-[150px]"></div>
+        <h2 data-i18n="aiTeaser.title" class="text-2xl sm:text-4xl font-extrabold mb-4">Meet Your AI Finance Assistant</h2>
+        <p data-i18n="aiTeaser.subtitle" class="text-lg text-purple-100 max-w-2xl mx-auto mb-10">Smart insights, automatic categorization, and instant answers about your expenses — powered by AI.</p>
+        <div id="ai-teaser-grid" class="grid sm:grid-cols-3 gap-5 mb-10 min-h-[150px]">
+    <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-5 text-center">
+      <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center mb-3 mx-auto"><svg class="text-white" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z"></path><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z"></path></svg></div>
+      <h3 class="font-bold text-white mb-2">Expense Analyzer</h3>
+      <p class="text-sm text-purple-100 leading-relaxed">AI categorizes and analyzes spending patterns automatically.</p>
+    </div>
+  
+    <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-5 text-center">
+      <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center mb-3 mx-auto"><svg class="text-white" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg></div>
+      <h3 class="font-bold text-white mb-2">Receipt Scanner</h3>
+      <p class="text-sm text-purple-100 leading-relaxed">Extract data from receipts with AI-powered OCR.</p>
+    </div>
+  
+    <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-5 text-center">
+      <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center mb-3 mx-auto"><svg class="text-white" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg></div>
+      <h3 class="font-bold text-white mb-2">Policy Generator</h3>
+      <p class="text-sm text-purple-100 leading-relaxed">Generate custom expense policies with AI in seconds.</p>
+    </div>
+  </div>
         <a href="/en/ai/" class="inline-flex items-center gap-2 bg-white text-purple-700 font-bold px-8 py-3.5 rounded-xl hover:bg-purple-50 transition-colors text-base shadow-lg">
-          <span data-i18n="aiTeaser.cta"></span>
+          <span data-i18n="aiTeaser.cta">Explore AI Features</span>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
         </a>
       </div>
@@ -335,13 +580,33 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <section id="comparison-section" class="py-16 sm:py-20 bg-slate-50">
       <div class="max-w-4xl mx-auto px-4 sm:px-6">
         <div class="text-center mb-12">
-          <h2 data-i18n="comparison.title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3"></h2>
-          <p data-i18n="comparison.subtitle" class="text-slate-500"></p>
+          <h2 data-i18n="comparison.title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3">Excel vs. Petty Cash System</h2>
+          <p data-i18n="comparison.subtitle" class="text-slate-500">Still managing expenses in spreadsheets? See what you're missing.</p>
         </div>
-        <div id="comparison-grid" class="grid sm:grid-cols-2 gap-6 min-h-[300px]"></div>
+        <div id="comparison-grid" class="grid sm:grid-cols-2 gap-6 min-h-[300px]">
+    <div class="bg-white border-2 border-red-100 rounded-2xl p-6">
+      <div class="flex items-center gap-3 mb-5">
+        <div class="w-10 h-10 bg-red-100 rounded-xl flex items-center justify-center"><svg class="text-red-500" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg></div>
+        <h3 class="font-bold text-lg text-slate-900">Excel / Spreadsheets</h3>
+      </div>
+      <ul class="space-y-3">
+        <li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-red-400 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>Manual data entry - prone to typos</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-red-400 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>No real-time balance tracking</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-red-400 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>Receipts get lost or damaged</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-red-400 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>Hard to share with the team</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-red-400 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>No approval workflow</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-red-400 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>Difficult to audit</li>
+      </ul>
+    </div>
+  
+    <div class="bg-white border-2 border-green-100 rounded-2xl p-6 shadow-lg">
+      <div class="flex items-center gap-3 mb-5">
+        <div class="w-10 h-10 bg-green-100 rounded-xl flex items-center justify-center"><svg class="text-green-600" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg></div>
+        <h3 class="font-bold text-lg text-slate-900">Petty Cash System</h3>
+      </div>
+      <ul class="space-y-3">
+        <li class="flex items-start gap-2 text-sm text-slate-700"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>Auto-calculated balances - no errors</li><li class="flex items-start gap-2 text-sm text-slate-700"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>Real-time dashboard for everyone</li><li class="flex items-start gap-2 text-sm text-slate-700"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>Receipt photos stored securely</li><li class="flex items-start gap-2 text-sm text-slate-700"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>Team access from any device</li><li class="flex items-start gap-2 text-sm text-slate-700"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>One-tap approval workflow</li><li class="flex items-start gap-2 text-sm text-slate-700"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>Full audit trail with timestamps</li>
+      </ul>
+    </div>
+  </div>
         <div class="text-center mt-8">
           <a href="/en/compare/" class="inline-flex items-center gap-2 text-blue-600 font-semibold text-sm hover:underline">
-            <span data-i18n="comparison.viewAll"></span>
+            <span data-i18n="comparison.viewAll">See All Comparisons</span>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
           </a>
         </div>
@@ -352,14 +617,66 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <section id="pricing-preview-section" class="py-16 sm:py-20 bg-white">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="text-center mb-12">
-          <h2 data-i18n="pricing.title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3"></h2>
-          <p data-i18n="pricing.subtitle" class="text-slate-500"></p>
+          <h2 data-i18n="pricing.title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3">Simple Pricing</h2>
+          <p data-i18n="pricing.subtitle" class="text-slate-500">No hidden fees. No surprises.</p>
         </div>
-        <div id="pricing-preview-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 items-start min-h-[300px]"></div>
-        <p id="pricing-preview-note" class="text-center text-slate-600 text-sm mt-10"></p>
+        <div id="pricing-preview-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 items-start min-h-[300px]">
+    <div class="border border-slate-200 rounded-2xl p-6 ">
+      
+      <h3 class="font-bold text-lg text-slate-900 mb-1">Free</h3>
+      <div class="mb-4">
+        <span class="text-3xl font-extrabold text-slate-900">SAR 0</span>
+        <span class="text-sm text-slate-500"> / forever</span>
+      </div>
+      <ul class="space-y-2 mb-6">
+        <li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Up to 5 employees</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Expense submission</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Manager approval</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Receipt photos</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Basic reports</li>
+      </ul>
+      <a href="https://pattycashsystem.web.app/register" class="block text-center w-full py-2.5 rounded-xl font-semibold text-sm transition-colors bg-slate-100 text-slate-700 hover:bg-slate-200">Start Free</a>
+    </div>
+  
+    <div class="border border-slate-200 rounded-2xl p-6 ">
+      
+      <h3 class="font-bold text-lg text-slate-900 mb-1">Basic</h3>
+      <div class="mb-4">
+        <span class="text-3xl font-extrabold text-slate-900">SAR 50</span>
+        <span class="text-sm text-slate-500"> / per 10 days</span>
+      </div>
+      <ul class="space-y-2 mb-6">
+        <li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Up to 5 employees</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Expense submission</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Manager approval</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Receipt upload</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Reports</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Excel export</li>
+      </ul>
+      <a href="https://pattycashsystem.web.app/register" class="block text-center w-full py-2.5 rounded-xl font-semibold text-sm transition-colors bg-slate-100 text-slate-700 hover:bg-slate-200">Get Basic</a>
+    </div>
+  
+    <div class="border border-blue-500 border-2 shadow-lg rounded-2xl p-6 relative">
+      <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full whitespace-nowrap z-10">Popular</span>
+      <h3 class="font-bold text-lg text-slate-900 mb-1">Pro</h3>
+      <div class="mb-4">
+        <span class="text-3xl font-extrabold text-slate-900">SAR 100</span>
+        <span class="text-sm text-slate-500"> / per 100 days</span>
+      </div>
+      <ul class="space-y-2 mb-6">
+        <li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Up to 20 employees</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>All Basic features</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Receipt upload</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Reports &amp; export</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Expense items</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Priority support</li>
+      </ul>
+      <a href="https://pattycashsystem.web.app/register" class="block text-center w-full py-2.5 rounded-xl font-semibold text-sm transition-colors bg-blue-600 text-white hover:bg-blue-700">Get Pro</a>
+    </div>
+  
+    <div class="border border-slate-200 rounded-2xl p-6 relative">
+      <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full whitespace-nowrap z-10">Best Value</span>
+      <h3 class="font-bold text-lg text-slate-900 mb-1">Premium</h3>
+      <div class="mb-4">
+        <span class="text-3xl font-extrabold text-slate-900">SAR 2,000</span>
+        <span class="text-sm text-slate-500"> / per year</span>
+      </div>
+      <ul class="space-y-2 mb-6">
+        <li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Up to 200 employees</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>All Pro features</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Multi-branch</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Advanced reports</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Full Excel export</li><li class="flex items-start gap-2 text-sm text-slate-600"><svg class="text-green-500 shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>Dedicated support</li>
+      </ul>
+      <a href="https://pattycashsystem.web.app/register" class="block text-center w-full py-2.5 rounded-xl font-semibold text-sm transition-colors bg-slate-100 text-slate-700 hover:bg-slate-200">Get Premium</a>
+    </div>
+  </div>
+        <p id="pricing-preview-note" class="text-center text-slate-600 text-sm mt-10">All plans include free setup. No credit card required to get started.</p>
         <div class="text-center mt-6">
           <a href="/en/pricing.html" class="inline-flex items-center gap-2 text-blue-600 font-semibold text-sm hover:underline">
-            <span data-i18n="pricing.viewAll"></span>
+            <span data-i18n="pricing.viewAll">Compare All Plans</span>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
           </a>
         </div>
@@ -369,8 +686,48 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <!-- 12. FAQ -->
     <section id="faq-section" class="py-16 sm:py-20 bg-slate-50">
       <div class="max-w-3xl mx-auto px-4 sm:px-6">
-        <h2 data-i18n="faq.title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 text-center mb-10"></h2>
-        <div id="faq-list" class="space-y-3 min-h-[200px]"></div>
+        <h2 data-i18n="faq.title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 text-center mb-10">Common questions</h2>
+        <div id="faq-list" class="space-y-3 min-h-[200px]">
+    <div class="border border-slate-200 rounded-xl overflow-hidden">
+      <button data-faq-toggle="" class="w-full flex items-center justify-between px-5 py-4 text-start font-semibold text-slate-800 hover:bg-slate-50 transition-colors">
+        <span>Is it free?</span>
+        <svg data-faq-icon="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      <div class="hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed whitespace-pre-line">Yes, the Free plan is completely free with up to 5 employees. No credit card needed.</div>
+    </div>
+  
+    <div class="border border-slate-200 rounded-xl overflow-hidden">
+      <button data-faq-toggle="" class="w-full flex items-center justify-between px-5 py-4 text-start font-semibold text-slate-800 hover:bg-slate-50 transition-colors">
+        <span>Do I need to install anything?</span>
+        <svg data-faq-icon="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      <div class="hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed whitespace-pre-line">No. It works on any browser. You can also install it on Android as an app.</div>
+    </div>
+  
+    <div class="border border-slate-200 rounded-xl overflow-hidden">
+      <button data-faq-toggle="" class="w-full flex items-center justify-between px-5 py-4 text-start font-semibold text-slate-800 hover:bg-slate-50 transition-colors">
+        <span>Is my data safe?</span>
+        <svg data-faq-icon="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      <div class="hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed whitespace-pre-line">Yes. All data is stored securely on Google Firebase with encryption.</div>
+    </div>
+  
+    <div class="border border-slate-200 rounded-xl overflow-hidden">
+      <button data-faq-toggle="" class="w-full flex items-center justify-between px-5 py-4 text-start font-semibold text-slate-800 hover:bg-slate-50 transition-colors">
+        <span>Can I use it in Arabic?</span>
+        <svg data-faq-icon="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      <div class="hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed whitespace-pre-line">Yes. The app fully supports Arabic, Urdu, Hindi, and English with proper RTL layout.</div>
+    </div>
+  
+    <div class="border border-slate-200 rounded-xl overflow-hidden">
+      <button data-faq-toggle="" class="w-full flex items-center justify-between px-5 py-4 text-start font-semibold text-slate-800 hover:bg-slate-50 transition-colors">
+        <span>How many employees can I add?</span>
+        <svg data-faq-icon="" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      <div class="hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed whitespace-pre-line">Free plan allows up to 5 employees. Basic plan allows up to 50.</div>
+    </div>
+  </div>
       </div>
     </section>
 
@@ -381,15 +738,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <div>
             <div class="flex items-center gap-2 mb-1">
               <svg class="text-blue-600" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
-              <span data-i18n="articles.blogLabel" class="text-xs font-bold text-blue-600 uppercase tracking-widest"></span>
+              <span data-i18n="articles.blogLabel" class="text-xs font-bold text-blue-600 uppercase tracking-widest">Blog</span>
             </div>
-            <h2 data-i18n="articles.title" class="text-2xl sm:text-3xl font-extrabold text-slate-900"></h2>
+            <h2 data-i18n="articles.title" class="text-2xl sm:text-3xl font-extrabold text-slate-900">Latest Articles</h2>
           </div>
-          <a href="/en/blog.html" class="hidden sm:inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:underline"><span data-i18n="articles.viewAll"></span> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+          <a href="/en/blog.html" class="hidden sm:inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:underline"><span data-i18n="articles.viewAll">View all</span> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
         </div>
         <div id="articles-grid" class="grid sm:grid-cols-3 gap-5 min-h-[200px]"></div>
         <div class="text-center mt-6 sm:hidden">
-          <a href="/en/blog.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:underline"><span data-i18n="articles.viewAll"></span> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+          <a href="/en/blog.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:underline"><span data-i18n="articles.viewAll">View all</span> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
         </div>
       </div>
     </section>
@@ -397,15 +754,64 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <!-- 14. CTA -->
     <section id="cta-section" class="py-16 sm:py-24 bg-blue-600 text-white text-center">
       <div class="max-w-2xl mx-auto px-4 sm:px-6">
-        <h2 data-i18n="cta.title" class="text-2xl sm:text-4xl font-extrabold mb-4"></h2>
-        <p data-i18n="cta.subtitle" class="text-blue-100 mb-8 text-lg"></p>
-        <a data-i18n="cta.button" href="https://pattycashsystem.web.app/register" class="inline-flex items-center gap-2 bg-white text-blue-700 font-bold px-10 py-4 rounded-xl hover:bg-blue-50 transition-colors text-lg shadow-xl"></a>
-        <p class="mt-4 text-sm text-blue-100" data-i18n="cta.microcopy"></p>
+        <h2 data-i18n="cta.title" class="text-2xl sm:text-4xl font-extrabold mb-4">Ready to get started?</h2>
+        <p data-i18n="cta.subtitle" class="text-blue-100 mb-8 text-lg">Join hundreds of businesses already using Petty Cash.</p>
+        <a data-i18n="cta.button" href="https://pattycashsystem.web.app/register" class="inline-flex items-center gap-2 bg-white text-blue-700 font-bold px-10 py-4 rounded-xl hover:bg-blue-50 transition-colors text-lg shadow-xl">Get Started Free</a>
+        <p class="mt-4 text-sm text-blue-100" data-i18n="cta.microcopy">Free forever • No credit card required • Setup in 2 minutes</p>
       </div>
     </section>
   </main>
 
-  <div id="footer"></div>
+  <div id="footer">
+    <footer class="bg-slate-900 text-slate-300 mt-auto">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div>
+            <div class="flex items-center gap-2 text-white font-bold text-lg mb-3">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path></svg>
+              <span>Petty Cash</span>
+            </div>
+            <p class="text-sm text-slate-400 leading-relaxed">Smart expense management for modern teams.</p>
+          </div>
+          <div>
+            <h3 class="text-white font-semibold mb-3 text-sm">Quick Links</h3>
+            <ul class="space-y-2 text-sm">
+              <li><a href="./" class="hover:text-white transition-colors">Home</a></li>
+              <li><a href="./features.html" class="hover:text-white transition-colors">Features</a></li>
+              <li><a href="./pricing.html" class="hover:text-white transition-colors">Pricing</a></li>
+              <li><a href="./tools/" class="hover:text-white transition-colors">Free Tools</a></li>
+              <li><a href="./blog.html" class="hover:text-white transition-colors">Blog</a></li>
+              <li><a href="./help.html" class="hover:text-white transition-colors">Help</a></li>
+              <li><a href="./about.html" class="hover:text-white transition-colors">About</a></li>
+              <li><a href="./contact.html" class="hover:text-white transition-colors">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-white font-semibold mb-3 text-sm">Resources</h3>
+            <ul class="space-y-2 text-sm">
+              <li><a href="./tools/" class="hover:text-white transition-colors">Business Tools</a></li>
+              <li><a href="./pdf-tools/" class="hover:text-white transition-colors">PDF Tools</a></li>
+              <li><a href="./templates/" class="hover:text-white transition-colors">Templates</a></li>
+              <li><a href="./industries/" class="hover:text-white transition-colors">Industries</a></li>
+              <li><a href="./compare/" class="hover:text-white transition-colors">Compare</a></li>
+              <li><a href="./ai/" class="hover:text-white transition-colors">AI Center</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-white font-semibold mb-3 text-sm">Contact</h3>
+            <ul class="space-y-2 text-sm">
+              <li><span class="text-slate-400">ashrafede@gmail.com</span></li>
+              <li><span class="text-slate-400"></span></li>
+            </ul>
+            <p class="mt-4 text-sm text-slate-400">2026 Petty Cash. All rights reserved.</p>
+          </div>
+        </div>
+        <div class="border-t border-slate-800 mt-10 pt-6 text-center text-sm text-slate-400">
+          © 2026 Petty Cash.
+        </div>
+      </div>
+    </footer>
+  </div>
   <script src="/js/translations.js" defer=""></script>
   <script src="/js/firebase.js" defer=""></script>
   <script src="/js/main.js" defer=""></script>

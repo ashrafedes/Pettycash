@@ -159,7 +159,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             rows.forEach(row=>{
               tableHTML+='<tr>';
               if(Array.isArray(row)) row.forEach(cell=>{
-                tableHTML+='<td style="border:1px solid #999;padding:3px 5px">'+String(cell||'').replace(/</g,'&lt;')+'</td>';
+                tableHTML+='<td style="border:1px solid #999;padding:3px 5px">'+String(cell||'').replace(/</g,'<')+'</td>';
               });
               tableHTML+='</tr>';
             });

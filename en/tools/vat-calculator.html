@@ -81,14 +81,65 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="alternate" hreflang="x-default" href="https://pettycash.site/">
 </head>
 <body class="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
-  <nav id="pctool-nav" data-base="../" class="bg-white/80 dark:bg-slate-900/80 backdrop-blur border-b border-slate-200 dark:border-slate-700 sticky top-0 z-50"></nav>
+  <nav id="pctool-nav" data-base="../" class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-100 shadow-sm">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex items-center justify-between h-16">
+          <a href="../" class="flex items-center gap-2 font-bold text-xl text-blue-600">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path></svg>
+            <span>Petty Cash</span>
+          </a>
+          <nav class="hidden md:flex items-center gap-1">
+            <a href="../" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">الرئيسية</a><a href="../features.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">المميزات</a><a href="../pricing.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">الأسعار</a><a href="../blog.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">المدونة</a><a href="../help.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">المساعدة</a><a href="../about.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">من نحن</a><a href="../contact.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">اتصل بنا</a>
+            <div class="relative">
+              <button id="pctool-tools-btn" class="flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
+                <span>الأدوات المجانية</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div id="pctool-tools-menu" class="hidden absolute top-full start-0 mt-1 w-auto bg-white border border-slate-200 rounded-lg shadow-lg p-1 z-50">
+                <a href="../tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات الأعمال</a><a href="../pdf-tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات PDF</a><a href="../templates/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">القوالب</a><a href="../industries/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">الصناعات</a><a href="../compare/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">المقارنة</a><a href="../ai/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مركز الذكاء الاصطناعي</a><a href="../tools/ai-presentation-generator.html" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مولد العروض التقديمية بالذكاء الاصطناعي</a>
+              </div>
+            </div>
+          </nav>
+          <div class="hidden md:flex items-center gap-2">
+            <a href="https://pattycashsystem.web.app/login" class="px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 rounded-lg transition-colors">تسجيل الدخول</a>
+            <a href="https://pattycashsystem.web.app/register" class="px-4 py-2 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors">ابدأ الآن</a>
+            <button id="pctool-theme" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300" aria-label="Toggle theme">🌙</button>
+            <label class="sr-only" for="pctool-lang-select">اللغة</label>
+            <select id="pctool-lang-select" class="text-xs font-semibold rounded-md border border-slate-200 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-100 px-2 py-1">
+              <option value="en">English</option>
+              <option value="ar" selected="">العربية</option>
+            </select>
+          </div>
+          <button id="pctool-mobile-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Toggle menu">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+      <div id="pctool-mobile-menu" class="hidden md:hidden border-t border-slate-100 bg-white px-4 py-4 space-y-1">
+        <a href="../" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">الرئيسية</a><a href="../features.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">المميزات</a><a href="../pricing.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">الأسعار</a><a href="../blog.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">المدونة</a><a href="../help.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">المساعدة</a><a href="../about.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">من نحن</a><a href="../contact.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">اتصل بنا</a>
+        <div class="px-3 py-2 text-sm font-semibold text-slate-900">الأدوات المجانية</div>
+        <a href="../tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات الأعمال</a><a href="../pdf-tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات PDF</a><a href="../templates/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">القوالب</a><a href="../industries/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">الصناعات</a><a href="../compare/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">المقارنة</a><a href="../ai/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مركز الذكاء الاصطناعي</a><a href="../tools/ai-presentation-generator.html" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مولد العروض التقديمية بالذكاء الاصطناعي</a>
+        <div class="pt-3 border-t border-slate-100 flex flex-col gap-2">
+          <a href="https://pattycashsystem.web.app/login" class="block text-center px-4 py-2.5 text-sm font-medium text-slate-700 border border-slate-200 rounded-lg">تسجيل الدخول</a>
+          <a href="https://pattycashsystem.web.app/register" class="block text-center px-4 py-2.5 text-sm font-semibold text-white bg-blue-600 rounded-lg">ابدأ الآن</a>
+          <button id="pctool-mobile-theme" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-center" aria-label="Toggle theme">🌙</button>
+          <div class="flex flex-col gap-1">
+            <label class="text-xs font-medium text-slate-500" for="pctool-mobile-lang">اللغة</label>
+            <select id="pctool-mobile-lang" class="w-full text-xs font-semibold rounded-md border border-slate-200 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-100 px-2 py-1">
+              <option value="en">English</option>
+              <option value="ar" selected="">العربية</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </nav>
 
   <main class="flex-1">
     <!-- Hero -->
     <section class="bg-gradient-to-br from-purple-600 via-purple-700 to-indigo-800 text-white py-16 text-center">
       <div class="max-w-2xl mx-auto px-4 sm:px-6">
-        <h1 class="text-3xl sm:text-4xl font-extrabold mb-3" data-i18n-en="Saudi VAT Calculator" data-i18n-ar="حاسبة ضريبة القيمة المضافة السعودية">Saudi VAT Calculator</h1>
-        <p class="text-purple-100 text-lg" data-i18n-en="Calculate 15% VAT on any amount — inclusive or exclusive." data-i18n-ar="احسب ضريبة القيمة المضافة 15% على أي مبلغ — شامل أو غير شامل.">Calculate 15% VAT on any amount — inclusive or exclusive.</p>
+        <h1 class="text-3xl sm:text-4xl font-extrabold mb-3" data-i18n-en="Saudi VAT Calculator" data-i18n-ar="حاسبة ضريبة القيمة المضافة السعودية">حاسبة ضريبة القيمة المضافة السعودية</h1>
+        <p class="text-purple-100 text-lg" data-i18n-en="Calculate 15% VAT on any amount — inclusive or exclusive." data-i18n-ar="احسب ضريبة القيمة المضافة 15% على أي مبلغ — شامل أو غير شامل.">احسب ضريبة القيمة المضافة 15% على أي مبلغ — شامل أو غير شامل.</p>
       </div>
     </section>
 
@@ -97,19 +148,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-lg border border-slate-200 dark:border-slate-700 p-8">
         <!-- Mode toggle -->
         <div class="flex gap-2 mb-6">
-          <button id="mode-exclusive" class="flex-1 py-2.5 rounded-xl font-semibold text-sm transition-colors bg-purple-600 text-white" data-i18n-en="Add VAT to amount" data-i18n-ar="أضف الضريبة للمبلغ">Add VAT to amount</button>
-          <button id="mode-inclusive" class="flex-1 py-2.5 rounded-xl font-semibold text-sm transition-colors bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300" data-i18n-en="Extract VAT from amount" data-i18n-ar="استخرج الضريبة من المبلغ">Extract VAT from amount</button>
+          <button id="mode-exclusive" class="flex-1 py-2.5 rounded-xl font-semibold text-sm transition-colors bg-purple-600 text-white" data-i18n-en="Add VAT to amount" data-i18n-ar="أضف الضريبة للمبلغ">أضف الضريبة للمبلغ</button>
+          <button id="mode-inclusive" class="flex-1 py-2.5 rounded-xl font-semibold text-sm transition-colors bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300" data-i18n-en="Extract VAT from amount" data-i18n-ar="استخرج الضريبة من المبلغ">استخرج الضريبة من المبلغ</button>
         </div>
 
         <!-- Amount input -->
         <div class="mb-6">
-          <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2" data-i18n-en="Amount (SAR)" data-i18n-ar="المبلغ (ريال)">Amount (SAR)</label>
+          <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2" data-i18n-en="Amount (SAR)" data-i18n-ar="المبلغ (ريال)">المبلغ (ريال)</label>
           <input type="number" id="vat-amount" value="1000" min="0" step="0.01" class="form-input text-lg font-semibold" placeholder="0.00">
         </div>
 
         <!-- VAT rate -->
         <div class="mb-6">
-          <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2" data-i18n-en="VAT Rate" data-i18n-ar="نسبة الضريبة">VAT Rate</label>
+          <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2" data-i18n-en="VAT Rate" data-i18n-ar="نسبة الضريبة">نسبة الضريبة</label>
           <div class="flex gap-2">
             <button class="vat-rate-btn px-4 py-2 rounded-lg text-sm font-semibold transition-colors bg-purple-100 dark:bg-slate-700 text-purple-700 dark:text-purple-300" data-rate="15">15%</button>
             <button class="vat-rate-btn px-4 py-2 rounded-lg text-sm font-semibold transition-colors bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300" data-rate="0">0%</button>
@@ -120,51 +171,51 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <!-- Results -->
         <div class="space-y-3 mt-8">
           <div class="flex justify-between items-center py-3 px-4 rounded-xl bg-slate-50 dark:bg-slate-700/50">
-            <span class="text-sm text-slate-500 dark:text-slate-400" data-i18n-en="Net Amount (excl. VAT)" data-i18n-ar="المبلغ الصافي (بدون ضريبة)">Net Amount (excl. VAT)</span>
-            <span id="result-net" class="text-lg font-bold text-slate-900 dark:text-white">0.00 SAR</span>
+            <span class="text-sm text-slate-500 dark:text-slate-400" data-i18n-en="Net Amount (excl. VAT)" data-i18n-ar="المبلغ الصافي (بدون ضريبة)">المبلغ الصافي (بدون ضريبة)</span>
+            <span id="result-net" class="text-lg font-bold text-slate-900 dark:text-white">1,000.00 SAR</span>
           </div>
           <div class="flex justify-between items-center py-3 px-4 rounded-xl bg-purple-50 dark:bg-slate-700/50">
-            <span class="text-sm text-purple-600 dark:text-purple-300" data-i18n-en="VAT Amount (15%)" data-i18n-ar="مبلغ الضريبة (15%)">VAT Amount (15%)</span>
-            <span id="result-vat" class="text-lg font-bold text-purple-700 dark:text-purple-300">0.00 SAR</span>
+            <span class="text-sm text-purple-600 dark:text-purple-300" data-i18n-en="VAT Amount (15%)" data-i18n-ar="مبلغ الضريبة (15%)">مبلغ الضريبة (15%)</span>
+            <span id="result-vat" class="text-lg font-bold text-purple-700 dark:text-purple-300">150.00 SAR</span>
           </div>
           <div class="flex justify-between items-center py-4 px-4 rounded-xl bg-purple-600 text-white">
-            <span class="text-sm font-semibold" data-i18n-en="Total Amount (incl. VAT)" data-i18n-ar="إجمالي المبلغ (شامل الضريبة)">Total Amount (incl. VAT)</span>
-            <span id="result-total" class="text-xl font-extrabold">0.00 SAR</span>
+            <span class="text-sm font-semibold" data-i18n-en="Total Amount (incl. VAT)" data-i18n-ar="إجمالي المبلغ (شامل الضريبة)">إجمالي المبلغ (شامل الضريبة)</span>
+            <span id="result-total" class="text-xl font-extrabold">1,150.00 SAR</span>
           </div>
         </div>
       </div>
 
       <!-- SEO Content -->
       <div class="mt-10 prose prose-slate dark:prose-invert max-w-none">
-        <h2 class="text-xl font-bold mb-3" data-i18n-en="About Saudi VAT" data-i18n-ar="عن ضريبة القيمة المضافة السعودية">About Saudi VAT</h2>
-        <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed" data-i18n-en="The Kingdom of Saudi Arabia introduced Value Added Tax (VAT) on January 1, 2018, at a rate of 5%. Effective July 1, 2020, the rate was increased to 15% by the Zakat, Tax and Customs Authority (ZATCA). VAT applies to most goods and services sold or consumed in Saudi Arabia, with certain exceptions such as financial services, healthcare, and education." data-i18n-ar="بدأ تطبيق ضريبة القيمة المضافة في المملكة العربية السعودية في 1 يناير 2018 بنسبة 5%. اعتباراً من 1 يوليو 2020، تم رفع النسبة إلى 15% من قبل هيئة الزكاة والضريبة والجمارك. تُطبق الضريبة على معظم السلع والخدمات المباعة أو المستهلكة في السعودية، مع استثناءات معينة مثل الخدمات المالية والرعاية الصحية والتعليم.">The Kingdom of Saudi Arabia introduced Value Added Tax (VAT) on January 1, 2018, at a rate of 5%. Effective July 1, 2020, the rate was increased to 15% by the Zakat, Tax and Customs Authority (ZATCA). VAT applies to most goods and services sold or consumed in Saudi Arabia, with certain exceptions such as financial services, healthcare, and education.</p>
+        <h2 class="text-xl font-bold mb-3" data-i18n-en="About Saudi VAT" data-i18n-ar="عن ضريبة القيمة المضافة السعودية">عن ضريبة القيمة المضافة السعودية</h2>
+        <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed" data-i18n-en="The Kingdom of Saudi Arabia introduced Value Added Tax (VAT) on January 1, 2018, at a rate of 5%. Effective July 1, 2020, the rate was increased to 15% by the Zakat, Tax and Customs Authority (ZATCA). VAT applies to most goods and services sold or consumed in Saudi Arabia, with certain exceptions such as financial services, healthcare, and education." data-i18n-ar="بدأ تطبيق ضريبة القيمة المضافة في المملكة العربية السعودية في 1 يناير 2018 بنسبة 5%. اعتباراً من 1 يوليو 2020، تم رفع النسبة إلى 15% من قبل هيئة الزكاة والضريبة والجمارك. تُطبق الضريبة على معظم السلع والخدمات المباعة أو المستهلكة في السعودية، مع استثناءات معينة مثل الخدمات المالية والرعاية الصحية والتعليم.">بدأ تطبيق ضريبة القيمة المضافة في المملكة العربية السعودية في 1 يناير 2018 بنسبة 5%. اعتباراً من 1 يوليو 2020، تم رفع النسبة إلى 15% من قبل هيئة الزكاة والضريبة والجمارك. تُطبق الضريبة على معظم السلع والخدمات المباعة أو المستهلكة في السعودية، مع استثناءات معينة مثل الخدمات المالية والرعاية الصحية والتعليم.</p>
       </div>
 
       <!-- FAQ -->
       <div class="mt-10">
-        <h2 class="text-xl font-bold mb-4" data-i18n-en="Frequently Asked Questions" data-i18n-ar="الأسئلة الشائعة">Frequently Asked Questions</h2>
+        <h2 class="text-xl font-bold mb-4" data-i18n-en="Frequently Asked Questions" data-i18n-ar="الأسئلة الشائعة">الأسئلة الشائعة</h2>
         <div class="space-y-3" id="faq-container">
           <details class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-4">
-            <summary class="font-semibold cursor-pointer text-sm" data-i18n-en="What is the VAT rate in Saudi Arabia?" data-i18n-ar="ما هي نسبة ضريبة القيمة المضافة في السعودية؟">What is the VAT rate in Saudi Arabia?</summary>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400" data-i18n-en="The standard VAT rate in Saudi Arabia is 15% as of July 1, 2020, set by ZATCA." data-i18n-ar="نسبة ضريبة القيمة المضافة القياسية في السعودية هي 15% اعتباراً من 1 يوليو 2020، حددتها هيئة الزكاة والضريبة والجمارك.">The standard VAT rate in Saudi Arabia is 15% as of July 1, 2020, set by ZATCA.</p>
+            <summary class="font-semibold cursor-pointer text-sm" data-i18n-en="What is the VAT rate in Saudi Arabia?" data-i18n-ar="ما هي نسبة ضريبة القيمة المضافة في السعودية؟">ما هي نسبة ضريبة القيمة المضافة في السعودية؟</summary>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400" data-i18n-en="The standard VAT rate in Saudi Arabia is 15% as of July 1, 2020, set by ZATCA." data-i18n-ar="نسبة ضريبة القيمة المضافة القياسية في السعودية هي 15% اعتباراً من 1 يوليو 2020، حددتها هيئة الزكاة والضريبة والجمارك.">نسبة ضريبة القيمة المضافة القياسية في السعودية هي 15% اعتباراً من 1 يوليو 2020، حددتها هيئة الزكاة والضريبة والجمارك.</p>
           </details>
           <details class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-4">
-            <summary class="font-semibold cursor-pointer text-sm" data-i18n-en="What is the difference between VAT inclusive and exclusive?" data-i18n-ar="ما الفرق بين الضريبة الشاملة وغير الشاملة؟">What is the difference between VAT inclusive and exclusive?</summary>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400" data-i18n-en="VAT exclusive means the VAT is added on top of the base amount. VAT inclusive means the VAT is already included in the stated amount." data-i18n-ar="الضريبة غير الشاملة تعني أن الضريبة تُضاف فوق المبلغ الأساسي. الضريبة الشاملة تعني أن الضريبة مدرجة بالفعل في المبلغ المذكور.">VAT exclusive means the VAT is added on top of the base amount. VAT inclusive means the VAT is already included in the stated amount.</p>
+            <summary class="font-semibold cursor-pointer text-sm" data-i18n-en="What is the difference between VAT inclusive and exclusive?" data-i18n-ar="ما الفرق بين الضريبة الشاملة وغير الشاملة؟">ما الفرق بين الضريبة الشاملة وغير الشاملة؟</summary>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400" data-i18n-en="VAT exclusive means the VAT is added on top of the base amount. VAT inclusive means the VAT is already included in the stated amount." data-i18n-ar="الضريبة غير الشاملة تعني أن الضريبة تُضاف فوق المبلغ الأساسي. الضريبة الشاملة تعني أن الضريبة مدرجة بالفعل في المبلغ المذكور.">الضريبة غير الشاملة تعني أن الضريبة تُضاف فوق المبلغ الأساسي. الضريبة الشاملة تعني أن الضريبة مدرجة بالفعل في المبلغ المذكور.</p>
           </details>
           <details class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-4">
-            <summary class="font-semibold cursor-pointer text-sm" data-i18n-en="Is this VAT calculator free to use?" data-i18n-ar="هل حاسبة الضريبة هذه مجانية؟">Is this VAT calculator free to use?</summary>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400" data-i18n-en="Yes, completely free with no signup required. All calculations happen in your browser." data-i18n-ar="نعم، مجانية تماماً وبدون تسجيل. جميع الحسابات تتم في متصفحك.">Yes, completely free with no signup required. All calculations happen in your browser.</p>
+            <summary class="font-semibold cursor-pointer text-sm" data-i18n-en="Is this VAT calculator free to use?" data-i18n-ar="هل حاسبة الضريبة هذه مجانية؟">هل حاسبة الضريبة هذه مجانية؟</summary>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400" data-i18n-en="Yes, completely free with no signup required. All calculations happen in your browser." data-i18n-ar="نعم، مجانية تماماً وبدون تسجيل. جميع الحسابات تتم في متصفحك.">نعم، مجانية تماماً وبدون تسجيل. جميع الحسابات تتم في متصفحك.</p>
           </details>
         </div>
       </div>
 
       <!-- Soft CTA -->
       <div class="mt-10 bg-gradient-to-br from-blue-600 to-indigo-700 rounded-2xl p-8 text-center text-white">
-        <h3 class="text-xl font-bold mb-2" data-i18n-en="Automate Your VAT Management" data-i18n-ar="أتمت إدارة ضريبتك">Automate Your VAT Management</h3>
-        <p class="text-blue-100 text-sm mb-4" data-i18n-en="PettyCash automatically calculates VAT on every transaction and generates ZATCA-compliant reports." data-i18n-ar="يحسب PettyCash تلقائياً الضريبة على كل معاملة وينشئ تقارير متوافقة مع هيئة الزكاة والضريبة والجمارك.">PettyCash automatically calculates VAT on every transaction and generates ZATCA-compliant reports.</p>
-        <a href="https://pattycashsystem.web.app/register" class="inline-flex items-center gap-2 bg-white text-blue-700 font-bold px-6 py-3 rounded-xl hover:bg-blue-50 transition-colors text-sm" data-i18n-en="Try PettyCash Free" data-i18n-ar="جرب PettyCash مجاناً">Try PettyCash Free</a>
-        <p class="mt-3 text-xs text-blue-200" data-i18n-en="Free forever • No credit card required • Setup in 2 minutes" data-i18n-ar="مجاني للأبد • بدون بطاقة ائتمان • الإعداد في دقيقتين">Free forever • No credit card required • Setup in 2 minutes</p>
+        <h3 class="text-xl font-bold mb-2" data-i18n-en="Automate Your VAT Management" data-i18n-ar="أتمت إدارة ضريبتك">أتمت إدارة ضريبتك</h3>
+        <p class="text-blue-100 text-sm mb-4" data-i18n-en="PettyCash automatically calculates VAT on every transaction and generates ZATCA-compliant reports." data-i18n-ar="يحسب PettyCash تلقائياً الضريبة على كل معاملة وينشئ تقارير متوافقة مع هيئة الزكاة والضريبة والجمارك.">يحسب PettyCash تلقائياً الضريبة على كل معاملة وينشئ تقارير متوافقة مع هيئة الزكاة والضريبة والجمارك.</p>
+        <a href="https://pattycashsystem.web.app/register" class="inline-flex items-center gap-2 bg-white text-blue-700 font-bold px-6 py-3 rounded-xl hover:bg-blue-50 transition-colors text-sm" data-i18n-en="Try PettyCash Free" data-i18n-ar="جرب PettyCash مجاناً">جرب PettyCash مجاناً</a>
+        <p class="mt-3 text-xs text-blue-200" data-i18n-en="Free forever • No credit card required • Setup in 2 minutes" data-i18n-ar="مجاني للأبد • بدون بطاقة ائتمان • الإعداد في دقيقتين">مجاني للأبد • بدون بطاقة ائتمان • الإعداد في دقيقتين</p>
       </div>
     </section>
   
@@ -188,7 +239,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   <footer class="bg-white dark:bg-slate-800 border-t border-slate-200 dark:border-slate-700 py-6 no-print">
     <div class="max-w-7xl mx-auto px-4 text-center text-xs text-slate-500 dark:text-slate-400">
-      <p data-i18n="tools.footer">© 2026 PettyCash.site — Free business tools.</p>
+      <p data-i18n="tools.footer">© 2026 PettyCash.site — أدوات الأعمال المجانية.</p>
     </div>
   </footer>
 

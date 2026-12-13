@@ -81,21 +81,192 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="alternate" hreflang="x-default" href="https://pettycash.site/">
 </head>
 <body class="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
-  <nav id="pctool-nav" data-base="../" class="bg-white/80 dark:bg-slate-900/80 backdrop-blur border-b border-slate-200 dark:border-slate-700 sticky top-0 z-50"></nav>
+  <nav id="pctool-nav" data-base="../" class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-100 shadow-sm">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex items-center justify-between h-16">
+          <a href="../" class="flex items-center gap-2 font-bold text-xl text-blue-600">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path></svg>
+            <span>Petty Cash</span>
+          </a>
+          <nav class="hidden md:flex items-center gap-1">
+            <a href="../" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">الرئيسية</a><a href="../features.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">المميزات</a><a href="../pricing.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">الأسعار</a><a href="../blog.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">المدونة</a><a href="../help.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">المساعدة</a><a href="../about.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">من نحن</a><a href="../contact.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">اتصل بنا</a>
+            <div class="relative">
+              <button id="pctool-tools-btn" class="flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
+                <span>الأدوات المجانية</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div id="pctool-tools-menu" class="hidden absolute top-full start-0 mt-1 w-auto bg-white border border-slate-200 rounded-lg shadow-lg p-1 z-50">
+                <a href="../tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات الأعمال</a><a href="../pdf-tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات PDF</a><a href="../templates/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">القوالب</a><a href="../industries/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">الصناعات</a><a href="../compare/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">المقارنة</a><a href="../ai/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مركز الذكاء الاصطناعي</a><a href="../tools/ai-presentation-generator.html" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مولد العروض التقديمية بالذكاء الاصطناعي</a>
+              </div>
+            </div>
+          </nav>
+          <div class="hidden md:flex items-center gap-2">
+            <a href="https://pattycashsystem.web.app/login" class="px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 rounded-lg transition-colors">تسجيل الدخول</a>
+            <a href="https://pattycashsystem.web.app/register" class="px-4 py-2 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors">ابدأ الآن</a>
+            <button id="pctool-theme" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300" aria-label="Toggle theme">🌙</button>
+            <label class="sr-only" for="pctool-lang-select">اللغة</label>
+            <select id="pctool-lang-select" class="text-xs font-semibold rounded-md border border-slate-200 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-100 px-2 py-1">
+              <option value="en">English</option>
+              <option value="ar" selected="">العربية</option>
+            </select>
+          </div>
+          <button id="pctool-mobile-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Toggle menu">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+      <div id="pctool-mobile-menu" class="hidden md:hidden border-t border-slate-100 bg-white px-4 py-4 space-y-1">
+        <a href="../" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">الرئيسية</a><a href="../features.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">المميزات</a><a href="../pricing.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">الأسعار</a><a href="../blog.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">المدونة</a><a href="../help.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">المساعدة</a><a href="../about.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">من نحن</a><a href="../contact.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">اتصل بنا</a>
+        <div class="px-3 py-2 text-sm font-semibold text-slate-900">الأدوات المجانية</div>
+        <a href="../tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات الأعمال</a><a href="../pdf-tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات PDF</a><a href="../templates/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">القوالب</a><a href="../industries/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">الصناعات</a><a href="../compare/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">المقارنة</a><a href="../ai/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مركز الذكاء الاصطناعي</a><a href="../tools/ai-presentation-generator.html" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مولد العروض التقديمية بالذكاء الاصطناعي</a>
+        <div class="pt-3 border-t border-slate-100 flex flex-col gap-2">
+          <a href="https://pattycashsystem.web.app/login" class="block text-center px-4 py-2.5 text-sm font-medium text-slate-700 border border-slate-200 rounded-lg">تسجيل الدخول</a>
+          <a href="https://pattycashsystem.web.app/register" class="block text-center px-4 py-2.5 text-sm font-semibold text-white bg-blue-600 rounded-lg">ابدأ الآن</a>
+          <button id="pctool-mobile-theme" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-center" aria-label="Toggle theme">🌙</button>
+          <div class="flex flex-col gap-1">
+            <label class="text-xs font-medium text-slate-500" for="pctool-mobile-lang">اللغة</label>
+            <select id="pctool-mobile-lang" class="w-full text-xs font-semibold rounded-md border border-slate-200 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-100 px-2 py-1">
+              <option value="en">English</option>
+              <option value="ar" selected="">العربية</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </nav>
 
   <main class="flex-1">
     <section class="bg-gradient-to-br from-teal-600 via-teal-700 to-cyan-800 text-white py-16 text-center">
       <div class="max-w-2xl mx-auto px-4 sm:px-6">
-        <h1 class="text-3xl sm:text-4xl font-extrabold mb-3" data-i18n-en="Internal Control Score Quiz" data-i18n-ar="اختبار نقاط الرقابة الداخلية">Internal Control Score Quiz</h1>
-        <p class="text-teal-100 text-lg" data-i18n-en="Assess your internal controls and get a score with recommendations." data-i18n-ar="قيّم نقاط الرقابة الداخلية واحصل على درجة وتوصيات.">Assess your internal controls and get a score with recommendations.</p>
+        <h1 class="text-3xl sm:text-4xl font-extrabold mb-3" data-i18n-en="Internal Control Score Quiz" data-i18n-ar="اختبار نقاط الرقابة الداخلية">اختبار نقاط الرقابة الداخلية</h1>
+        <p class="text-teal-100 text-lg" data-i18n-en="Assess your internal controls and get a score with recommendations." data-i18n-ar="قيّم نقاط الرقابة الداخلية واحصل على درجة وتوصيات.">قيّم نقاط الرقابة الداخلية واحصل على درجة وتوصيات.</p>
       </div>
     </section>
 
     <section class="py-12 sm:py-16 max-w-2xl mx-auto px-4 sm:px-6">
       <!-- Quiz -->
       <div id="quiz-container" class="bg-white dark:bg-slate-800 rounded-2xl shadow-lg border border-slate-200 dark:border-slate-700 p-8">
-        <div id="quiz-questions" class="space-y-6"></div>
-        <button id="calculate-btn" class="btn-primary w-full justify-center mt-8" data-i18n-en="Calculate My Score" data-i18n-ar="احسب درجتي">Calculate My Score</button>
+        <div id="quiz-questions" class="space-y-6">
+            <div class="border-b border-slate-200 dark:border-slate-700 pb-4 last:border-0">
+              <p class="text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">1. هل لديك سياسة مصروفات مكتوبة؟</p>
+              <div class="flex gap-3">
+                <label class="flex items-center gap-2 text-sm cursor-pointer">
+                  <input type="radio" name="q0" value="yes" class="text-teal-600"> نعم
+                </label>
+                <label class="flex items-center gap-2 text-sm cursor-pointer">
+                  <input type="radio" name="q0" value="no" class="text-teal-600"> لا
+                </label>
+              </div>
+            </div>
+          
+            <div class="border-b border-slate-200 dark:border-slate-700 pb-4 last:border-0">
+              <p class="text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">2. هل أشخاص مختلفون مسؤولون عن تسجيل المصروفات والموافقة عليها؟</p>
+              <div class="flex gap-3">
+                <label class="flex items-center gap-2 text-sm cursor-pointer">
+                  <input type="radio" name="q1" value="yes" class="text-teal-600"> نعم
+                </label>
+                <label class="flex items-center gap-2 text-sm cursor-pointer">
+                  <input type="radio" name="q1" value="no" class="text-teal-600"> لا
+                </label>
+              </div>
+            </div>
+          
+            <div class="border-b border-slate-200 dark:border-slate-700 pb-4 last:border-0">
+              <p class="text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">3. هل جميع المصروفات مدعومة بإيصالات أو وثائق؟</p>
+              <div class="flex gap-3">
+                <label class="flex items-center gap-2 text-sm cursor-pointer">
+                  <input type="radio" name="q2" value="yes" class="text-teal-600"> نعم
+                </label>
+                <label class="flex items-center gap-2 text-sm cursor-pointer">
+                  <input type="radio" name="q2" value="no" class="text-teal-600"> لا
+                </label>
+              </div>
+            </div>
+          
+            <div class="border-b border-slate-200 dark:border-slate-700 pb-4 last:border-0">
+              <p class="text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">4. هل لديك سير عمل موافقات متعدد المستويات للمصروفات؟</p>
+              <div class="flex gap-3">
+                <label class="flex items-center gap-2 text-sm cursor-pointer">
+                  <input type="radio" name="q3" value="yes" class="text-teal-600"> نعم
+                </label>
+                <label class="flex items-center gap-2 text-sm cursor-pointer">
+                  <input type="radio" name="q3" value="no" class="text-teal-600"> لا
+                </label>
+              </div>
+            </div>
+          
+            <div class="border-b border-slate-200 dark:border-slate-700 pb-4 last:border-0">
+              <p class="text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">5. هل تتم مطابقة جرد الصندوق الصغير بانتظام؟</p>
+              <div class="flex gap-3">
+                <label class="flex items-center gap-2 text-sm cursor-pointer">
+                  <input type="radio" name="q4" value="yes" class="text-teal-600"> نعم
+                </label>
+                <label class="flex items-center gap-2 text-sm cursor-pointer">
+                  <input type="radio" name="q4" value="no" class="text-teal-600"> لا
+                </label>
+              </div>
+            </div>
+          
+            <div class="border-b border-slate-200 dark:border-slate-700 pb-4 last:border-0">
+              <p class="text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">6. هل الوصول إلى الأنظمة المالية مقيد حسب الدور؟</p>
+              <div class="flex gap-3">
+                <label class="flex items-center gap-2 text-sm cursor-pointer">
+                  <input type="radio" name="q5" value="yes" class="text-teal-600"> نعم
+                </label>
+                <label class="flex items-center gap-2 text-sm cursor-pointer">
+                  <input type="radio" name="q5" value="no" class="text-teal-600"> لا
+                </label>
+              </div>
+            </div>
+          
+            <div class="border-b border-slate-200 dark:border-slate-700 pb-4 last:border-0">
+              <p class="text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">7. هل تحتفظ بمسار تدقيق لجميع المعاملات؟</p>
+              <div class="flex gap-3">
+                <label class="flex items-center gap-2 text-sm cursor-pointer">
+                  <input type="radio" name="q6" value="yes" class="text-teal-600"> نعم
+                </label>
+                <label class="flex items-center gap-2 text-sm cursor-pointer">
+                  <input type="radio" name="q6" value="no" class="text-teal-600"> لا
+                </label>
+              </div>
+            </div>
+          
+            <div class="border-b border-slate-200 dark:border-slate-700 pb-4 last:border-0">
+              <p class="text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">8. هل تتم مطابقة الحسابات البنكية شهرياً؟</p>
+              <div class="flex gap-3">
+                <label class="flex items-center gap-2 text-sm cursor-pointer">
+                  <input type="radio" name="q7" value="yes" class="text-teal-600"> نعم
+                </label>
+                <label class="flex items-center gap-2 text-sm cursor-pointer">
+                  <input type="radio" name="q7" value="no" class="text-teal-600"> لا
+                </label>
+              </div>
+            </div>
+          
+            <div class="border-b border-slate-200 dark:border-slate-700 pb-4 last:border-0">
+              <p class="text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">9. هل لديك ميزانية وعملية تحليل الانحرافات؟</p>
+              <div class="flex gap-3">
+                <label class="flex items-center gap-2 text-sm cursor-pointer">
+                  <input type="radio" name="q8" value="yes" class="text-teal-600"> نعم
+                </label>
+                <label class="flex items-center gap-2 text-sm cursor-pointer">
+                  <input type="radio" name="q8" value="no" class="text-teal-600"> لا
+                </label>
+              </div>
+            </div>
+          
+            <div class="border-b border-slate-200 dark:border-slate-700 pb-4 last:border-0">
+              <p class="text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">10. هل تتم مراجعة وتحديث الرقابة الداخلية دورياً؟</p>
+              <div class="flex gap-3">
+                <label class="flex items-center gap-2 text-sm cursor-pointer">
+                  <input type="radio" name="q9" value="yes" class="text-teal-600"> نعم
+                </label>
+                <label class="flex items-center gap-2 text-sm cursor-pointer">
+                  <input type="radio" name="q9" value="no" class="text-teal-600"> لا
+                </label>
+              </div>
+            </div>
+          </div>
+        <button id="calculate-btn" class="btn-primary w-full justify-center mt-8" data-i18n-en="Calculate My Score" data-i18n-ar="احسب درجتي">احسب درجتي</button>
       </div>
 
       <!-- Results (hidden initially) -->
@@ -104,44 +275,44 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <div class="inline-flex items-center justify-center w-24 h-24 rounded-full bg-teal-100 dark:bg-slate-700 mb-4">
             <span id="score-number" class="text-3xl font-extrabold text-teal-700 dark:text-teal-300">0</span>
           </div>
-          <h2 class="text-xl font-bold" id="score-label" data-i18n-en="Your Control Score" data-i18n-ar="درجة الرقابة الخاصة بك">Your Control Score</h2>
+          <h2 class="text-xl font-bold" id="score-label" data-i18n-en="Your Control Score" data-i18n-ar="درجة الرقابة الخاصة بك">درجة الرقابة الخاصة بك</h2>
           <p class="text-sm text-slate-500 dark:text-slate-400 mt-1" id="score-description"></p>
         </div>
         <div id="recommendations" class="space-y-3"></div>
-        <button id="retake-btn" class="btn-secondary w-full justify-center mt-6" data-i18n-en="Retake Quiz" data-i18n-ar="إعادة الاختبار">Retake Quiz</button>
+        <button id="retake-btn" class="btn-secondary w-full justify-center mt-6" data-i18n-en="Retake Quiz" data-i18n-ar="إعادة الاختبار">إعادة الاختبار</button>
       </div>
 
       <!-- SEO Content -->
       <div class="mt-10 prose prose-slate dark:prose-invert max-w-none">
-        <h2 class="text-xl font-bold mb-3" data-i18n-en="What Are Internal Controls?" data-i18n-ar="ما هي الرقابة الداخلية؟">What Are Internal Controls?</h2>
-        <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed" data-i18n-en="Internal controls are the processes, procedures, and policies that ensure the accuracy of financial reporting, prevent fraud, and protect company assets. They include segregation of duties, documentation requirements, approval workflows, regular reconciliations, access controls, and audit trails. Strong internal controls are essential for business sustainability, regulatory compliance, and stakeholder confidence. Weak controls can lead to fraud, errors, financial losses, and reputational damage." data-i18n-ar="الرقابة الداخلية هي العمليات والإجراءات والسياسات التي تضمن دقة التقارير المالية، وتمنع الاحتيال، وتحمي أصول الشركة. تشمل فصل المهام، ومتطلبات التوثيق، وسير عمل الموافقات، والمطابقات الدورية، وضوابط الوصول، ومسارات التدقيق. الرقابة الداخلية القوية ضرورية لاستدامة الأعمال والامتثال التنظيمي وثقة أصحاب المصلحة. الرقابة الضعيفة يمكن أن تؤدي إلى الاحتيال والأخطاء والخسائر المالية والإضرار بالسمعة.">Internal controls are the processes, procedures, and policies that ensure the accuracy of financial reporting, prevent fraud, and protect company assets. They include segregation of duties, documentation requirements, approval workflows, regular reconciliations, access controls, and audit trails. Strong internal controls are essential for business sustainability, regulatory compliance, and stakeholder confidence. Weak controls can lead to fraud, errors, financial losses, and reputational damage.</p>
+        <h2 class="text-xl font-bold mb-3" data-i18n-en="What Are Internal Controls?" data-i18n-ar="ما هي الرقابة الداخلية؟">ما هي الرقابة الداخلية؟</h2>
+        <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed" data-i18n-en="Internal controls are the processes, procedures, and policies that ensure the accuracy of financial reporting, prevent fraud, and protect company assets. They include segregation of duties, documentation requirements, approval workflows, regular reconciliations, access controls, and audit trails. Strong internal controls are essential for business sustainability, regulatory compliance, and stakeholder confidence. Weak controls can lead to fraud, errors, financial losses, and reputational damage." data-i18n-ar="الرقابة الداخلية هي العمليات والإجراءات والسياسات التي تضمن دقة التقارير المالية، وتمنع الاحتيال، وتحمي أصول الشركة. تشمل فصل المهام، ومتطلبات التوثيق، وسير عمل الموافقات، والمطابقات الدورية، وضوابط الوصول، ومسارات التدقيق. الرقابة الداخلية القوية ضرورية لاستدامة الأعمال والامتثال التنظيمي وثقة أصحاب المصلحة. الرقابة الضعيفة يمكن أن تؤدي إلى الاحتيال والأخطاء والخسائر المالية والإضرار بالسمعة.">الرقابة الداخلية هي العمليات والإجراءات والسياسات التي تضمن دقة التقارير المالية، وتمنع الاحتيال، وتحمي أصول الشركة. تشمل فصل المهام، ومتطلبات التوثيق، وسير عمل الموافقات، والمطابقات الدورية، وضوابط الوصول، ومسارات التدقيق. الرقابة الداخلية القوية ضرورية لاستدامة الأعمال والامتثال التنظيمي وثقة أصحاب المصلحة. الرقابة الضعيفة يمكن أن تؤدي إلى الاحتيال والأخطاء والخسائر المالية والإضرار بالسمعة.</p>
       </div>
 
       <!-- FAQ -->
       <div class="mt-10">
-        <h2 class="text-xl font-bold mb-4" data-i18n-en="Frequently Asked Questions" data-i18n-ar="الأسئلة الشائعة">Frequently Asked Questions</h2>
+        <h2 class="text-xl font-bold mb-4" data-i18n-en="Frequently Asked Questions" data-i18n-ar="الأسئلة الشائعة">الأسئلة الشائعة</h2>
         <div class="space-y-3">
           <details class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-4">
-            <summary class="font-semibold cursor-pointer text-sm" data-i18n-en="What are internal controls?" data-i18n-ar="ما هي الرقابة الداخلية؟">What are internal controls?</summary>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400" data-i18n-en="Internal controls are processes and procedures that ensure the accuracy of financial reporting, prevent fraud, and protect company assets." data-i18n-ar="الرقابة الداخلية هي العمليات والإجراءات التي تضمن دقة التقارير المالية، وتمنع الاحتيال، وتحمي أصول الشركة.">Internal controls are processes and procedures that ensure the accuracy of financial reporting, prevent fraud, and protect company assets.</p>
+            <summary class="font-semibold cursor-pointer text-sm" data-i18n-en="What are internal controls?" data-i18n-ar="ما هي الرقابة الداخلية؟">ما هي الرقابة الداخلية؟</summary>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400" data-i18n-en="Internal controls are processes and procedures that ensure the accuracy of financial reporting, prevent fraud, and protect company assets." data-i18n-ar="الرقابة الداخلية هي العمليات والإجراءات التي تضمن دقة التقارير المالية، وتمنع الاحتيال، وتحمي أصول الشركة.">الرقابة الداخلية هي العمليات والإجراءات التي تضمن دقة التقارير المالية، وتمنع الاحتيال، وتحمي أصول الشركة.</p>
           </details>
           <details class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-4">
-            <summary class="font-semibold cursor-pointer text-sm" data-i18n-en="How is the control score calculated?" data-i18n-ar="كيف تُحسب درجة الرقابة؟">How is the control score calculated?</summary>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400" data-i18n-en="The score is based on 10 key control areas including segregation of duties, documentation, approval workflows, reconciliation, and access controls." data-i18n-ar="تستند الدرجة إلى 10 مجالات رقابية رئيسية تشمل فصل المهام، والتوثيق، وسير عمل الموافقات، والمطابقة، وضوابط الوصول.">The score is based on 10 key control areas including segregation of duties, documentation, approval workflows, reconciliation, and access controls.</p>
+            <summary class="font-semibold cursor-pointer text-sm" data-i18n-en="How is the control score calculated?" data-i18n-ar="كيف تُحسب درجة الرقابة؟">كيف تُحسب درجة الرقابة؟</summary>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400" data-i18n-en="The score is based on 10 key control areas including segregation of duties, documentation, approval workflows, reconciliation, and access controls." data-i18n-ar="تستند الدرجة إلى 10 مجالات رقابية رئيسية تشمل فصل المهام، والتوثيق، وسير عمل الموافقات، والمطابقة، وضوابط الوصول.">تستند الدرجة إلى 10 مجالات رقابية رئيسية تشمل فصل المهام، والتوثيق، وسير عمل الموافقات، والمطابقة، وضوابط الوصول.</p>
           </details>
           <details class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-4">
-            <summary class="font-semibold cursor-pointer text-sm" data-i18n-en="What score should I aim for?" data-i18n-ar="ما الدرجة التي يجب أن أهدف إليها؟">What score should I aim for?</summary>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400" data-i18n-en="A score of 80+ indicates strong controls. 60-79 means moderate controls. Below 60 indicates weak controls needing immediate attention." data-i18n-ar="درجة 80+ تشير إلى رقابة قوية. 60-79 تعني رقابة متوسطة. أقل من 60 تشير إلى رقابة ضعيفة تحتاج اهتماماً فورياً.">A score of 80+ indicates strong controls. 60-79 means moderate controls. Below 60 indicates weak controls needing immediate attention.</p>
+            <summary class="font-semibold cursor-pointer text-sm" data-i18n-en="What score should I aim for?" data-i18n-ar="ما الدرجة التي يجب أن أهدف إليها؟">ما الدرجة التي يجب أن أهدف إليها؟</summary>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400" data-i18n-en="A score of 80+ indicates strong controls. 60-79 means moderate controls. Below 60 indicates weak controls needing immediate attention." data-i18n-ar="درجة 80+ تشير إلى رقابة قوية. 60-79 تعني رقابة متوسطة. أقل من 60 تشير إلى رقابة ضعيفة تحتاج اهتماماً فورياً.">درجة 80+ تشير إلى رقابة قوية. 60-79 تعني رقابة متوسطة. أقل من 60 تشير إلى رقابة ضعيفة تحتاج اهتماماً فورياً.</p>
           </details>
         </div>
       </div>
 
       <!-- Soft CTA -->
       <div class="mt-10 bg-gradient-to-br from-blue-600 to-indigo-700 rounded-2xl p-8 text-center text-white">
-        <h3 class="text-xl font-bold mb-2" data-i18n-en="Strengthen Your Controls" data-i18n-ar="عزز رقابتك">Strengthen Your Controls</h3>
-        <p class="text-blue-100 text-sm mb-4" data-i18n-en="PettyCash provides built-in internal controls including approval workflows, audit trails, and segregation of duties." data-i18n-ar="يوفر PettyCash رقابة داخلية مدمجة تشمل سير عمل الموافقات، ومسارات التدقيق، وفصل المهام.">PettyCash provides built-in internal controls including approval workflows, audit trails, and segregation of duties.</p>
-        <a href="https://pattycashsystem.web.app/register" class="inline-flex items-center gap-2 bg-white text-blue-700 font-bold px-6 py-3 rounded-xl hover:bg-blue-50 transition-colors text-sm" data-i18n-en="Try PettyCash Free" data-i18n-ar="جرب PettyCash مجاناً">Try PettyCash Free</a>
-        <p class="mt-3 text-xs text-blue-200" data-i18n-en="Free forever • No credit card required • Setup in 2 minutes" data-i18n-ar="مجاني للأبد • بدون بطاقة ائتمان • الإعداد في دقيقتين">Free forever • No credit card required • Setup in 2 minutes</p>
+        <h3 class="text-xl font-bold mb-2" data-i18n-en="Strengthen Your Controls" data-i18n-ar="عزز رقابتك">عزز رقابتك</h3>
+        <p class="text-blue-100 text-sm mb-4" data-i18n-en="PettyCash provides built-in internal controls including approval workflows, audit trails, and segregation of duties." data-i18n-ar="يوفر PettyCash رقابة داخلية مدمجة تشمل سير عمل الموافقات، ومسارات التدقيق، وفصل المهام.">يوفر PettyCash رقابة داخلية مدمجة تشمل سير عمل الموافقات، ومسارات التدقيق، وفصل المهام.</p>
+        <a href="https://pattycashsystem.web.app/register" class="inline-flex items-center gap-2 bg-white text-blue-700 font-bold px-6 py-3 rounded-xl hover:bg-blue-50 transition-colors text-sm" data-i18n-en="Try PettyCash Free" data-i18n-ar="جرب PettyCash مجاناً">جرب PettyCash مجاناً</a>
+        <p class="mt-3 text-xs text-blue-200" data-i18n-en="Free forever • No credit card required • Setup in 2 minutes" data-i18n-ar="مجاني للأبد • بدون بطاقة ائتمان • الإعداد في دقيقتين">مجاني للأبد • بدون بطاقة ائتمان • الإعداد في دقيقتين</p>
       </div>
     </section>
   
@@ -165,7 +336,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   <footer class="bg-white dark:bg-slate-800 border-t border-slate-200 dark:border-slate-700 py-6 no-print">
     <div class="max-w-7xl mx-auto px-4 text-center text-xs text-slate-500 dark:text-slate-400">
-      <p data-i18n="tools.footer">© 2026 PettyCash.site — Free business tools.</p>
+      <p data-i18n="tools.footer">© 2026 PettyCash.site — أدوات الأعمال المجانية.</p>
     </div>
   </footer>
 

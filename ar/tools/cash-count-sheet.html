@@ -93,7 +93,58 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="alternate" hreflang="x-default" href="https://pettycash.site/">
 </head>
 <body class="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
-  <nav id="pctool-nav" data-base="../" class="bg-white/80 dark:bg-slate-900/80 backdrop-blur border-b border-slate-200 dark:border-slate-700 sticky top-0 z-50"></nav>
+  <nav id="pctool-nav" data-base="../" class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-100 shadow-sm">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex items-center justify-between h-16">
+          <a href="../" class="flex items-center gap-2 font-bold text-xl text-blue-600">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path></svg>
+            <span>Petty Cash</span>
+          </a>
+          <nav class="hidden md:flex items-center gap-1">
+            <a href="../" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">الرئيسية</a><a href="../features.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">المميزات</a><a href="../pricing.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">الأسعار</a><a href="../blog.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">المدونة</a><a href="../help.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">المساعدة</a><a href="../about.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">من نحن</a><a href="../contact.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">اتصل بنا</a>
+            <div class="relative">
+              <button id="pctool-tools-btn" class="flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
+                <span>الأدوات المجانية</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div id="pctool-tools-menu" class="hidden absolute top-full start-0 mt-1 w-auto bg-white border border-slate-200 rounded-lg shadow-lg p-1 z-50">
+                <a href="../tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات الأعمال</a><a href="../pdf-tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات PDF</a><a href="../templates/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">القوالب</a><a href="../industries/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">الصناعات</a><a href="../compare/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">المقارنة</a><a href="../ai/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مركز الذكاء الاصطناعي</a><a href="../tools/ai-presentation-generator.html" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مولد العروض التقديمية بالذكاء الاصطناعي</a>
+              </div>
+            </div>
+          </nav>
+          <div class="hidden md:flex items-center gap-2">
+            <a href="https://pattycashsystem.web.app/login" class="px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 rounded-lg transition-colors">تسجيل الدخول</a>
+            <a href="https://pattycashsystem.web.app/register" class="px-4 py-2 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors">ابدأ الآن</a>
+            <button id="pctool-theme" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300" aria-label="Toggle theme">🌙</button>
+            <label class="sr-only" for="pctool-lang-select">اللغة</label>
+            <select id="pctool-lang-select" class="text-xs font-semibold rounded-md border border-slate-200 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-100 px-2 py-1">
+              <option value="en">English</option>
+              <option value="ar" selected="">العربية</option>
+            </select>
+          </div>
+          <button id="pctool-mobile-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Toggle menu">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+      <div id="pctool-mobile-menu" class="hidden md:hidden border-t border-slate-100 bg-white px-4 py-4 space-y-1">
+        <a href="../" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">الرئيسية</a><a href="../features.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">المميزات</a><a href="../pricing.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">الأسعار</a><a href="../blog.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">المدونة</a><a href="../help.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">المساعدة</a><a href="../about.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">من نحن</a><a href="../contact.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">اتصل بنا</a>
+        <div class="px-3 py-2 text-sm font-semibold text-slate-900">الأدوات المجانية</div>
+        <a href="../tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات الأعمال</a><a href="../pdf-tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات PDF</a><a href="../templates/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">القوالب</a><a href="../industries/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">الصناعات</a><a href="../compare/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">المقارنة</a><a href="../ai/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مركز الذكاء الاصطناعي</a><a href="../tools/ai-presentation-generator.html" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مولد العروض التقديمية بالذكاء الاصطناعي</a>
+        <div class="pt-3 border-t border-slate-100 flex flex-col gap-2">
+          <a href="https://pattycashsystem.web.app/login" class="block text-center px-4 py-2.5 text-sm font-medium text-slate-700 border border-slate-200 rounded-lg">تسجيل الدخول</a>
+          <a href="https://pattycashsystem.web.app/register" class="block text-center px-4 py-2.5 text-sm font-semibold text-white bg-blue-600 rounded-lg">ابدأ الآن</a>
+          <button id="pctool-mobile-theme" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-center" aria-label="Toggle theme">🌙</button>
+          <div class="flex flex-col gap-1">
+            <label class="text-xs font-medium text-slate-500" for="pctool-mobile-lang">اللغة</label>
+            <select id="pctool-mobile-lang" class="w-full text-xs font-semibold rounded-md border border-slate-200 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-100 px-2 py-1">
+              <option value="en">English</option>
+              <option value="ar" selected="">العربية</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </nav>
 
   <main class="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 py-8 grid lg:grid-cols-12 gap-8">
     <!-- Form -->
@@ -119,7 +170,73 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
       <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 p-6 animate-fade-in">
         <h2 class="text-lg font-bold mb-4" data-i18n-en="Denomination Count" data-i18n-ar="عدّ الفئات">عدّ الفئات</h2>
-        <div id="cc-denominations" class="space-y-2"></div>
+        <div id="cc-denominations" class="space-y-2">
+          <div class="grid grid-cols-3 gap-2 items-center">
+            <label class="text-sm font-medium text-slate-700 dark:text-slate-300">500 SAR</label>
+            <input type="number" min="0" value="0" class="form-input text-sm" data-denom="500" onchange="updateQty('500', this.value)">
+            <span class="text-sm text-slate-500" id="cc-sub-500">0.00</span>
+          </div>
+        
+          <div class="grid grid-cols-3 gap-2 items-center">
+            <label class="text-sm font-medium text-slate-700 dark:text-slate-300">200 SAR</label>
+            <input type="number" min="0" value="0" class="form-input text-sm" data-denom="200" onchange="updateQty('200', this.value)">
+            <span class="text-sm text-slate-500" id="cc-sub-200">0.00</span>
+          </div>
+        
+          <div class="grid grid-cols-3 gap-2 items-center">
+            <label class="text-sm font-medium text-slate-700 dark:text-slate-300">100 SAR</label>
+            <input type="number" min="0" value="0" class="form-input text-sm" data-denom="100" onchange="updateQty('100', this.value)">
+            <span class="text-sm text-slate-500" id="cc-sub-100">0.00</span>
+          </div>
+        
+          <div class="grid grid-cols-3 gap-2 items-center">
+            <label class="text-sm font-medium text-slate-700 dark:text-slate-300">50 SAR</label>
+            <input type="number" min="0" value="0" class="form-input text-sm" data-denom="50" onchange="updateQty('50', this.value)">
+            <span class="text-sm text-slate-500" id="cc-sub-50">0.00</span>
+          </div>
+        
+          <div class="grid grid-cols-3 gap-2 items-center">
+            <label class="text-sm font-medium text-slate-700 dark:text-slate-300">10 SAR</label>
+            <input type="number" min="0" value="0" class="form-input text-sm" data-denom="10" onchange="updateQty('10', this.value)">
+            <span class="text-sm text-slate-500" id="cc-sub-10">0.00</span>
+          </div>
+        
+          <div class="grid grid-cols-3 gap-2 items-center">
+            <label class="text-sm font-medium text-slate-700 dark:text-slate-300">5 SAR</label>
+            <input type="number" min="0" value="0" class="form-input text-sm" data-denom="5" onchange="updateQty('5', this.value)">
+            <span class="text-sm text-slate-500" id="cc-sub-5">0.00</span>
+          </div>
+        
+          <div class="grid grid-cols-3 gap-2 items-center">
+            <label class="text-sm font-medium text-slate-700 dark:text-slate-300">1 SAR</label>
+            <input type="number" min="0" value="0" class="form-input text-sm" data-denom="1" onchange="updateQty('1', this.value)">
+            <span class="text-sm text-slate-500" id="cc-sub-1">0.00</span>
+          </div>
+        
+          <div class="grid grid-cols-3 gap-2 items-center">
+            <label class="text-sm font-medium text-slate-700 dark:text-slate-300">0.5 SAR</label>
+            <input type="number" min="0" value="0" class="form-input text-sm" data-denom="0.5" onchange="updateQty('0.5', this.value)">
+            <span class="text-sm text-slate-500" id="cc-sub-0.5">0.00</span>
+          </div>
+        
+          <div class="grid grid-cols-3 gap-2 items-center">
+            <label class="text-sm font-medium text-slate-700 dark:text-slate-300">0.25 SAR</label>
+            <input type="number" min="0" value="0" class="form-input text-sm" data-denom="0.25" onchange="updateQty('0.25', this.value)">
+            <span class="text-sm text-slate-500" id="cc-sub-0.25">0.00</span>
+          </div>
+        
+          <div class="grid grid-cols-3 gap-2 items-center">
+            <label class="text-sm font-medium text-slate-700 dark:text-slate-300">0.1 SAR</label>
+            <input type="number" min="0" value="0" class="form-input text-sm" data-denom="0.1" onchange="updateQty('0.1', this.value)">
+            <span class="text-sm text-slate-500" id="cc-sub-0.1">0.00</span>
+          </div>
+        
+          <div class="grid grid-cols-3 gap-2 items-center">
+            <label class="text-sm font-medium text-slate-700 dark:text-slate-300">0.05 SAR</label>
+            <input type="number" min="0" value="0" class="form-input text-sm" data-denom="0.05" onchange="updateQty('0.05', this.value)">
+            <span class="text-sm text-slate-500" id="cc-sub-0.05">0.00</span>
+          </div>
+        </div>
       </div>
 
       <div class="flex flex-wrap gap-3">
@@ -143,8 +260,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <p class="text-sm text-slate-500 mt-1" data-i18n-en="Petty Cash Count Sheet" data-i18n-ar="ورقة جرد الصندوق الصغير">ورقة جرد الصندوق الصغير</p>
               </div>
               <div class="text-right">
-                <p class="text-sm text-slate-500" id="pv-date"></p>
-                <p class="text-sm text-slate-500 mt-1" id="pv-currency-label"></p>
+                <p class="text-sm text-slate-500" id="pv-date">تاريخ الجرد: 2026-11-28</p>
+                <p class="text-sm text-slate-500 mt-1" id="pv-currency-label">العملة: SAR</p>
               </div>
             </div>
 
@@ -152,12 +269,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
               <thead>
                 <tr><th data-i18n-en="Denomination" data-i18n-ar="الفئة">الفئة</th><th data-i18n-en="Quantity" data-i18n-ar="الكمية">الكمية</th><th class="text-right" data-i18n-en="Subtotal" data-i18n-ar="المجموع الفرعي">المجموع الفرعي</th></tr>
               </thead>
-              <tbody id="pv-denominations"></tbody>
+              <tbody id="pv-denominations"><tr><td>500 SAR</td><td>0</td><td class="text-right">0.00</td></tr><tr><td>200 SAR</td><td>0</td><td class="text-right">0.00</td></tr><tr><td>100 SAR</td><td>0</td><td class="text-right">0.00</td></tr><tr><td>50 SAR</td><td>0</td><td class="text-right">0.00</td></tr><tr><td>10 SAR</td><td>0</td><td class="text-right">0.00</td></tr><tr><td>5 SAR</td><td>0</td><td class="text-right">0.00</td></tr><tr><td>1 SAR</td><td>0</td><td class="text-right">0.00</td></tr><tr><td>0.5 SAR</td><td>0</td><td class="text-right">0.00</td></tr><tr><td>0.25 SAR</td><td>0</td><td class="text-right">0.00</td></tr><tr><td>0.1 SAR</td><td>0</td><td class="text-right">0.00</td></tr><tr><td>0.05 SAR</td><td>0</td><td class="text-right">0.00</td></tr></tbody>
               <tfoot>
                 <tr class="font-bold border-t-2 border-slate-300">
                   <td data-i18n-en="Total Counted" data-i18n-ar="إجمالي الجرد">إجمالي الجرد</td>
                   <td></td>
-                  <td class="text-right" id="pv-counted-total">0.00</td>
+                  <td class="text-right" id="pv-counted-total">0.00 SAR</td>
                 </tr>
               </tfoot>
             </table>
@@ -165,20 +282,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <div class="grid grid-cols-3 gap-4 mt-6">
               <div class="bg-slate-50 rounded-xl p-4">
                 <p class="text-xs text-slate-500 mb-1" data-i18n-en="System Balance" data-i18n-ar="الرصيد النظامي">الرصيد النظامي</p>
-                <p class="text-lg font-bold" id="pv-system">0.00</p>
+                <p class="text-lg font-bold" id="pv-system">0.00 SAR</p>
               </div>
               <div class="bg-slate-50 rounded-xl p-4">
                 <p class="text-xs text-slate-500 mb-1" data-i18n-en="Counted Amount" data-i18n-ar="المبلغ المعدود">المبلغ المعدود</p>
-                <p class="text-lg font-bold" id="pv-counted">0.00</p>
+                <p class="text-lg font-bold" id="pv-counted">0.00 SAR</p>
               </div>
-              <div class="rounded-xl p-4" id="pv-variance-box">
+              <div class="bg-green-50 rounded-xl p-4" id="pv-variance-box">
                 <p class="text-xs text-slate-500 mb-1" data-i18n-en="Variance" data-i18n-ar="الفرق">الفرق</p>
-                <p class="text-lg font-bold" id="pv-variance">0.00</p>
+                <p class="text-lg font-bold text-green-700" id="pv-variance">+0.00 SAR</p>
               </div>
             </div>
 
-            <div class="mt-8 p-4 rounded-xl" id="pv-status-box">
-              <p class="text-sm font-medium" id="pv-status"></p>
+            <div class="mt-8 p-4 rounded-xl bg-green-50 border border-green-200" id="pv-status-box">
+              <p class="text-sm font-medium text-green-700" id="pv-status">✓ متوازن — الجرد مطابق للرصيد النظامي</p>
             </div>
 
             <div class="mt-12 grid grid-cols-2 gap-8">
@@ -278,7 +395,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   <footer class="bg-white dark:bg-slate-800 border-t border-slate-200 dark:border-slate-700 py-6 no-print">
     <div class="max-w-7xl mx-auto px-4 text-center text-xs text-slate-500 dark:text-slate-400">
-      <p data-i18n="tools.footer">© 2026 PettyCash.site — Free business tools.</p>
+      <p data-i18n="tools.footer">© 2026 PettyCash.site — أدوات الأعمال المجانية.</p>
     </div>
   </footer>
 

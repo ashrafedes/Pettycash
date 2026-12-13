@@ -81,13 +81,64 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="alternate" hreflang="x-default" href="https://pettycash.site/">
 </head>
 <body class="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
-  <nav id="pctool-nav" data-base="../" class="bg-white/80 dark:bg-slate-900/80 backdrop-blur border-b border-slate-200 dark:border-slate-700 sticky top-0 z-50"></nav>
+  <nav id="pctool-nav" data-base="../" class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-100 shadow-sm">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex items-center justify-between h-16">
+          <a href="../" class="flex items-center gap-2 font-bold text-xl text-blue-600">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path></svg>
+            <span>Petty Cash</span>
+          </a>
+          <nav class="hidden md:flex items-center gap-1">
+            <a href="../" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">الرئيسية</a><a href="../features.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">المميزات</a><a href="../pricing.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">الأسعار</a><a href="../blog.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">المدونة</a><a href="../help.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">المساعدة</a><a href="../about.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">من نحن</a><a href="../contact.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">اتصل بنا</a>
+            <div class="relative">
+              <button id="pctool-tools-btn" class="flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
+                <span>الأدوات المجانية</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div id="pctool-tools-menu" class="hidden absolute top-full start-0 mt-1 w-auto bg-white border border-slate-200 rounded-lg shadow-lg p-1 z-50">
+                <a href="../tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات الأعمال</a><a href="../pdf-tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات PDF</a><a href="../templates/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">القوالب</a><a href="../industries/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">الصناعات</a><a href="../compare/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">المقارنة</a><a href="../ai/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مركز الذكاء الاصطناعي</a><a href="../tools/ai-presentation-generator.html" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مولد العروض التقديمية بالذكاء الاصطناعي</a>
+              </div>
+            </div>
+          </nav>
+          <div class="hidden md:flex items-center gap-2">
+            <a href="https://pattycashsystem.web.app/login" class="px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 rounded-lg transition-colors">تسجيل الدخول</a>
+            <a href="https://pattycashsystem.web.app/register" class="px-4 py-2 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors">ابدأ الآن</a>
+            <button id="pctool-theme" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300" aria-label="Toggle theme">🌙</button>
+            <label class="sr-only" for="pctool-lang-select">اللغة</label>
+            <select id="pctool-lang-select" class="text-xs font-semibold rounded-md border border-slate-200 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-100 px-2 py-1">
+              <option value="en">English</option>
+              <option value="ar" selected="">العربية</option>
+            </select>
+          </div>
+          <button id="pctool-mobile-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Toggle menu">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+      <div id="pctool-mobile-menu" class="hidden md:hidden border-t border-slate-100 bg-white px-4 py-4 space-y-1">
+        <a href="../" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">الرئيسية</a><a href="../features.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">المميزات</a><a href="../pricing.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">الأسعار</a><a href="../blog.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">المدونة</a><a href="../help.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">المساعدة</a><a href="../about.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">من نحن</a><a href="../contact.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">اتصل بنا</a>
+        <div class="px-3 py-2 text-sm font-semibold text-slate-900">الأدوات المجانية</div>
+        <a href="../tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات الأعمال</a><a href="../pdf-tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات PDF</a><a href="../templates/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">القوالب</a><a href="../industries/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">الصناعات</a><a href="../compare/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">المقارنة</a><a href="../ai/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مركز الذكاء الاصطناعي</a><a href="../tools/ai-presentation-generator.html" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مولد العروض التقديمية بالذكاء الاصطناعي</a>
+        <div class="pt-3 border-t border-slate-100 flex flex-col gap-2">
+          <a href="https://pattycashsystem.web.app/login" class="block text-center px-4 py-2.5 text-sm font-medium text-slate-700 border border-slate-200 rounded-lg">تسجيل الدخول</a>
+          <a href="https://pattycashsystem.web.app/register" class="block text-center px-4 py-2.5 text-sm font-semibold text-white bg-blue-600 rounded-lg">ابدأ الآن</a>
+          <button id="pctool-mobile-theme" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-center" aria-label="Toggle theme">🌙</button>
+          <div class="flex flex-col gap-1">
+            <label class="text-xs font-medium text-slate-500" for="pctool-mobile-lang">اللغة</label>
+            <select id="pctool-mobile-lang" class="w-full text-xs font-semibold rounded-md border border-slate-200 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-100 px-2 py-1">
+              <option value="en">English</option>
+              <option value="ar" selected="">العربية</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </nav>
 
   <main class="flex-1">
     <section class="bg-gradient-to-br from-emerald-600 via-emerald-700 to-teal-800 text-white py-16 text-center">
       <div class="max-w-2xl mx-auto px-4 sm:px-6">
-        <h1 class="text-3xl sm:text-4xl font-extrabold mb-3" data-i18n-en="Expense Savings Calculator" data-i18n-ar="حاسبة توفير المصروفات">Expense Savings Calculator</h1>
-        <p class="text-emerald-100 text-lg" data-i18n-en="See how much your business saves by automating expense tracking." data-i18n-ar="اكتشف كم توفر شركتك بأتمتة تتبع المصروفات.">See how much your business saves by automating expense tracking.</p>
+        <h1 class="text-3xl sm:text-4xl font-extrabold mb-3" data-i18n-en="Expense Savings Calculator" data-i18n-ar="حاسبة توفير المصروفات">حاسبة توفير المصروفات</h1>
+        <p class="text-emerald-100 text-lg" data-i18n-en="See how much your business saves by automating expense tracking." data-i18n-ar="اكتشف كم توفر شركتك بأتمتة تتبع المصروفات.">اكتشف كم توفر شركتك بأتمتة تتبع المصروفات.</p>
       </div>
     </section>
 
@@ -95,23 +146,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-lg border border-slate-200 dark:border-slate-700 p-8">
         <div class="space-y-5">
           <div>
-            <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2" data-i18n-en="Number of employees" data-i18n-ar="عدد الموظفين">Number of employees</label>
+            <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2" data-i18n-en="Number of employees" data-i18n-ar="عدد الموظفين">عدد الموظفين</label>
             <input type="number" id="emp-count" value="10" min="1" class="form-input">
           </div>
           <div>
-            <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2" data-i18n-en="Monthly expense transactions" data-i18n-ar="معاملات المصروفات الشهرية">Monthly expense transactions</label>
+            <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2" data-i18n-en="Monthly expense transactions" data-i18n-ar="معاملات المصروفات الشهرية">معاملات المصروفات الشهرية</label>
             <input type="number" id="monthly-transactions" value="50" min="1" class="form-input">
           </div>
           <div>
-            <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2" data-i18n-en="Hours spent per month on manual tracking" data-i18n-ar="الساعات المستخدمة شهرياً في التتبع اليدوي">Hours spent per month on manual tracking</label>
+            <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2" data-i18n-en="Hours spent per month on manual tracking" data-i18n-ar="الساعات المستخدمة شهرياً في التتبع اليدوي">الساعات المستخدمة شهرياً في التتبع اليدوي</label>
             <input type="number" id="manual-hours" value="20" min="0" step="0.5" class="form-input">
           </div>
           <div>
-            <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2" data-i18n-en="Average hourly cost (SAR)" data-i18n-ar="متوسط تكلفة الساعة (ريال)">Average hourly cost (SAR)</label>
+            <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2" data-i18n-en="Average hourly cost (SAR)" data-i18n-ar="متوسط تكلفة الساعة (ريال)">متوسط تكلفة الساعة (ريال)</label>
             <input type="number" id="hourly-cost" value="50" min="0" class="form-input">
           </div>
           <div>
-            <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2" data-i18n-en="Average expense amount (SAR)" data-i18n-ar="متوسط مبلغ المصروف (ريال)">Average expense amount (SAR)</label>
+            <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2" data-i18n-en="Average expense amount (SAR)" data-i18n-ar="متوسط مبلغ المصروف (ريال)">متوسط مبلغ المصروف (ريال)</label>
             <input type="number" id="avg-expense" value="200" min="0" class="form-input">
           </div>
         </div>
@@ -119,55 +170,55 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <!-- Results -->
         <div class="mt-8 space-y-3">
           <div class="flex justify-between items-center py-3 px-4 rounded-xl bg-slate-50 dark:bg-slate-700/50">
-            <span class="text-sm text-slate-500 dark:text-slate-400" data-i18n-en="Time saved per year" data-i18n-ar="الوقت الموفر سنوياً">Time saved per year</span>
-            <span id="result-hours" class="text-lg font-bold text-slate-900 dark:text-white">0 hrs</span>
+            <span class="text-sm text-slate-500 dark:text-slate-400" data-i18n-en="Time saved per year" data-i18n-ar="الوقت الموفر سنوياً">الوقت الموفر سنوياً</span>
+            <span id="result-hours" class="text-lg font-bold text-slate-900 dark:text-white">192 hrs</span>
           </div>
           <div class="flex justify-between items-center py-3 px-4 rounded-xl bg-slate-50 dark:bg-slate-700/50">
-            <span class="text-sm text-slate-500 dark:text-slate-400" data-i18n-en="Error reduction savings" data-i18n-ar="توفير تقليل الأخطاء">Error reduction savings</span>
-            <span id="result-errors" class="text-lg font-bold text-slate-900 dark:text-white">0 SAR</span>
+            <span class="text-sm text-slate-500 dark:text-slate-400" data-i18n-en="Error reduction savings" data-i18n-ar="توفير تقليل الأخطاء">توفير تقليل الأخطاء</span>
+            <span id="result-errors" class="text-lg font-bold text-slate-900 dark:text-white">8,400 SAR</span>
           </div>
           <div class="flex justify-between items-center py-3 px-4 rounded-xl bg-emerald-50 dark:bg-slate-700/50">
-            <span class="text-sm text-emerald-600 dark:text-emerald-300" data-i18n-en="Labor cost savings" data-i18n-ar="توفير تكاليف العمالة">Labor cost savings</span>
-            <span id="result-labor" class="text-lg font-bold text-emerald-700 dark:text-emerald-300">0 SAR</span>
+            <span class="text-sm text-emerald-600 dark:text-emerald-300" data-i18n-en="Labor cost savings" data-i18n-ar="توفير تكاليف العمالة">توفير تكاليف العمالة</span>
+            <span id="result-labor" class="text-lg font-bold text-emerald-700 dark:text-emerald-300">9,600 SAR</span>
           </div>
           <div class="flex justify-between items-center py-4 px-4 rounded-xl bg-emerald-600 text-white">
-            <span class="text-sm font-semibold" data-i18n-en="Estimated annual savings" data-i18n-ar="التوفير السنوي المقدر">Estimated annual savings</span>
-            <span id="result-total" class="text-xl font-extrabold">0 SAR</span>
+            <span class="text-sm font-semibold" data-i18n-en="Estimated annual savings" data-i18n-ar="التوفير السنوي المقدر">التوفير السنوي المقدر</span>
+            <span id="result-total" class="text-xl font-extrabold">18,000 SAR</span>
           </div>
         </div>
       </div>
 
       <!-- SEO Content -->
       <div class="mt-10 prose prose-slate dark:prose-invert max-w-none">
-        <h2 class="text-xl font-bold mb-3" data-i18n-en="Why Automate Expense Tracking?" data-i18n-ar="لماذا أتمتة تتبع المصروفات؟">Why Automate Expense Tracking?</h2>
-        <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed" data-i18n-en="Manual expense tracking costs businesses significantly in lost time, errors, and missing receipts. Studies show that companies spend an average of 20 hours per month on manual expense management, with error rates as high as 8%. By automating with PettyCash, you can reduce processing time by 80%, eliminate receipt loss, gain real-time spending visibility, and ensure compliance with company policies and tax regulations." data-i18n-ar="يكلّف التتبع اليدوي للمصروفات الشركات تكاليف كبيرة في الوقت المفقود والأخطاء والإيصالات المفقودة. تظهر الدراسات أن الشركات تقضي في المتوسط 20 ساعة شهرياً في إدارة المصروفات يدوياً، بمعدل أخطاء يصل إلى 8%. من خلال الأتمتة مع PettyCash، يمكنك تقليل وقت المعالجة بنسبة 80%، والقضاء على فقدان الإيصالات، والحصول على رؤية فورية للإنفاق، وضمان الامتثال لسياسات الشركة واللوائح الضريبية.">Manual expense tracking costs businesses significantly in lost time, errors, and missing receipts. Studies show that companies spend an average of 20 hours per month on manual expense management, with error rates as high as 8%. By automating with PettyCash, you can reduce processing time by 80%, eliminate receipt loss, gain real-time spending visibility, and ensure compliance with company policies and tax regulations.</p>
+        <h2 class="text-xl font-bold mb-3" data-i18n-en="Why Automate Expense Tracking?" data-i18n-ar="لماذا أتمتة تتبع المصروفات؟">لماذا أتمتة تتبع المصروفات؟</h2>
+        <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed" data-i18n-en="Manual expense tracking costs businesses significantly in lost time, errors, and missing receipts. Studies show that companies spend an average of 20 hours per month on manual expense management, with error rates as high as 8%. By automating with PettyCash, you can reduce processing time by 80%, eliminate receipt loss, gain real-time spending visibility, and ensure compliance with company policies and tax regulations." data-i18n-ar="يكلّف التتبع اليدوي للمصروفات الشركات تكاليف كبيرة في الوقت المفقود والأخطاء والإيصالات المفقودة. تظهر الدراسات أن الشركات تقضي في المتوسط 20 ساعة شهرياً في إدارة المصروفات يدوياً، بمعدل أخطاء يصل إلى 8%. من خلال الأتمتة مع PettyCash، يمكنك تقليل وقت المعالجة بنسبة 80%، والقضاء على فقدان الإيصالات، والحصول على رؤية فورية للإنفاق، وضمان الامتثال لسياسات الشركة واللوائح الضريبية.">يكلّف التتبع اليدوي للمصروفات الشركات تكاليف كبيرة في الوقت المفقود والأخطاء والإيصالات المفقودة. تظهر الدراسات أن الشركات تقضي في المتوسط 20 ساعة شهرياً في إدارة المصروفات يدوياً، بمعدل أخطاء يصل إلى 8%. من خلال الأتمتة مع PettyCash، يمكنك تقليل وقت المعالجة بنسبة 80%، والقضاء على فقدان الإيصالات، والحصول على رؤية فورية للإنفاق، وضمان الامتثال لسياسات الشركة واللوائح الضريبية.</p>
       </div>
 
       <!-- FAQ -->
       <div class="mt-10">
-        <h2 class="text-xl font-bold mb-4" data-i18n-en="Frequently Asked Questions" data-i18n-ar="الأسئلة الشائعة">Frequently Asked Questions</h2>
+        <h2 class="text-xl font-bold mb-4" data-i18n-en="Frequently Asked Questions" data-i18n-ar="الأسئلة الشائعة">الأسئلة الشائعة</h2>
         <div class="space-y-3">
           <details class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-4">
-            <summary class="font-semibold cursor-pointer text-sm" data-i18n-en="How does the expense savings calculator work?" data-i18n-ar="كيف تعمل حاسبة توفير المصروفات؟">How does the expense savings calculator work?</summary>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400" data-i18n-en="Enter your number of employees, monthly expense transactions, hours spent on manual tracking, and average hourly cost. The calculator estimates your annual savings from automation." data-i18n-ar="أدخل عدد الموظفين، ومعاملات المصروفات الشهرية، والساعات المستخدمة في التتبع اليدوي، ومتوسط تكلفة الساعة. تحسب الحاسبة توفيرك السنوي من الأتمتة.">Enter your number of employees, monthly expense transactions, hours spent on manual tracking, and average hourly cost. The calculator estimates your annual savings from automation.</p>
+            <summary class="font-semibold cursor-pointer text-sm" data-i18n-en="How does the expense savings calculator work?" data-i18n-ar="كيف تعمل حاسبة توفير المصروفات؟">كيف تعمل حاسبة توفير المصروفات؟</summary>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400" data-i18n-en="Enter your number of employees, monthly expense transactions, hours spent on manual tracking, and average hourly cost. The calculator estimates your annual savings from automation." data-i18n-ar="أدخل عدد الموظفين، ومعاملات المصروفات الشهرية، والساعات المستخدمة في التتبع اليدوي، ومتوسط تكلفة الساعة. تحسب الحاسبة توفيرك السنوي من الأتمتة.">أدخل عدد الموظفين، ومعاملات المصروفات الشهرية، والساعات المستخدمة في التتبع اليدوي، ومتوسط تكلفة الساعة. تحسب الحاسبة توفيرك السنوي من الأتمتة.</p>
           </details>
           <details class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-4">
-            <summary class="font-semibold cursor-pointer text-sm" data-i18n-en="What costs does automating expense tracking save?" data-i18n-ar="ما هي التكاليف التي يوفرها أتمتة تتبع المصروفات؟">What costs does automating expense tracking save?</summary>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400" data-i18n-en="Automation saves time on data entry, reduces errors, eliminates lost receipts, speeds up approvals, and provides real-time visibility into spending." data-i18n-ar="توفر الأتمتة الوقت في إدخال البيانات، وتقلل الأخطاء، وتقضي على فقدان الإيصالات، وتسرع الموافقات، وتوفر رؤية فورية للإنفاق.">Automation saves time on data entry, reduces errors, eliminates lost receipts, speeds up approvals, and provides real-time visibility into spending.</p>
+            <summary class="font-semibold cursor-pointer text-sm" data-i18n-en="What costs does automating expense tracking save?" data-i18n-ar="ما هي التكاليف التي يوفرها أتمتة تتبع المصروفات؟">ما هي التكاليف التي يوفرها أتمتة تتبع المصروفات؟</summary>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400" data-i18n-en="Automation saves time on data entry, reduces errors, eliminates lost receipts, speeds up approvals, and provides real-time visibility into spending." data-i18n-ar="توفر الأتمتة الوقت في إدخال البيانات، وتقلل الأخطاء، وتقضي على فقدان الإيصالات، وتسرع الموافقات، وتوفر رؤية فورية للإنفاق.">توفر الأتمتة الوقت في إدخال البيانات، وتقلل الأخطاء، وتقضي على فقدان الإيصالات، وتسرع الموافقات، وتوفر رؤية فورية للإنفاق.</p>
           </details>
           <details class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-4">
-            <summary class="font-semibold cursor-pointer text-sm" data-i18n-en="Is this calculator free?" data-i18n-ar="هل هذه الحاسبة مجانية؟">Is this calculator free?</summary>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400" data-i18n-en="Yes, completely free with no signup required." data-i18n-ar="نعم، مجانية تماماً وبدون تسجيل.">Yes, completely free with no signup required.</p>
+            <summary class="font-semibold cursor-pointer text-sm" data-i18n-en="Is this calculator free?" data-i18n-ar="هل هذه الحاسبة مجانية؟">هل هذه الحاسبة مجانية؟</summary>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400" data-i18n-en="Yes, completely free with no signup required." data-i18n-ar="نعم، مجانية تماماً وبدون تسجيل.">نعم، مجانية تماماً وبدون تسجيل.</p>
           </details>
         </div>
       </div>
 
       <!-- Soft CTA -->
       <div class="mt-10 bg-gradient-to-br from-blue-600 to-indigo-700 rounded-2xl p-8 text-center text-white">
-        <h3 class="text-xl font-bold mb-2" data-i18n-en="Start Saving Today" data-i18n-ar="ابدأ التوفير اليوم">Start Saving Today</h3>
-        <p class="text-blue-100 text-sm mb-4" data-i18n-en="Join hundreds of Saudi businesses already saving time and money with PettyCash." data-i18n-ar="انضم إلى مئات الشركات السعودية التي توفر الوقت والمال بالفعل مع PettyCash.">Join hundreds of Saudi businesses already saving time and money with PettyCash.</p>
-        <a href="https://pattycashsystem.web.app/register" class="inline-flex items-center gap-2 bg-white text-blue-700 font-bold px-6 py-3 rounded-xl hover:bg-blue-50 transition-colors text-sm" data-i18n-en="Try PettyCash Free" data-i18n-ar="جرب PettyCash مجاناً">Try PettyCash Free</a>
-        <p class="mt-3 text-xs text-blue-200" data-i18n-en="Free forever • No credit card required • Setup in 2 minutes" data-i18n-ar="مجاني للأبد • بدون بطاقة ائتمان • الإعداد في دقيقتين">Free forever • No credit card required • Setup in 2 minutes</p>
+        <h3 class="text-xl font-bold mb-2" data-i18n-en="Start Saving Today" data-i18n-ar="ابدأ التوفير اليوم">ابدأ التوفير اليوم</h3>
+        <p class="text-blue-100 text-sm mb-4" data-i18n-en="Join hundreds of Saudi businesses already saving time and money with PettyCash." data-i18n-ar="انضم إلى مئات الشركات السعودية التي توفر الوقت والمال بالفعل مع PettyCash.">انضم إلى مئات الشركات السعودية التي توفر الوقت والمال بالفعل مع PettyCash.</p>
+        <a href="https://pattycashsystem.web.app/register" class="inline-flex items-center gap-2 bg-white text-blue-700 font-bold px-6 py-3 rounded-xl hover:bg-blue-50 transition-colors text-sm" data-i18n-en="Try PettyCash Free" data-i18n-ar="جرب PettyCash مجاناً">جرب PettyCash مجاناً</a>
+        <p class="mt-3 text-xs text-blue-200" data-i18n-en="Free forever • No credit card required • Setup in 2 minutes" data-i18n-ar="مجاني للأبد • بدون بطاقة ائتمان • الإعداد في دقيقتين">مجاني للأبد • بدون بطاقة ائتمان • الإعداد في دقيقتين</p>
       </div>
     </section>
   
@@ -191,7 +242,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   <footer class="bg-white dark:bg-slate-800 border-t border-slate-200 dark:border-slate-700 py-6 no-print">
     <div class="max-w-7xl mx-auto px-4 text-center text-xs text-slate-500 dark:text-slate-400">
-      <p data-i18n="tools.footer">© 2026 PettyCash.site — Free business tools.</p>
+      <p data-i18n="tools.footer">© 2026 PettyCash.site — أدوات الأعمال المجانية.</p>
     </div>
   </footer>
 

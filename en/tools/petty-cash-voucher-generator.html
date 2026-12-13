@@ -119,58 +119,115 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="alternate" hreflang="x-default" href="https://pettycash.site/">
 </head>
 <body class="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
-  <nav id="pctool-nav" data-base="../" class="bg-white/80 dark:bg-slate-900/80 backdrop-blur border-b border-slate-200 dark:border-slate-700 sticky top-0 z-50"></nav>
+  <nav id="pctool-nav" data-base="../" class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-100 shadow-sm">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex items-center justify-between h-16">
+          <a href="../" class="flex items-center gap-2 font-bold text-xl text-blue-600">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path></svg>
+            <span>Petty Cash</span>
+          </a>
+          <nav class="hidden md:flex items-center gap-1">
+            <a href="../" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">الرئيسية</a><a href="../features.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">المميزات</a><a href="../pricing.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">الأسعار</a><a href="../blog.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">المدونة</a><a href="../help.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">المساعدة</a><a href="../about.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">من نحن</a><a href="../contact.html" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">اتصل بنا</a>
+            <div class="relative">
+              <button id="pctool-tools-btn" class="flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50 transition-colors">
+                <span>الأدوات المجانية</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div id="pctool-tools-menu" class="hidden absolute top-full start-0 mt-1 w-auto bg-white border border-slate-200 rounded-lg shadow-lg p-1 z-50">
+                <a href="../tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات الأعمال</a><a href="../pdf-tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات PDF</a><a href="../templates/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">القوالب</a><a href="../industries/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">الصناعات</a><a href="../compare/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">المقارنة</a><a href="../ai/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مركز الذكاء الاصطناعي</a><a href="../tools/ai-presentation-generator.html" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مولد العروض التقديمية بالذكاء الاصطناعي</a>
+              </div>
+            </div>
+          </nav>
+          <div class="hidden md:flex items-center gap-2">
+            <a href="https://pattycashsystem.web.app/login" class="px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 rounded-lg transition-colors">تسجيل الدخول</a>
+            <a href="https://pattycashsystem.web.app/register" class="px-4 py-2 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors">ابدأ الآن</a>
+            <button id="pctool-theme" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300" aria-label="Toggle theme">🌙</button>
+            <label class="sr-only" for="pctool-lang-select">اللغة</label>
+            <select id="pctool-lang-select" class="text-xs font-semibold rounded-md border border-slate-200 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-100 px-2 py-1">
+              <option value="en">English</option>
+              <option value="ar" selected="">العربية</option>
+            </select>
+          </div>
+          <button id="pctool-mobile-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Toggle menu">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+      <div id="pctool-mobile-menu" class="hidden md:hidden border-t border-slate-100 bg-white px-4 py-4 space-y-1">
+        <a href="../" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">الرئيسية</a><a href="../features.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">المميزات</a><a href="../pricing.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">الأسعار</a><a href="../blog.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">المدونة</a><a href="../help.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">المساعدة</a><a href="../about.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">من نحن</a><a href="../contact.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">اتصل بنا</a>
+        <div class="px-3 py-2 text-sm font-semibold text-slate-900">الأدوات المجانية</div>
+        <a href="../tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات الأعمال</a><a href="../pdf-tools/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">أدوات PDF</a><a href="../templates/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">القوالب</a><a href="../industries/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">الصناعات</a><a href="../compare/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">المقارنة</a><a href="../ai/" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مركز الذكاء الاصطناعي</a><a href="../tools/ai-presentation-generator.html" class="block px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-md whitespace-nowrap">مولد العروض التقديمية بالذكاء الاصطناعي</a>
+        <div class="pt-3 border-t border-slate-100 flex flex-col gap-2">
+          <a href="https://pattycashsystem.web.app/login" class="block text-center px-4 py-2.5 text-sm font-medium text-slate-700 border border-slate-200 rounded-lg">تسجيل الدخول</a>
+          <a href="https://pattycashsystem.web.app/register" class="block text-center px-4 py-2.5 text-sm font-semibold text-white bg-blue-600 rounded-lg">ابدأ الآن</a>
+          <button id="pctool-mobile-theme" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-center" aria-label="Toggle theme">🌙</button>
+          <div class="flex flex-col gap-1">
+            <label class="text-xs font-medium text-slate-500" for="pctool-mobile-lang">اللغة</label>
+            <select id="pctool-mobile-lang" class="w-full text-xs font-semibold rounded-md border border-slate-200 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-100 px-2 py-1">
+              <option value="en">English</option>
+              <option value="ar" selected="">العربية</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </nav>
 
   <main class="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 py-8 grid lg:grid-cols-12 gap-8">
     <!-- Form -->
     <section class="lg:col-span-4 space-y-6 no-print" aria-label="Voucher form">
       <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 p-6 animate-fade-in">
-        <h1 class="text-2xl font-extrabold mb-1" data-i18n="voucher.title">Petty Cash Voucher Generator</h1>
-        <p class="text-sm text-slate-500 dark:text-slate-400" data-i18n="voucher.metaDescription">Create professional petty cash vouchers.</p>
+        <h1 class="text-2xl font-extrabold mb-1" data-i18n="voucher.title">منشئ قسائم الصندوق الصغير</h1>
+        <p class="text-sm text-slate-500 dark:text-slate-400" data-i18n="voucher.metaDescription">أنشئ قسائم صندوق صغير احترافية مع إجماليات تلقائية وضريبة وQR وموافقات.</p>
       </div>
 
       <form id="voucher-form" class="space-y-6">
         <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 p-6 animate-fade-in">
-          <h2 class="text-lg font-bold mb-4" data-i18n="voucher.voucherInfo">Voucher Information</h2>
+          <h2 class="text-lg font-bold mb-4" data-i18n="voucher.voucherInfo">معلومات القسيمة</h2>
           <div class="grid sm:grid-cols-2 gap-4">
-            <div class="sm:col-span-2"><label class="block text-sm font-medium mb-1" data-i18n="common.companyLogo">Company Logo</label><input type="file" id="logo-input" accept="image/*" class="form-input text-sm file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:bg-blue-50 dark:file:bg-slate-700 file:text-blue-700 dark:file:text-blue-300"></div>
-            <div class="sm:col-span-2"><label class="block text-sm font-medium mb-1" data-i18n="invoice.companyName">Company Name</label><input required="" name="companyName" class="form-input"></div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.voucherNumber">Voucher Number</label><input required="" name="voucherNumber" class="form-input"></div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.date">Date</label><input required="" name="date" type="date" class="form-input"></div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.employee">Employee</label><input name="employee" class="form-input"></div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.department">Department</label><input name="department" class="form-input"></div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.costCenter">Cost Center</label><input name="costCenter" class="form-input"></div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.project">Project</label><input name="project" class="form-input"></div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.vendor">Vendor</label><input name="vendor" class="form-input"></div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.expenseCategory">Expense Category</label><input name="expenseCategory" class="form-input"></div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.invoiceNumber">Invoice Number</label><input name="invoiceNumber" class="form-input"></div>
+            <div class="sm:col-span-2"><label class="block text-sm font-medium mb-1" data-i18n="common.companyLogo">شعار الشركة</label><input type="file" id="logo-input" accept="image/*" class="form-input text-sm file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:bg-blue-50 dark:file:bg-slate-700 file:text-blue-700 dark:file:text-blue-300"></div>
+            <div class="sm:col-span-2"><label class="block text-sm font-medium mb-1" data-i18n="invoice.companyName">اسم الشركة</label><input required="" name="companyName" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.voucherNumber">رقم القسيمة</label><input required="" name="voucherNumber" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.date">التاريخ</label><input required="" name="date" type="date" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.employee">الموظف</label><input name="employee" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.department">القسم</label><input name="department" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.costCenter">مركز التكلفة</label><input name="costCenter" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.project">المشروع</label><input name="project" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.vendor">المورد</label><input name="vendor" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.expenseCategory">فئة المصروف</label><input name="expenseCategory" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.invoiceNumber">voucher.invoiceNumber</label><input name="invoiceNumber" class="form-input"></div>
           </div>
         </div>
 
         <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 p-6 animate-fade-in">
           <div class="flex items-center justify-between mb-4">
-            <h2 class="text-lg font-bold" data-i18n="voucher.expenseTable">Expense Items</h2>
-            <button type="button" id="add-item" class="btn-primary text-sm"><span data-i18n="common.add">Add</span></button>
+            <h2 class="text-lg font-bold" data-i18n="voucher.expenseTable">بنود المصروف</h2>
+            <button type="button" id="add-item" class="btn-primary text-sm"><span data-i18n="common.add">إضافة</span></button>
           </div>
-          <div id="items-container" class="space-y-3"></div>
+          <div id="items-container" class="space-y-3"><div class="grid grid-cols-12 gap-2 items-start bg-slate-50 dark:bg-slate-700/30 p-3 rounded-xl border border-slate-200 dark:border-slate-600 animate-fade-in">
+        <div class="col-span-12 sm:col-span-5"><input type="text" data-field="description" data-id="1" value="" placeholder="الوصف" class="form-input"></div>
+        <div class="col-span-4 sm:col-span-2"><input type="number" min="0" step="1" data-field="quantity" data-id="1" value="1" placeholder="الكمية" class="form-input"></div>
+        <div class="col-span-4 sm:col-span-3"><input type="number" min="0" step="0.01" data-field="unitCost" data-id="1" value="0" placeholder="تكلفة الوحدة" class="form-input"></div>
+        <div class="col-span-4 sm:col-span-2"><input type="number" min="0" step="0.01" data-field="vatPercent" data-id="1" value="15" placeholder="%" class="form-input"></div>
+        <div class="col-span-12 text-end"><button type="button" data-del="1" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-red-50 dark:bg-slate-600 text-red-600 dark:text-red-300 hover:bg-red-100 text-xs font-medium" title="حذف"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg> حذف</button></div>
+      </div></div>
         </div>
 
         <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 p-6 animate-fade-in">
-          <h2 class="text-lg font-bold mb-4" data-i18n="voucher.approval">Approval Section</h2>
+          <h2 class="text-lg font-bold mb-4" data-i18n="voucher.approval">قسم الموافقات</h2>
           <div class="grid sm:grid-cols-2 gap-4">
-            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.preparedBy">Prepared By</label><input name="preparedBy" class="form-input"></div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.checkedBy">Checked By</label><input name="checkedBy" class="form-input"></div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.approvedBy">Approved By</label><input name="approvedBy" class="form-input"></div>
-            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.receivedBy">Received By</label><input name="receivedBy" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.preparedBy">أعده</label><input name="preparedBy" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.checkedBy">راجعه</label><input name="checkedBy" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.approvedBy">وافق عليه</label><input name="approvedBy" class="form-input"></div>
+            <div><label class="block text-sm font-medium mb-1" data-i18n="voucher.receivedBy">استلمه</label><input name="receivedBy" class="form-input"></div>
           </div>
         </div>
       </form>
 
       <div class="flex flex-wrap gap-3">
-        <button type="button" id="btn-save" class="btn-secondary text-sm"><span data-i18n="common.save">Save</span></button>
-        <button type="button" id="btn-reset" class="btn-secondary text-sm"><span data-i18n="common.reset">Reset</span></button>
-        <button type="button" id="btn-copy" class="btn-secondary text-sm"><span data-i18n="common.copy">Copy</span></button>
-        <button type="button" id="btn-share" class="btn-secondary text-sm"><span data-i18n="common.share">Share</span></button>
+        <button type="button" id="btn-save" class="btn-secondary text-sm"><span data-i18n="common.save">حفظ</span></button>
+        <button type="button" id="btn-reset" class="btn-secondary text-sm"><span data-i18n="common.reset">إعادة تعيين</span></button>
+        <button type="button" id="btn-copy" class="btn-secondary text-sm"><span data-i18n="common.copy">نسخ</span></button>
+        <button type="button" id="btn-share" class="btn-secondary text-sm"><span data-i18n="common.share">مشاركة</span></button>
       </div>
     </section>
 
@@ -178,14 +235,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <section class="lg:col-span-8 flex flex-col gap-4" aria-label="Voucher preview">
       <div class="sticky top-20 space-y-4">
         <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 p-4 flex flex-wrap items-center gap-3 animate-fade-in">
-          <button type="button" id="btn-print" class="btn-secondary text-sm"><span data-i18n="common.print">Print</span></button>
-          <button type="button" id="btn-pdf" class="btn-primary text-sm"><span data-i18n="common.downloadPDF">Download PDF</span></button>
-          <button type="button" id="btn-png" class="btn-secondary text-sm"><span data-i18n="common.downloadPNG">Download PNG</span></button>
+          <button type="button" id="btn-print" class="btn-secondary text-sm"><span data-i18n="common.print">طباعة</span></button>
+          <button type="button" id="btn-pdf" class="btn-primary text-sm"><span data-i18n="common.downloadPDF">تحميل PDF</span></button>
+          <button type="button" id="btn-png" class="btn-secondary text-sm"><span data-i18n="common.downloadPNG">تحميل PNG</span></button>
         </div>
         <div class="text-center text-xs sm:text-sm text-blue-700 dark:text-blue-300 bg-blue-50 dark:bg-slate-800/60 border border-blue-100 dark:border-slate-700 rounded-xl p-3 animate-fade-in">
-          <span data-i18n-en="Go paperless! " data-i18n-ar="تخلص من الورق! "></span>
-          <a href="https://pattycashsystem.web.app" target="_blank" rel="noopener noreferrer" class="font-semibold underline hover:text-blue-900 dark:hover:text-blue-100" data-i18n-en="Try the Petty Cash System" data-i18n-ar="جرّب نظام Petty Cash">Try the Petty Cash System</a>
-          <span data-i18n-en=" to manage expenses and receipts." data-i18n-ar=" لإدارة المصروفات والإيصالات."></span>
+          <span data-i18n-en="Go paperless! " data-i18n-ar="تخلص من الورق! ">تخلص من الورق! </span>
+          <a href="https://pattycashsystem.web.app" target="_blank" rel="noopener noreferrer" class="font-semibold underline hover:text-blue-900 dark:hover:text-blue-100" data-i18n-en="Try the Petty Cash System" data-i18n-ar="جرّب نظام Petty Cash">جرّب نظام Petty Cash</a>
+          <span data-i18n-en=" to manage expenses and receipts." data-i18n-ar=" لإدارة المصروفات والإيصالات."> لإدارة المصروفات والإيصالات.</span>
         </div>
         <div id="preview-container" class="overflow-auto rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-200 dark:bg-slate-900 p-4">
           <div id="voucher-preview" class="paper voucher-paper" style="width:100%; max-width:210mm; min-height:auto; padding:12mm;">
@@ -195,55 +252,55 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <h2 id="preview-company-name" class="text-xl font-bold"></h2>
               </div>
               <div class="text-end">
-                <h2 class="text-2xl font-extrabold text-blue-700" data-i18n-en="PETTY CASH VOUCHER" data-i18n-ar="قسيمة الصندوق الصغير">PETTY CASH VOUCHER</h2>
-                <p class="text-sm text-slate-600"><span data-i18n-en="Voucher No:" data-i18n-ar="رقم القسيمة:">Voucher No:</span> <strong id="preview-voucher-number"></strong></p>
-                <p class="text-sm text-slate-600"><span data-i18n-en="Date:" data-i18n-ar="التاريخ:">Date:</span> <span id="preview-date"></span></p>
+                <h2 class="text-2xl font-extrabold text-blue-700" data-i18n-en="PETTY CASH VOUCHER" data-i18n-ar="قسيمة الصندوق الصغير">قسيمة الصندوق الصغير</h2>
+                <p class="text-sm text-slate-600"><span data-i18n-en="Voucher No:" data-i18n-ar="رقم القسيمة:">رقم القسيمة:</span> <strong id="preview-voucher-number"></strong></p>
+                <p class="text-sm text-slate-600"><span data-i18n-en="Date:" data-i18n-ar="التاريخ:">التاريخ:</span> <span id="preview-date">2026-11-28</span></p>
               </div>
             </div>
 
             <div class="grid grid-cols-2 gap-4 text-sm mb-4">
-              <div><span class="text-slate-500" data-i18n-en="Employee:" data-i18n-ar="الموظف:">Employee:</span> <span id="preview-employee"></span></div>
-              <div><span class="text-slate-500" data-i18n-en="Department:" data-i18n-ar="القسم:">Department:</span> <span id="preview-department"></span></div>
-              <div><span class="text-slate-500" data-i18n-en="Cost Center:" data-i18n-ar="مركز التكلفة:">Cost Center:</span> <span id="preview-cost-center"></span></div>
-              <div><span class="text-slate-500" data-i18n-en="Project:" data-i18n-ar="المشروع:">Project:</span> <span id="preview-project"></span></div>
-              <div><span class="text-slate-500" data-i18n-en="Vendor:" data-i18n-ar="المورد:">Vendor:</span> <span id="preview-vendor"></span></div>
-              <div><span class="text-slate-500" data-i18n-en="Category:" data-i18n-ar="الفئة:">Category:</span> <span id="preview-category"></span></div>
-              <div class="col-span-2"><span class="text-slate-500" data-i18n-en="Invoice Ref:" data-i18n-ar="مرجع الفاتورة:">Invoice Ref:</span> <span id="preview-invoice-number"></span></div>
+              <div><span class="text-slate-500" data-i18n-en="Employee:" data-i18n-ar="الموظف:">الموظف:</span> <span id="preview-employee"></span></div>
+              <div><span class="text-slate-500" data-i18n-en="Department:" data-i18n-ar="القسم:">القسم:</span> <span id="preview-department"></span></div>
+              <div><span class="text-slate-500" data-i18n-en="Cost Center:" data-i18n-ar="مركز التكلفة:">مركز التكلفة:</span> <span id="preview-cost-center"></span></div>
+              <div><span class="text-slate-500" data-i18n-en="Project:" data-i18n-ar="المشروع:">المشروع:</span> <span id="preview-project"></span></div>
+              <div><span class="text-slate-500" data-i18n-en="Vendor:" data-i18n-ar="المورد:">المورد:</span> <span id="preview-vendor"></span></div>
+              <div><span class="text-slate-500" data-i18n-en="Category:" data-i18n-ar="الفئة:">الفئة:</span> <span id="preview-category"></span></div>
+              <div class="col-span-2"><span class="text-slate-500" data-i18n-en="Invoice Ref:" data-i18n-ar="مرجع الفاتورة:">مرجع الفاتورة:</span> <span id="preview-invoice-number"></span></div>
             </div>
 
             <table class="preview-table" id="preview-items-table">
               <thead>
                 <tr>
-                  <th data-i18n-en="Description" data-i18n-ar="الوصف">Description</th>
-                  <th data-i18n-en="Qty" data-i18n-ar="الكمية">Qty</th>
-                  <th data-i18n-en="Unit Cost" data-i18n-ar="تكلفة الوحدة">Unit Cost</th>
-                  <th data-i18n-en="VAT%" data-i18n-ar="ض%">VAT%</th>
-                  <th data-i18n-en="Total" data-i18n-ar="الإجمالي">Total</th>
+                  <th data-i18n-en="Description" data-i18n-ar="الوصف">الوصف</th>
+                  <th data-i18n-en="Qty" data-i18n-ar="الكمية">الكمية</th>
+                  <th data-i18n-en="Unit Cost" data-i18n-ar="تكلفة الوحدة">تكلفة الوحدة</th>
+                  <th data-i18n-en="VAT%" data-i18n-ar="ض%">ض%</th>
+                  <th data-i18n-en="Total" data-i18n-ar="الإجمالي">الإجمالي</th>
                 </tr>
               </thead>
-              <tbody></tbody>
+              <tbody><tr><td></td><td>1</td><td>0.0 sar</td><td>15%</td><td>0.0 sar</td></tr></tbody>
             </table>
 
             <div class="mt-4 flex justify-end">
               <div class="w-64 space-y-2 text-sm">
-                <div class="flex justify-between"><span data-i18n-en="Subtotal" data-i18n-ar="المجموع الفرعي">Subtotal</span><span id="preview-subtotal"></span></div>
-                <div class="flex justify-between"><span data-i18n-en="VAT" data-i18n-ar="ضريبة القيمة المضافة">VAT</span><span id="preview-vat"></span></div>
-                <div class="flex justify-between font-bold text-base border-t border-slate-200 pt-2"><span data-i18n-en="Grand Total" data-i18n-ar="الإجمالي الكلي">Grand Total</span><span id="preview-grand"></span></div>
-                <div class="text-xs text-slate-500 mt-2"><span data-i18n-en="Amount in Words:" data-i18n-ar="المبلغ بالحروف:">Amount in Words:</span> <span id="preview-words"></span></div>
+                <div class="flex justify-between"><span data-i18n-en="Subtotal" data-i18n-ar="المجموع الفرعي">المجموع الفرعي</span><span id="preview-subtotal">0.0 sar</span></div>
+                <div class="flex justify-between"><span data-i18n-en="VAT" data-i18n-ar="ضريبة القيمة المضافة">ضريبة القيمة المضافة</span><span id="preview-vat">0.0 sar</span></div>
+                <div class="flex justify-between font-bold text-base border-t border-slate-200 pt-2"><span data-i18n-en="Grand Total" data-i18n-ar="الإجمالي الكلي">الإجمالي الكلي</span><span id="preview-grand">0.0 sar</span></div>
+                <div class="text-xs text-slate-500 mt-2"><span data-i18n-en="Amount in Words:" data-i18n-ar="المبلغ بالحروف:">المبلغ بالحروف:</span> <span id="preview-words">صفر</span></div>
               </div>
             </div>
 
             <div class="mt-6 grid grid-cols-2 gap-4 text-sm border-t border-slate-200 pt-4">
-              <div><p class="font-semibold mb-1" data-i18n-en="Prepared By" data-i18n-ar="أعده">Prepared By</p><p id="preview-prepared-by"></p><div class="h-8 border-b border-slate-300 mt-4"></div></div>
-              <div><p class="font-semibold mb-1" data-i18n-en="Checked By" data-i18n-ar="راجعه">Checked By</p><p id="preview-checked-by"></p><div class="h-8 border-b border-slate-300 mt-4"></div></div>
-              <div><p class="font-semibold mb-1" data-i18n-en="Approved By" data-i18n-ar="وافق عليه">Approved By</p><p id="preview-approved-by"></p><div class="h-8 border-b border-slate-300 mt-4"></div></div>
-              <div><p class="font-semibold mb-1" data-i18n-en="Received By" data-i18n-ar="استلمه">Received By</p><p id="preview-received-by"></p><div class="h-8 border-b border-slate-300 mt-4"></div></div>
+              <div><p class="font-semibold mb-1" data-i18n-en="Prepared By" data-i18n-ar="أعده">أعده</p><p id="preview-prepared-by"></p><div class="h-8 border-b border-slate-300 mt-4"></div></div>
+              <div><p class="font-semibold mb-1" data-i18n-en="Checked By" data-i18n-ar="راجعه">راجعه</p><p id="preview-checked-by"></p><div class="h-8 border-b border-slate-300 mt-4"></div></div>
+              <div><p class="font-semibold mb-1" data-i18n-en="Approved By" data-i18n-ar="وافق عليه">وافق عليه</p><p id="preview-approved-by"></p><div class="h-8 border-b border-slate-300 mt-4"></div></div>
+              <div><p class="font-semibold mb-1" data-i18n-en="Received By" data-i18n-ar="استلمه">استلمه</p><p id="preview-received-by"></p><div class="h-8 border-b border-slate-300 mt-4"></div></div>
             </div>
 
             <div class="mt-4 flex justify-start items-end border-t border-slate-200 pt-4">
               <div>
-                <p class="font-semibold text-sm" data-i18n-en="Company Stamp" data-i18n-ar="ختم الشركة">Company Stamp</p>
-                <div class="w-20 h-20 rounded-full border-2 border-dashed border-slate-300 mt-2 flex items-center justify-center text-slate-400 text-xs text-center" data-i18n-en="Stamp" data-i18n-ar="ختم">Stamp</div>
+                <p class="font-semibold text-sm" data-i18n-en="Company Stamp" data-i18n-ar="ختم الشركة">ختم الشركة</p>
+                <div class="w-20 h-20 rounded-full border-2 border-dashed border-slate-300 mt-2 flex items-center justify-center text-slate-400 text-xs text-center" data-i18n-en="Stamp" data-i18n-ar="ختم">ختم</div>
               </div>
             </div>
           </div>
@@ -272,15 +329,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <footer class="bg-white dark:bg-slate-800 border-t border-slate-200 dark:border-slate-700 py-8 no-print">
     <div class="max-w-7xl mx-auto px-4 grid sm:grid-cols-2 gap-6 text-sm text-slate-500 dark:text-slate-400">
       <div>
-        <h4 class="font-semibold text-slate-700 dark:text-slate-200 mb-3" data-i18n-en="Free Tools" data-i18n-ar="أدوات مجانية">Free Tools</h4>
+        <h4 class="font-semibold text-slate-700 dark:text-slate-200 mb-3" data-i18n-en="Free Tools" data-i18n-ar="أدوات مجانية">أدوات مجانية</h4>
         <ul class="space-y-1">
-          <li><a href="/en/tools/saudi-invoice-generator.html" class="hover:text-blue-600 dark:hover:text-blue-400" data-i18n-en="Saudi Invoice Generator" data-i18n-ar="منشئ الفواتير السعودية">Saudi Invoice Generator</a></li>
-          <li><a href="/en/tools/receipt-generator.html" class="hover:text-blue-600 dark:hover:text-blue-400" data-i18n-en="Receipt Generator" data-i18n-ar="منشئ الإيصالات">Receipt Generator</a></li>
-          <li><a href="/en/tools/petty-cash-voucher-generator.html" class="hover:text-blue-600 dark:hover:text-blue-400" data-i18n-en="Petty Cash Voucher" data-i18n-ar="قسيمة الصندوق الصغير">Petty Cash Voucher</a></li>
+          <li><a href="/en/tools/saudi-invoice-generator.html" class="hover:text-blue-600 dark:hover:text-blue-400" data-i18n-en="Saudi Invoice Generator" data-i18n-ar="منشئ الفواتير السعودية">منشئ الفواتير السعودية</a></li>
+          <li><a href="/en/tools/receipt-generator.html" class="hover:text-blue-600 dark:hover:text-blue-400" data-i18n-en="Receipt Generator" data-i18n-ar="منشئ الإيصالات">منشئ الإيصالات</a></li>
+          <li><a href="/en/tools/petty-cash-voucher-generator.html" class="hover:text-blue-600 dark:hover:text-blue-400" data-i18n-en="Petty Cash Voucher" data-i18n-ar="قسيمة الصندوق الصغير">قسيمة الصندوق الصغير</a></li>
         </ul>
       </div>
       <div>
-        <h4 class="font-semibold text-slate-700 dark:text-slate-200 mb-3" data-i18n-en="Company" data-i18n-ar="الشركة">Company</h4>
+        <h4 class="font-semibold text-slate-700 dark:text-slate-200 mb-3" data-i18n-en="Company" data-i18n-ar="الشركة">الشركة</h4>
         <ul class="space-y-1">
           <li><a href="/en/./" class="hover:text-blue-600 dark:hover:text-blue-400">Home</a></li>
           <li><a href="/en/features.html" class="hover:text-blue-600 dark:hover:text-blue-400">Features</a></li>
@@ -292,7 +349,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       </div>
     </div>
     <div class="max-w-7xl mx-auto px-4 mt-6 text-center text-xs text-slate-500 dark:text-slate-400">
-      <p data-i18n="tools.footer">© 2026 PettyCash.site — Free business tools.</p>
+      <p data-i18n="tools.footer">© 2026 PettyCash.site — أدوات الأعمال المجانية.</p>
     </div>
   </footer>
 

@@ -1,0 +1,990 @@
+{
+  "what-is-petty-cash": {
+    "intro": "Petty cash solves a simple problem: paying SAR 12 for printer paper should not require a purchase order, a vendor account, and three approvals. Every finance team keeps a small float of physical cash or a prepaid balance so staff can handle minor purchases on the spot. The challenge is not the concept — it is controlling the fund so that hundreds of small outflows stay documented and auditable.",
+    "steps": [
+      {"h": "Set the fund size", "p": "Review 2–3 months of incidental spending and size the float to cover about two weeks of typical small expenses — usually SAR 500–2,000 for an office of 10–30 people."},
+      {"h": "Appoint one custodian", "p": "A single named employee holds the cash, issues disbursements against receipts, and is accountable for the balance. Rotate the role yearly or when the custodian changes jobs."},
+      {"h": "Define what may be paid", "p": "Publish a short whitelist — office supplies, postage, taxi fares, refreshments — with a per-transaction cap such as SAR 200."},
+      {"h": "Issue only against vouchers", "p": "No receipt, no cash. Each disbursement gets a numbered voucher showing date, amount, purpose, and recipient signature."},
+      {"h": "Replenish on a schedule", "p": "Top the fund back to its fixed amount weekly or when it drops below ~30%, recording replenishment as a journal entry, not new spend."}
+    ],
+    "table": {"caption": "Petty cash vs other payment methods", "head": ["Payment method", "Best for", "Control mechanism"], "rows": [
+      ["Petty cash fund", "Expenses under ~SAR 200", "Custodian + vouchers + surprise counts"],
+      ["Company card", "Recurring or online purchases", "Per-card limits and merchant blocking"],
+      ["Employee reimbursement", "Infrequent larger expenses", "Approval workflow + receipt audit"],
+      ["Purchase order", "Planned vendor spend", "Three-way match before payment"]
+    ]},
+    "tips": [
+      "Keep the float small enough that a total loss would be tolerable — petty cash is a convenience fund, not working capital.",
+      "Do a surprise cash count monthly; the combination of scheduled top-ups and random checks deters most misuse.",
+      "Photograph or scan every voucher the day it is issued; paper slips fade and get lost before reconciliation."
+    ],
+    "faq": [
+      {"q": "Is petty cash an asset or an expense?", "a": "It is a current asset account. The balance only becomes an expense when vouchers are reconciled and classified into expense categories."},
+      {"q": "How much petty cash should a small business keep?", "a": "Enough to cover roughly two weeks of small incidentals — for most small offices SAR 500–2,000. Larger floats invite leakage and counting errors."},
+      {"q": "Can petty cash be fully digital?", "a": "Yes. A prepaid card or an app-based balance replaces the cash drawer while keeping the same rules: one custodian, per-transaction caps, and a receipt for every outflow."}
+    ],
+    "ar_note": "العهدة النقدية هي مبلغ صغير تحتفظ به الشركة لتغطية المصروفات اليومية البسيطة مثل الأدوات المكتبية وأجرة التاكسي، دون الحاجة لإجراءات شراء معقدة. نجاحها يعتمد على ثلاثة عناصر: أمين عهدة واحد مسؤول، سند صرف موثق لكل عملية، وجرد مفاجئ دوري للتأكد من مطابقة الرصيد."
+  },
+  "how-to-set-up-petty-cash": {
+    "intro": "Setting up a petty cash fund takes less than a day, but the decisions you make at the start — fund size, custodian, spending rules — determine whether the fund stays clean or becomes a leak. This setup sequence works for offices, shops, clinics, and project sites.",
+    "steps": [
+      {"h": "Write a one-page policy", "p": "Document the fund amount, allowed expense types, per-transaction cap, custodian name, and replenishment process before any cash changes hands."},
+      {"h": "Choose the custodian", "p": "Pick someone detail-oriented with daily office presence — usually an admin or office manager — and have them sign a custodian acknowledgment."},
+      {"h": "Fund the float", "p": "Transfer the opening amount with a journal entry debiting Petty Cash and crediting the bank account. Keep it in a locked box or a prepaid digital balance."},
+      {"h": "Print numbered vouchers", "p": "Pre-numbered vouchers prevent gaps. Each one records date, amount, payee, expense category, purpose, and two signatures (custodian + recipient)."},
+      {"h": "Set the replenishment trigger", "p": "Top up on a fixed day each week or when the balance falls below 30% of the float — whichever comes first."},
+      {"h": "Log the first month carefully", "p": "Track every disbursement in a register or app from day one; the first month's data tells you whether the float is the right size."}
+    ],
+    "table": {"caption": "Typical float sizes by team", "head": ["Team / site", "Suggested float", "Replenish"], "rows": [
+      ["Office of 5–15 staff", "SAR 500–1,000", "Weekly"],
+      ["Retail or clinic branch", "SAR 1,000–2,000", "Twice weekly"],
+      ["Construction site", "SAR 2,000–3,000", "Weekly + surprise counts"],
+      ["Fully digital (prepaid card)", "SAR 1,000–2,000", "Auto top-up below 30%"]
+    ]},
+    "tips": [
+      "Never let one person both approve and hold the fund — even in a three-person company, have the owner approve replenishments.",
+      "Start with a smaller float than you think you need; it is easier to raise the limit than to find where excess cash went.",
+      "Keep the cash physically separate from till money or revenue cash — mixing funds destroys the audit trail."
+    ],
+    "faq": [
+      {"q": "Do I need a separate bank account for petty cash?", "a": "No. A locked cash box or a prepaid card sub-balance is enough, as long as the fund has its own ledger account and register."},
+      {"q": "Who can be a petty cash custodian?", "a": "Any trusted employee with daily presence — typically an office administrator — provided a different person approves replenishments."},
+      {"q": "How often should a new fund be reconciled?", "a": "Weekly during the first two months, then monthly once the process is stable, plus one surprise count per quarter."}
+    ],
+    "ar_note": "إنشاء صندوق عهدة ناجح يبدأ قبل صرف أول ريال: حدد حجم الصندوق حسب متوسط المصروفات الصغيرة لأسبوعين، عيّن أمين عهدة واحداً بتفويض مكتوب، اكتب سياسة من صفحة واحدة توضح ما يُسمح بصرفه وسقف العملية الواحدة، واستخدم سندات صرف مرقمة منذ اليوم الأول."
+  },
+  "how-to-manage-petty-cash": {
+    "intro": "Managing petty cash day to day is a loop of disburse, document, count, replenish. The fund stays healthy when each step has an owner and a record — and collapses when any step relies on memory or trust alone.",
+    "steps": [
+      {"h": "Disburse against requests only", "p": "The custodian pays out only when the requester states the purpose and the amount is within policy. Pre-approval by chat message works for amounts over the minor threshold."},
+      {"h": "Capture the voucher immediately", "p": "Fill in the voucher at the moment of payment — not at the end of the week. Unsigned or reconstructed vouchers are the top cause of unreconciled gaps."},
+      {"h": "Record in the register the same day", "p": "Each disbursement enters the petty cash log with voucher number, category, and running balance."},
+      {"h": "Count cash plus vouchers weekly", "p": "Cash on hand + voucher total must always equal the float. Investigate any difference before replenishing."},
+      {"h": "Replenish with a journal entry", "p": "Post the replenishment by debiting the expense accounts per the vouchers and crediting bank — never by simply topping up cash."}
+    ],
+    "table": {"caption": "Weekly petty cash routine", "head": ["Task", "Owner", "Frequency"], "rows": [
+      ["Issue vouchers and pay out", "Custodian", "As needed"],
+      ["Log entries in register", "Custodian", "Same day"],
+      ["Cash + voucher count", "Custodian + witness", "Weekly"],
+      ["Approve replenishment", "Manager / owner", "Weekly or below 30%"],
+      ["Surprise audit", "Finance or owner", "Monthly"]
+    ]},
+    "tips": [
+      "Set a hard rule: no IOUs and no borrowing from the fund — personal loans destroy the reconciliation equation.",
+      "Use categories from day one (supplies, transport, meals, misc.) so month-end posting takes minutes instead of hours.",
+      "If discrepancies appear repeatedly under SAR 20, check for unrecorded rounding or shared purchases rather than assuming theft."
+    ],
+    "faq": [
+      {"q": "What is the imprest system?", "a": "A method where the fund is topped back to a fixed amount at intervals. Cash + vouchers always equals the float, which makes discrepancies obvious."},
+      {"q": "How do I handle a petty cash shortage?", "a": "Record it as a shortage expense, investigate the cause, and tighten voucher discipline. Repeated shortages by the same custodian warrant rotating the role."},
+      {"q": "Can I run petty cash without paper vouchers?", "a": "Yes — a phone camera plus a simple app or spreadsheet replaces paper, as long as every disbursement has a timestamped photo receipt and an entry in the register."}
+    ],
+    "ar_note": "إدارة العهدة اليومية دورة بسيطة: صرف مقابل سند موثق، تسجيل في دفتر العهدة في نفس اليوم، جرد أسبوعي يطابق النقد الموجود مع السندات مقابل الرصيد الأصلي، ثم تجديد الصندوق بقيود محاسبية صحيحة. أي خلل في هذه الحلقة يظهر فوراً في الجرد."
+  },
+  "petty-cash-for-small-business": {
+    "intro": "Small businesses feel petty cash pain twice: they have fewer controls than enterprises, and the owner often notices discrepancies personally. A lightweight system — one custodian, one register, one weekly count — delivers 90% of the control without slowing anyone down.",
+    "steps": [
+      {"h": "Keep the float modest", "p": "For a business under 15 staff, SAR 500–1,500 covers normal incidentals. Bigger floats create bigger mysteries."},
+      {"h": "Separate approval from custody", "p": "Even in a two-person operation, the person approving the monthly replenishment should not be the person holding the cash."},
+      {"h": "Use phone photos as receipts", "p": "A photo of the receipt plus a note in a shared sheet or app is enough documentation for most small-business audits."},
+      {"h": "Reconcile before every top-up", "p": "Never add money to an unbalanced fund. Cash + vouchers must equal the float first."},
+      {"h": "Review category totals monthly", "p": "If taxis or meals are eating the fund, that is a procurement problem worth fixing — not just an expense."}
+    ],
+    "table": {"caption": "Minimum viable controls", "head": ["Control", "Why it matters", "Effort"], "rows": [
+      ["One custodian", "Single point of accountability", "One-time decision"],
+      ["Numbered vouchers", "Gaps become visible instantly", "Print once, use always"],
+      ["Weekly count", "Catches errors while small", "10 minutes"],
+      ["Per-transaction cap", "Limits worst-case loss", "Set once"],
+      ["Monthly category review", "Turns data into decisions", "15 minutes"]
+    ]},
+    "tips": [
+      "Treat petty cash reports as a management tool: recurring small spends often reveal a cheaper vendor or a process worth automating.",
+      "Freelancers and solo owners still benefit — a separate petty cash record keeps personal and business money cleanly apart for VAT filing.",
+      "When the business grows past ~15 people or multiple branches, move to a digital system before the paper process breaks."
+    ],
+    "faq": [
+      {"q": "Does a small business really need formal petty cash?", "a": "Yes if staff ever buy anything with cash. Without a fund and vouchers, small expenses end up untracked, unreimbursed, or mixed into personal spending."},
+      {"q": "Can the owner be the custodian?", "a": "They can, but it is better to delegate custody and keep approval — it scales better and creates a real check even in a tiny team."},
+      {"q": "What records do I need for taxes?", "a": "Vouchers or photos of receipts, the register, and replenishment journal entries. In Saudi Arabia these support input-VAT deduction when the receipt shows supplier VAT details."}
+    ],
+    "ar_note": "الشركات الصغيرة تحتاج نظام عهدة خفيفاً لا معقداً: صندوق صغير (500–1500 ريال)، أمين واحد، سندات أو صور إيصالات بالجوال، وجرد أسبوعي قبل أي تجديد. بهذه القواعد الأربع تحصل على 90% من الضبط دون إبطاء العمل اليومي."
+  },
+  "small-business-petty-cash": {
+    "intro": "For a small business, the goal of petty cash is not to eliminate small spending — it is to make every riyal visible. The businesses that succeed treat the fund as a system with data output, not a drawer with loose change.",
+    "steps": [
+      {"h": "Start with a spending baseline", "p": "Pull three months of card and cash expenses under SAR 200 and group them; that pattern sets your float and categories."},
+      {"h": "Pick cash or digital deliberately", "p": "Cash suits shops and field sites; a prepaid card or petty cash app suits offices — digital gives you the register for free."},
+      {"h": "Write rules people actually follow", "p": "A cap of SAR 150–200 per transaction and a five-item whitelist is enforced; a ten-page policy is ignored."},
+      {"h": "Close the loop monthly", "p": "Post vouchers to expense accounts monthly so the petty cash balance in the ledger always matches physical cash."}
+    ],
+    "table": {"caption": "Common small-business petty cash uses", "head": ["Category", "Typical share of fund", "Watch out for"], "rows": [
+      ["Office & kitchen supplies", "30–40%", "Bulk-buy opportunities missed"],
+      ["Transport & delivery", "20–30%", "Untracked personal trips"],
+      ["Client refreshments", "10–20%", "Missing receipts at events"],
+      ["Repairs & maintenance", "10–15%", "Repeat small fixes hiding a bigger problem"],
+      ["Other incidentals", "5–10%", "The 'misc' black hole — cap it"]
+    ]},
+    "tips": [
+      "Require the business reason on every voucher — 'office supplies' is a category, 'pens for the sales team's client kits' is useful data.",
+      "Compare this month's category totals to last month's before approving the replenishment; anomalies are cheaper to catch early.",
+      "Keep one emergency reserve voucher process for after-hours needs, with next-morning documentation."
+    ],
+    "faq": [
+      {"q": "What is the biggest petty cash mistake small businesses make?", "a": "Treating it as informal pocket money: no vouchers, no register, and monthly 'rounding' that slowly becomes real money lost."},
+      {"q": "Cash box or app — which is better for a small team?", "a": "An app or prepaid card wins on documentation (auto-logs every spend). Cash boxes are fine when the team is under five people and one person owns the box."},
+      {"q": "How do petty cash records help at year end?", "a": "They convert hundreds of scattered purchases into clean expense lines, supporting VAT input claims and a defensible ledger during audits."}
+    ],
+    "ar_note": "للشركات الصغيرة، الهدف من العهدة ليس منع المصروفات الصغيرة بل جعل كل ريال مرئياً وموثقاً. ابدأ بتحليل مصروفاتك الصغيرة لثلاثة أشهر، اختر بين الصندوق النقدي أو النظام الرقمي، واكتب قواعد بسيطة قابلة للتطبيق فعلاً."
+  },
+  "petty-cash-reconciliation-step-by-step": {
+    "intro": "Reconciliation is the moment petty cash either proves itself or exposes a leak. Done monthly (and spot-checked weekly), it turns a pile of vouchers into clean journal entries — and it should never take more than 20 minutes if the register was maintained.",
+    "steps": [
+      {"h": "Count the physical cash", "p": "Count all notes and coins in the box with a witness present, and note the exact figure before touching any vouchers."},
+      {"h": "Total the vouchers", "p": "Add up all vouchers since the last replenishment. Missing vouchers count as unexplained spend — flag them."},
+      {"h": "Apply the imprest check", "p": "Cash + vouchers must equal the fund's fixed amount. A surplus means unrecorded income; a shortage means undocumented spend."},
+      {"h": "Categorize each voucher", "p": "Assign every voucher to an expense account (supplies, travel, meals, maintenance) for the journal entry."},
+      {"h": "Post and replenish", "p": "Debit each expense category, credit the bank for the replenishment total. The cash box returns to its full float."},
+      {"h": "Investigate any variance", "p": "Document the difference, its cause, and the fix — even SAR 5. The habit of documenting small gaps prevents big ones."}
+    ],
+    "table": {"caption": "Reconciliation variance cheat sheet", "head": ["Symptom", "Likely cause", "Fix"], "rows": [
+      ["Cash short, vouchers complete", "Unrecorded payout or error in change", "Check register entries and recent payouts"],
+      ["Cash short, vouchers missing", "Undocumented spend", "Require voucher before payment, brief the team"],
+      ["Cash over", "Voucher recorded twice or change kept", "Re-check voucher totals against register"],
+      ["Voucher total ≠ register", "Missed log entry", "Reconcile register to vouchers line by line"]
+    ]},
+    "tips": [
+      "Always reconcile before replenishing — topping up an unbalanced fund hides the discrepancy permanently.",
+      "Keep a variance log: three months of small recurring shortages reveal patterns that single counts miss.",
+      "Scan vouchers during reconciliation and archive them by month; auditors ask for the oldest receipts first."
+    ],
+    "faq": [
+      {"q": "How often should petty cash be reconciled?", "a": "Monthly at minimum, tied to replenishment. High-volume funds benefit from a weekly count plus a monthly posting."},
+      {"q": "Who should perform the reconciliation?", "a": "The custodian counts, but a manager or second person should verify — self-reconciliation defeats the control."},
+      {"q": "What is an acceptable petty cash variance?", "a": "Zero is the standard; in practice investigate anything over SAR 10 or any unexplained repeated variance."}
+    ],
+    "ar_note": "التسوية الشهرية للعهدة: عدّ النقد الفعلي بشاهد، اجمع السندات، وتأكد أن النقد + السندات = رصيد الصندوق الأصلي. صنّف كل سند لحساب مصروف، سجّل قيد التجديد، ولا تُضِف مالاً لصندوق غير متوازن أبداً."
+  },
+  "common-petty-cash-mistakes": {
+    "intro": "Most petty cash losses are not theft — they are process failures repeated weekly. The same five mistakes appear in almost every troubled fund, and each has a one-line fix.",
+    "steps": [
+      {"h": "Stop paying without vouchers", "p": "The single biggest failure mode. Rule: no voucher, no cash — exceptions require next-morning documentation."},
+      {"h": "Kill the 'miscellaneous' category", "p": "If more than ~10% of spend lands in misc, your categories are broken. Add the categories people actually need."},
+      {"h": "Never top up an unbalanced fund", "p": "Replenishing before reconciling bakes discrepancies into the ledger permanently."},
+      {"h": "Ban IOUs and borrowing", "p": "Personal loans from the float are the classic path to unexplained shortages; forbid them explicitly in the policy."},
+      {"h": "One custodian, not a communal box", "p": "Shared access means shared responsibility, which means no responsibility. Name one custodian."}
+    ],
+    "table": {"caption": "Mistake → cost → fix", "head": ["Mistake", "Real cost", "Fix"], "rows": [
+      ["No vouchers", "Unauditable spend, failed audits", "Voucher-first rule + photo receipts"],
+      ["Unlimited transaction size", "Petty cash used for real procurement", "Per-transaction cap (e.g. SAR 200)"],
+      ["Monthly-only counting", "Errors compound for 30 days", "Weekly count, monthly post"],
+      ["Communal access", "No accountability when short", "Named custodian + locked box"],
+      ["Ignoring the data", "Same leak repeats for years", "Monthly category review"]
+    ]},
+    "tips": [
+      "Watch for 'reimbursement drift' — staff paying out of pocket and claiming later is a sign the fund is too small or too hard to access.",
+      "Round-number withdrawals (SAR 50, SAR 100) with no receipts deserve a second look at reconciliation.",
+      "Post the petty cash rules where the box lives; most misuse is ignorance, not intent."
+    ],
+    "faq": [
+      {"q": "What is the most common petty cash fraud?", "a": "Inflated or fabricated receipts, followed by approving personal purchases as business spend. Photo receipts plus category review catch most of it."},
+      {"q": "How do I fix a chronically unbalanced fund?", "a": "Freeze it, do a full count with a witness, write off the documented gap, reset the float, and restart with voucher-first rules."},
+      {"q": "Is it a mistake to keep too little petty cash?", "a": "Yes — a fund that runs dry mid-week pushes staff to pay personally and claim later, which is harder to control and demoralizing."}
+    ],
+    "ar_note": "أغلب خسائر العهدة ليست سرقة بل أخطاء إجرائية متكررة: الصرف بدون سند، إضافة مال لصندوق غير متوازن، تصنيف 'متنوعات' يبتلع كل شيء، وصول جماعي للصندوق بدون أمين محدد. كل خطأ له حل بسيط إذا طُبّق بثبات."
+  },
+  "petty-cash-audit-checklist": {
+    "intro": "A petty cash audit does not need an auditor — it needs a checklist, a witness, and 30 minutes. Run this quarterly (or monthly for large floats) and the fund effectively audits itself.",
+    "steps": [
+      {"h": "Verify the float amount", "p": "Confirm the approved float in the policy matches the ledger's petty cash balance."},
+      {"h": "Count cash with a witness", "p": "Unannounced count; the custodian may be present but does not count alone."},
+      {"h": "Vouch every disbursement", "p": "Check a sample (or all) vouchers for signatures, dates, categories, and attached receipts."},
+      {"h": "Test the math", "p": "Cash + outstanding vouchers = float. Any variance gets documented and investigated."},
+      {"h": "Check voucher sequence", "p": "Pre-numbered vouchers should have no gaps; a missing number is a missing record."},
+      {"h": "Review approvals and caps", "p": "Spot-check that no single disbursement exceeded the cap without documented pre-approval."},
+      {"h": "Sign off and file", "p": "Auditor and custodian sign the count sheet; file it with that month's vouchers."}
+    ],
+    "table": {"caption": "Audit red flags", "head": ["Finding", "What it may mean", "Action"], "rows": [
+      ["Missing voucher numbers", "Removed records", "Full register review, brief custodian"],
+      ["Repeated round amounts", "Estimated or fabricated entries", "Require receipts for all future payouts"],
+      ["Vouchers dated after the fact", "Reconstructed records", "Move to same-day logging"],
+      ["Recurring small shortage", "Skimming or sloppy change", "Surprise counts + tighter custody"],
+      ["Spending above cap, no approval", "Policy ignored", "Enforce pre-approval or shrink float"]
+    ]},
+    "tips": [
+      "Rotate the auditor — the person who approves replenishment should not be the only one who counts the box.",
+      "Photograph the count sheet; a photographed audit is evidence even if paperwork later 'disappears'.",
+      "Audit the process, not just the money: are categories used correctly, are approvals real, is the register current?"
+    ],
+    "faq": [
+      {"q": "How often should petty cash be audited?", "a": "Quarterly for normal floats, monthly for large or multi-site funds, plus surprise counts."},
+      {"q": "What is a surprise cash count?", "a": "An unannounced count by someone other than the custodian. Its deterrent effect is worth more than its findings."},
+      {"q": "What documents does a petty cash audit need?", "a": "The register, all vouchers (numbered sequence), replenishment journal entries, the policy, and the signed count sheet."}
+    ],
+    "ar_note": "تدقيق العهدة لا يحتاج مدققاً خارجياً: جرد مفاجئ بشاهد، فحص تسلسل السندات المرقمة، التأكد من عدم تجاوز سقف العملية دون موافقة، ثم توقيع محضر الجرد. أربع مرات في السنة تكفي لردع معظم التلاعب."
+  },
+  "petty-cash-policy-template": {
+    "intro": "A petty cash policy only works if it fits on one page and answers five questions: how much, who, what for, how documented, and when replenished. Use the structure below to write yours in under an hour.",
+    "steps": [
+      {"h": "Section 1 — Fund definition", "p": "State the float amount, where it is held (locked box / prepaid card / app), and the custodian's name and backup."},
+      {"h": "Section 2 — Permitted expenses", "p": "List allowed categories explicitly and the per-transaction cap. Include a default answer: anything not listed requires manager approval first."},
+      {"h": "Section 3 — Documentation", "p": "Define the voucher fields (date, amount, purpose, category, signatures) and the receipt rule — photo receipts acceptable or original required."},
+      {"h": "Section 4 — Controls", "p": "Count schedule, surprise-count rule, who approves replenishment, and the variance investigation process."},
+      {"h": "Section 5 — Review", "p": "A yearly review date and who may amend the policy."}
+    ],
+    "table": {"caption": "Policy clause examples", "head": ["Clause", "Weak wording", "Strong wording"], "rows": [
+      ["Cap", "Keep amounts small", "No single disbursement exceeds SAR 200"],
+      ["Custody", "Admin handles the cash", "Sara Ahmed is custodian; Omar approves replenishment"],
+      ["Receipts", "Keep receipts", "Every payout requires a numbered voucher + receipt photo same day"],
+      ["Counts", "Check regularly", "Weekly witnessed count; monthly manager sign-off"],
+      ["Replenishment", "Top up when low", "Replenish only after reconciliation to the fixed float"]
+    ]},
+    "tips": [
+      "Publish the policy where staff actually look — pinned chat channel or the intranet — not just in the finance folder.",
+      "Have the custodian sign an acknowledgment page; it formalizes responsibility and takes one minute.",
+      "Review the policy after the first audit — real findings always expose at least one missing clause."
+    ],
+    "faq": [
+      {"q": "How long should a petty cash policy be?", "a": "One page. Longer policies exist, but a page people read beats ten pages they ignore."},
+      {"q": "What must a petty cash policy include?", "a": "Float amount, custodian, permitted expenses, transaction cap, voucher requirements, count schedule, replenishment approval, and variance handling."},
+      {"q": "Does the policy need board or owner approval?", "a": "For small companies, owner or finance manager sign-off is enough. Larger organizations route it through internal control or audit committee."}
+    ],
+    "ar_note": "سياسة العهدة الفعالة تُكتب في صفحة واحدة وتجيب على خمسة أسئلة: كم المبلغ؟ من الأمين؟ ما المصروفات المسموحة؟ كيف يتم التوثيق؟ ومتى يُجدَّد الصندوق؟ لغة محددة بأرقام وأسماء أفضل من عبارات عامة."
+  },
+  "petty-cash-segregation-of-duties": {
+    "intro": "Segregation of duties is the reason petty cash works at all: the person holding the cash should never be the person approving the spend or posting the entries. In small teams you cannot always split three roles across three people — but you can split the risk intelligently.",
+    "steps": [
+      {"h": "Map the three roles", "p": "Custody (holds cash), authorization (approves spend and replenishment), and recording (posts journal entries). Same person can hold one — never all three."},
+      {"h": "Split what you can", "p": "In a two-person business: employee is custodian, owner approves. The recording can sit with either, as long as approval stays separate."},
+      {"h": "Compensate with reviews", "p": "Where roles must overlap, add controls: witnessed counts, owner review of the monthly register, or camera-verified vouchers."},
+      {"h": "Rotate custody annually", "p": "Rotation is itself a control — a new custodian's first count effectively audits the old one."},
+      {"h": "Document the split", "p": "Write who does what in the policy. Auditors check segregation of duties before they check the numbers."}
+    ],
+    "table": {"caption": "Role matrix that works in small teams", "head": ["Role", "Person A", "Person B", "Person C (optional)"], "rows": [
+      ["Custody & payouts", "Custodian", "—", "—"],
+      ["Approve replenishment", "—", "Manager/owner", "—"],
+      ["Post journal entries", "—", "—", "Bookkeeper/accountant"],
+      ["Monthly count witness", "—", "Any second person", "—"]
+    ]},
+    "tips": [
+      "The most dangerous combination is custody + recording — the custodian who also posts entries can hide shortages in the ledger.",
+      "For branches, centralize recording and approval at head office while custody stays local.",
+      "Digital systems help: app-based approvals create a role split automatically even when one person is physically holding the float."
+    ],
+    "faq": [
+      {"q": "Why is segregation of duties important for petty cash?", "a": "Because one person controlling custody, approval, and records can spend, approve, and conceal in a single loop. Splitting any one role breaks the loop."},
+      {"q": "How do I segregate duties with only two employees?", "a": "One holds the cash and documents payouts; the other approves replenishments and reviews the monthly register. Add a witnessed monthly count."},
+      {"q": "Does segregation replace audits?", "a": "No — it prevents undetected misuse; audits still verify that the split is actually operating."}
+    ],
+    "ar_note": "فصل المهام يعني أن من يحمل النقد لا يعتمد الصرف ولا يسجل القيود. في الفرق الصغيرة يكفي تقسيم ذكي: موظف يحمل العهدة ويوثق، والمدير يعتمد التجديد ويراجع السجل شهرياً، مع جرد بشاهد."
+  },
+  "prevent-petty-cash-fraud": {
+    "intro": "Petty cash fraud is small-scale by nature — fabricated receipts, inflated amounts, phantom expenses — but it compounds: SAR 30 a week is SAR 1,500 a year, and it signals deeper control gaps. Prevention is mostly about making fraud slower and more visible than honesty.",
+    "steps": [
+      {"h": "Require evidence per payout", "p": "Receipt photo + purpose + category on every voucher. Fraud thrives on undocumented transactions."},
+      {"h": "Run surprise counts", "p": "Unannounced counts are the strongest deterrent — the fraudster cannot predict when the books must balance."},
+      {"h": "Watch the signatures", "p": "Recipients sign for what they received. Same handwriting across many recipient signatures is a classic flag."},
+      {"h": "Cap and whitelist", "p": "A SAR 200 cap and a category whitelist limit what fraud can claim per attempt."},
+      {"h": "Rotate and reconcile", "p": "Rotate the custodian yearly and reconcile before every replenishment — persistent gaps then surface quickly."}
+    ],
+    "table": {"caption": "Fraud pattern → detection control", "head": ["Fraud pattern", "Detection control"], "rows": [
+      ["Fabricated receipts", "Photo required at time of purchase; vendor spot-checks"],
+      ["Inflated amounts", "Compare voucher to receipt; market-price awareness"],
+      ["Personal purchases claimed", "Category whitelist + manager approval above threshold"],
+      ["Skimming before logging", "Same-day register entries + surprise counts"],
+      ["Ghost vouchers", "Pre-numbered sequence; gaps investigated"]
+    ]},
+    "tips": [
+      "Most petty cash fraud is discovered by anomaly, not audit: round amounts, weekend dates, repeat 'lost receipts'.",
+      "Make honesty easy — if getting SAR 40 legitimately takes an hour of approvals, people will invent shortcuts.",
+      "A digital trail (photos + app log) removes the ambiguity paper fraud depends on."
+    ],
+    "faq": [
+      {"q": "What are the signs of petty cash fraud?", "a": "Recurring small shortages, missing voucher numbers, identical signatures, round amounts, receipts dated after replenishment, and custodian resistance to counts."},
+      {"q": "How much petty cash fraud is normal?", "a": "Ideally none. Recurring unexplained variance over ~1% of monthly disbursements warrants a formal review."},
+      {"q": "Should I switch to digital to prevent fraud?", "a": "Digital prepaid systems remove cash entirely and auto-log every spend — the strongest structural control available to small teams."}
+    ],
+    "ar_note": "احتيال العهدة صغير لكنه متراكم: إيصالات مفبركة، مبالغ مضخمة، ومصروفات شخصية. الوقاية تعتمد على جعل التلاعب أصعب من الصدق: صورة إيصال لكل صرف، جرد مفاجئ، سندات مرقمة، وتناوب سنوي على الأمانة."
+  },
+  "petty-cash-saudi-arabia": {
+    "intro": "In Saudi Arabia, petty cash sits at the intersection of cash control and VAT compliance. A well-run fund supports input-VAT recovery on small purchases and satisfies ZATCA's documentation expectations; a sloppy one quietly loses deductible riyals every month.",
+    "steps": [
+      {"h": "Treat receipts as VAT documents", "p": "For input-VAT deduction, the receipt should show the supplier's VAT number and the VAT amount. Train staff to request tax invoices, not just payment slips."},
+      {"h": "Size the float in riyals realistically", "p": "Typical Saudi office floats run SAR 500–3,000 depending on headcount; delivery-heavy businesses often need SAR 1,000+ weekly."},
+      {"h": "Bilingual vouchers help audits", "p": "Arabic or bilingual voucher templates reduce misunderstandings between mixed-language teams and external auditors."},
+      {"h": "Link categories to VAT treatment", "p": "Separate zero-rated/exempt-adjacent spend (some fees) from standard-rated purchases at the voucher stage — much easier than sorting at filing time."},
+      {"h": "Keep records for ZATCA retention periods", "p": "Store vouchers and registers for the statutory retention period; digital scans are acceptable and safer than paper."}
+    ],
+    "table": {"caption": "Saudi-specific petty cash notes", "head": ["Topic", "Practice"], "rows": [
+      ["VAT input claim", "Require tax invoice showing VAT no. + VAT amount on receipts"],
+      ["Typical float", "SAR 500–3,000 by headcount and delivery volume"],
+      ["Peak periods", "Ramadan and event seasons raise refreshment/transport spend — pre-raise the float"],
+      ["Digital alternative", "STC Pay / bank prepaid cards give a logged balance without cash risk"],
+      ["Retention", "Keep vouchers + registers per ZATCA record-keeping rules"]
+    ]},
+    "tips": [
+      "During Ramadan and event seasons, petty cash demand doubles — raise the float temporarily rather than starving it.",
+      "Saudi tax invoices from taxis and small vendors vary in quality; a quick VAT-number check on receipts protects your input claims.",
+      "A digital petty cash app that tags VAT per receipt pays for itself at filing time."
+    ],
+    "faq": [
+      {"q": "Can petty cash expenses claim input VAT in Saudi Arabia?", "a": "Yes, if you hold a valid tax invoice showing the supplier's VAT number and VAT amount. Simple cash-register slips often do not qualify."},
+      {"q": "What float is typical for a Saudi office?", "a": "SAR 500–3,000 depending on staff count and whether the business handles deliveries or field purchases."},
+      {"q": "Do petty cash records need to be in Arabic?", "a": "English records are acceptable, but bilingual vouchers and Arabic category names reduce friction with auditors and mixed-language staff."}
+    ],
+    "ar_note": "في السعودية ترتبط العهدة بضريبة القيمة المضافة مباشرة: لتسترد ضريبة المدخلات يجب أن تظهر فاتورة ضريبية برقم المورد ومبلغ الضريبة على الإيصال. درّب الموظفين على طلب الفاتورة الضريبية لا مجرد ورقة الدفع، واحتفظ بالسندات والسجلات للمدة النظامية."
+  },
+  "petty-cash-reconciliation-checklist": null,
+  "petty-cash-vs-company-card": {
+    "intro": "Petty cash and company cards solve the same problem at different scales. Cash wins on universal acceptance and zero setup; cards win on limits, logging, and revocation. Most growing businesses end up running both — deliberately, not by accident.",
+    "steps": [
+      {"h": "Map spend by amount", "p": "Under ~SAR 150 with instant need → petty cash. Above that or online → card."},
+      {"h": "Compare the control surfaces", "p": "Cash relies on vouchers and counts; cards rely on per-card limits, merchant restrictions, and instant statements."},
+      {"h": "Assess your team's reality", "p": "Field staff and markets still run on cash; office and online purchases are card territory."},
+      {"h": "Cost the administration", "p": "Cash costs counting and reconciliation time; cards cost fees and the discipline of statement review."},
+      {"h": "Document the boundary", "p": "Write in the policy which purchases use which method — otherwise staff pick whichever is easier, usually the wrong one."}
+    ],
+    "table": {"caption": "Petty cash vs company card", "head": ["Factor", "Petty cash", "Company card"], "rows": [
+      ["Acceptance", "Anywhere, incl. cash-only vendors", "Online + card terminals only"],
+      ["Per-transaction limit", "Policy cap", "Configurable per card"],
+      ["Audit trail", "Manual vouchers", "Automatic statements"],
+      ["Loss risk", "Physical theft possible", "Instantly freezable"],
+      ["Setup cost", "A lockbox", "Card program + fees"],
+      ["Reconciliation effort", "Manual count + entries", "Statement matching"]
+    ]},
+    "tips": [
+      "A hybrid that works: prepaid petty cash card for everyday incidentals, one real company card for larger approved purchases.",
+      "If card statements show lots of sub-SAR-150 spends, you have a petty cash gap — those belong in the fund.",
+      "Review the boundary yearly; as vendors move to cashless payment, card coverage grows and the cash float should shrink."
+    ],
+    "faq": [
+      {"q": "Should a startup use petty cash or a company card?", "a": "Start with a prepaid card if vendors accept cards — it gives petty-cash flexibility with automatic records. Add cash only where vendors actually require it."},
+      {"q": "Can I replace petty cash with a card entirely?", "a": "In card-heavy environments, yes — a prepaid card with a balance cap is effectively digital petty cash. Keep a small cash float only for genuinely cash-only situations."},
+      {"q": "Which is cheaper to administer?", "a": "Cards, almost always — the statement replaces manual vouchers and the monthly reconciliation becomes a review rather than a reconstruction."}
+    ],
+    "ar_note": "العهدة النقدية وبطاقة الشركة يحلان نفس المشكلة بمستويات مختلفة: النقد يُقبل في كل مكان لكنه يحتاج سندات وجرداً يدوياً، والبطاقة تعطي حدوداً وسجلاً تلقائياً لكنها لا تعمل مع الباعة النقديين. الأفضل غالباً نظام هجين بحدود واضحة بينهما."
+  },
+  "petty-cash-vs-employee-reimbursement": {
+    "intro": "Reimbursement pushes the cost onto employees until payday; petty cash keeps the money in the company's hands upfront. Choosing between them shapes employee goodwill, documentation quality, and how fast small purchases actually happen.",
+    "steps": [
+      {"h": "Consider who pays first", "p": "Reimbursement means employees front company money — fine occasionally, corrosive as a routine."},
+      {"h": "Compare the paper trails", "p": "Reimbursement produces a claim per person per expense; petty cash produces a voucher per payout. Both work if enforced."},
+      {"h": "Match method to frequency", "p": "Rare large expense → reimbursement. Daily small incidentals → petty cash fund."},
+      {"h": "Set the hybrid boundary", "p": "Common split: under SAR 150 via petty cash; above, via reimbursement with pre-approval."},
+      {"h": "Time reimbursements", "p": "If you use reimbursement, pay within days, not weeks — slow repayment is how resentment and unofficial borrowing start."}
+    ],
+    "table": {"caption": "Petty cash vs reimbursement", "head": ["Factor", "Petty cash", "Reimbursement"], "rows": [
+      ["Who fronts the money", "Company", "Employee"],
+      ["Best for", "Frequent small spends", "Infrequent larger spends"],
+      ["Documentation", "Voucher at payout", "Claim form after spend"],
+      ["Employee experience", "Immediate, fair", "Float burden on staff"],
+      ["Fraud surface", "Custodian abuse", "Inflated claims"],
+      ["Admin load", "Weekly counts", "Per-claim approval workflow"]
+    ]},
+    "tips": [
+      "Track how much staff spend personally awaiting reimbursement — if it's significant, your petty cash fund is undersized.",
+      "Never let 'borrow from the fund, pay it back later' become informal reimbursement — it corrupts the reconciliation.",
+      "One rule that prevents arguments: receipts required either way, but petty cash needs them upfront while reimbursement can verify after."
+    ],
+    "faq": [
+      {"q": "Is petty cash or reimbursement better for employees?", "a": "Petty cash — staff never front their own money. Reimbursement is reasonable only for larger, pre-approved, infrequent expenses."},
+      {"q": "What is the risk of relying on reimbursement only?", "a": "Hidden employee spend, inflated claims, delayed documentation, and staff quietly refusing to buy needed supplies."},
+      {"q": "Can I run both systems together?", "a": "Yes — that's the norm. Petty cash for small daily needs, reimbursement for pre-approved larger expenses, with receipts mandatory in both."}
+    ],
+    "ar_note": "الفرق الجوهري: في العهدة تدفع الشركة مقدماً، وفي التعويض يدفع الموظف ثم يسترد. العهدة أفضل للمصروفات الصغيرة المتكررة، والتعويض يناسب المصروفات الأكبر والأقل تكراراً — وكلاهما يحتاج إيصالات إلزامية."
+  },
+  "digital-expense-management": {
+    "intro": "Digital expense management replaces the cash box, paper vouchers, and monthly spreadsheet with a balance, an app, and automatic records. For petty cash specifically, it turns the weakest link — manual documentation — into a byproduct of paying.",
+    "steps": [
+      {"h": "Define what 'digital' means for you", "p": "Options range from a prepaid card + spreadsheet, to a dedicated petty cash app, to full expense platforms. Match complexity to headcount."},
+      {"h": "Start with the capture layer", "p": "Photo receipts at the point of purchase is 80% of the value — every system depends on it."},
+      {"h": "Set digital limits", "p": "Per-transaction caps, category restrictions, and top-up thresholds mirror your cash policy in the tool's settings."},
+      {"h": "Migrate the workflow", "p": "Request → approve → pay → photo receipt → auto-log. Train on one branch or team first."},
+      {"h": "Use the data", "p": "Dashboards show category spend, per-person totals, and anomalies — review them monthly like you would a count sheet."}
+    ],
+    "table": {"caption": "Paper vs digital petty cash", "head": ["Aspect", "Paper process", "Digital process"], "rows": [
+      ["Voucher", "Handwritten slip", "Auto-generated transaction record"],
+      ["Receipt", "Stapled, fades, lost", "Photo, timestamped, searchable"],
+      ["Count", "Weekly manual count", "Live balance always visible"],
+      ["Reconciliation", "Manual journal entries", "Export/sync to accounting"],
+      ["Fraud surface", "Fabricated slips", "Much smaller — data is timestamped"]
+    ]},
+    "tips": [
+      "Don't digitize a broken process — set the policy and caps first, then encode them in the tool.",
+      "The winning feature isn't the app; it's the habit of photographing the receipt before leaving the shop.",
+      "Keep a tiny emergency cash float even after going digital — power cuts and cash-only vendors still exist."
+    ],
+    "faq": [
+      {"q": "What is digital expense management?", "a": "Software that captures spend at the moment it happens — receipt photos, card feeds, approvals — and posts it to accounting automatically."},
+      {"q": "When should a business digitize petty cash?", "a": "When you have more than ~15 staff, multiple sites, or recurring reconciliation gaps — or simply when you want VAT-ready documentation per receipt."},
+      {"q": "Does digital petty cash work offline or in the field?", "a": "Most mobile tools queue photos and entries offline and sync later — better than paper in the field, since nothing is physically lost."}
+    ],
+    "ar_note": "الإدارة الرقمية للمصروفات تحول أضعف حلقة — التوثيق اليدوي — إلى نتيجة تلقائية للدفع: صورة إيصال، حدود مبرمجة، رصيد مباشر، وتصدير للمحاسبة. ابدأ بطبقة التقاط الإيصال فهي 80% من القيمة."
+  },
+  "digital-vs-paper": {
+    "intro": "Paper petty cash systems are not wrong — they are just fragile. Digital systems trade the lockbox for a log that cannot be lost, backdated, or smudged. The honest comparison is about effort and evidence, not ideology.",
+    "steps": [
+      {"h": "Count the real cost of paper", "p": "Voucher printing, filing, weekly counting time, and the occasional unexplained SAR 50."},
+      {"h": "Count the real cost of digital", "p": "Subscription, phones for field staff, and the discipline of photographing receipts."},
+      {"h": "Compare evidence quality", "p": "Paper: a slip that can be recreated later. Digital: timestamped photo linked to a logged transaction."},
+      {"h": "Match to your environment", "p": "Single office with one admin → paper can work. Multiple sites or VAT-sensitive spend → digital."},
+      {"h": "Run a parallel month", "p": "Pilot digital alongside paper for one month; discrepancies between them will teach you more than any demo."}
+    ],
+    "table": {"caption": "Decision matrix", "head": ["Situation", "Paper OK?", "Digital better?"], "rows": [
+      ["<5 staff, one site", "Yes", "Optional"],
+      ["Multiple branches", "Risky", "Yes"],
+      ["VAT input claims matter", "Hard", "Yes"],
+      ["Field/site purchases", "Common practice", "Yes with mobile"],
+      ["External audit expected", "Burden", "Yes"],
+      ["No smartphones for field staff", "Yes", "Barrier"]
+    ]},
+    "tips": [
+      "Hybrid is legitimate: digital register and photo receipts, with a physical box for truly cash-only vendors.",
+      "The paper system's hidden cost is reconstruction time — the monthly three-hour hunt for a missing SAR 80.",
+      "If you keep paper, at least scan vouchers monthly; unrecoverable receipts are the paper system's fatal flaw."
+    ],
+    "faq": [
+      {"q": "Is a paper petty cash system acceptable for audits?", "a": "Yes if vouchers are numbered, signed, and retained — but scanned backups strongly recommended since paper is easily lost."},
+      {"q": "What breaks first in a paper system as you grow?", "a": "The counting: one box takes 10 minutes; five branch boxes take a day and still produce unreconciled data."},
+      {"q": "What is the cheapest way to go digital?", "a": "A shared spreadsheet register plus a rule that every payout gets a photographed receipt in a shared folder — free, and already most of the benefit."}
+    ],
+    "ar_note": "المقارنة الصادقة بين الورقي والرقمي ليست في التقنية بل في الجهد والأدلة: الورق قابل للفقد والتلاعب والنسخ لاحقاً، بينما الرقمي يعطي إيصالاً مصوراً بوقت محدد ورصيداً مباشراً. للشركات الصغيرة جداً يكفي سجل مشترك مع صور الإيصالات."
+  },
+  "petty-cash-ai-automation": {
+    "intro": "AI features in expense tools are finally useful for petty cash-scale problems: reading receipts, categorizing spend, and flagging anomalies that a monthly review would miss. The value is not futuristic — it is a reconciliation that practically does itself.",
+    "steps": [
+      {"h": "Automate receipt reading", "p": "OCR extracts vendor, date, amount, and VAT from a photo — eliminating manual entry errors and reconstructed slips."},
+      {"h": "Auto-categorize spend", "p": "Model-suggested categories mean the register fills itself; the custodian reviews instead of typing."},
+      {"h": "Set anomaly alerts", "p": "Duplicate receipts, weekend spends, amounts just under the cap — AI flags what humans notice too late."},
+      {"h": "Automate the journal", "p": "Categorized, verified transactions export straight into accounting entries — reconciliation becomes a review."},
+      {"h": "Keep a human gate", "p": "Automation handles volume; a person still approves replenishments and investigates flags."}
+    ],
+    "table": {"caption": "Manual task → automated equivalent", "head": ["Manual task", "AI/automation version", "Time saved"], "rows": [
+      ["Typing vouchers into a register", "Receipt OCR auto-entry", "~70% of logging time"],
+      ["Monthly category sorting", "Auto-categorization", "Hours → minutes"],
+      ["Variance hunting", "Anomaly flagging in real time", "Weeks of delay → same day"],
+      ["Journal entry drafting", "Direct accounting sync", "Manual posting eliminated"],
+      ["Voucher sequence audit", "Automatic completeness check", "No missing records possible"]
+    ]},
+    "tips": [
+      "Start with OCR + auto-categorization only — the highest-return, lowest-risk automations.",
+      "Anomaly alerts only work if someone is assigned to review them weekly; unreviewed flags are worse than none.",
+      "AI does not replace the custodian — it replaces the custodian's typing. Accountability stays human."
+    ],
+    "faq": [
+      {"q": "Can AI completely automate petty cash?", "a": "It can automate logging, categorization, and flagging — but a named person still holds accountability for approvals and counts."},
+      {"q": "Is AI expense management worth it for a small business?", "a": "If you process more than ~50 small expenses a month or claim VAT on them, yes — the receipt-reading alone pays for the tool."},
+      {"q": "What is the biggest automation win?", "a": "Receipt OCR at the point of purchase — it removes the weakest step (later manual data entry) entirely."}
+    ],
+    "ar_note": "الأتمتة الذكية للعهدة عملية وليست ترفاً: قراءة الإيصال آلياً بالـOCR، تصنيف تلقائي للمصروفات، تنبيهات للشذوذ كالإيصالات المكررة أو المبالغ القريبة من السقف، وقيود محاسبية تُصدَّر جاهزة. يبقى الإنسان معتمداً للموافقات فقط."
+  },
+  "petty-cash-audit-ready": null,
+  "cloud-based-petty-cash-management": {
+    "intro": "Cloud-based petty cash moves the register from a drawer to a shared system: every branch's balance, every voucher, every receipt visible in real time. For multi-site businesses it is the difference between discovering a discrepancy this week and discovering it at year end.",
+    "steps": [
+      {"h": "Centralize the register", "p": "One cloud register for all funds — head office sees each branch's balance without phone calls."},
+      {"h": "Keep custody local, visibility central", "p": "Each site still has a custodian and a float; the cloud layer adds oversight, not bottlenecks."},
+      {"h": "Use role-based access", "p": "Custodians log payouts; managers approve; finance reviews. Same segregation of duties, enforced by permissions."},
+      {"h": "Sync to accounting", "p": "Monthly journal entries become an export, not a re-typing exercise."},
+      {"h": "Set alerts, not just reports", "p": "Low balance, missing receipts, variance on count — pushed to the right person automatically."}
+    ],
+    "table": {"caption": "Single-site vs multi-site needs", "head": ["Need", "Single site", "Multi-site / cloud"], "rows": [
+      ["Register", "Spreadsheet or book", "Shared cloud register"],
+      ["Count verification", "In-person witness", "Photo evidence + remote review"],
+      ["Approvals", "In-person signature", "In-app approval trail"],
+      ["Oversight", "Manager walks to the box", "Dashboard across all floats"],
+      ["Month-end", "Manual consolidation", "One export"]
+    ]},
+    "tips": [
+      "Standardize categories across all sites from day one — cloud systems multiply inconsistency just as fast as they multiply convenience.",
+      "Require photo receipts per payout in every location; remote oversight is only as good as the evidence attached.",
+      "Give branch managers read access to their own fund's history — visible money behaves better."
+    ],
+    "faq": [
+      {"q": "When does cloud petty cash management pay off?", "a": "From the second location onward. One box tolerates paper; five boxes need a shared system."},
+      {"q": "Is cloud petty cash secure?", "a": "Reputable tools encrypt data and log access — generally safer than a spreadsheet on one laptop or a book in a drawer."},
+      {"q": "Does it work with physical cash or only cards?", "a": "Both — the system logs the register and evidence regardless of whether the underlying money is cash in a box or a prepaid balance."}
+    ],
+    "ar_note": "الإدارة السحابية للعهدة تنقل السجل من الدرج إلى نظام مشترك: كل فرع يحتفظ بأمينه وصندوقه، لكن الإدارة ترى الأرصدة والسندات والإيصالات لحظياً. الفرق بين اكتشاف الفرق هذا الأسبوع واكتشافه نهاية السنة."
+  },
+  "petty-cash-reconciliation-checklist-guide": null,
+  "approve-expenses-fast": {
+    "intro": "Slow approvals are why staff bypass the process entirely — buy first, argue later. Fast expense approval is a design problem: clear thresholds, named approvers, and channels people already use.",
+    "steps": [
+      {"h": "Set auto-approve thresholds", "p": "Under SAR 50–100 within a whitelist → no approval needed, voucher only. Most petty cash should never wait."},
+      {"h": "Define the approval ladder", "p": "SAR 100–500: line manager. Above: finance. Write it in the policy with names, not roles."},
+      {"h": "Approve in the channel staff use", "p": "WhatsApp, Slack, or an app — a screenshot of a 'yes' beats a signed form nobody fills in."},
+      {"h": "Timebox decisions", "p": "Rule: approvals older than 2 working hours auto-escalate to the next level."},
+      {"h": "Log approvals with the spend", "p": "Attach the approval evidence to the voucher — auditability requires the decision trail, not just the receipt."}
+    ],
+    "table": {"caption": "Approval design patterns", "head": ["Pattern", "Speed", "Control", "Use for"], "rows": [
+      ["Pre-approved whitelist", "Instant", "Medium", "Daily incidentals under cap"],
+      ["Chat-based approval", "Minutes", "Good", "Mid-range, documented by screenshot"],
+      ["Form + signature", "Slow", "High", "Large or unusual spend"],
+      ["Post-hoc review", "Fastest", "Low", "Trusted long-tenure staff only"]
+    ]},
+    "tips": [
+      "Measure approval latency monthly — average time from request to 'yes' is a KPI, not an annoyance.",
+      "Every hour of approval delay costs more than the fraud it prevents, once staff start bypassing the process.",
+      "Escalation beats blocking: an unanswered approval should move up the ladder, not stall."
+    ],
+    "faq": [
+      {"q": "How fast should expense approvals be?", "a": "Petty-cash-scale requests should resolve in minutes; if approvals routinely take days, the threshold or the channel is wrong."},
+      {"q": "Does fast approval weaken control?", "a": "Not if thresholds and categories are enforced — speed comes from removing decisions, not removing evidence."},
+      {"q": "What approves faster without losing auditability?", "a": "In-chat approval with the screenshot attached to the voucher — you get a timestamped decision trail at zero friction."}
+    ],
+    "ar_note": "بطء الموافقات هو سبب تحايل الموظفين على النظام. صمّم سلم موافقات واضحاً: تحت 100 ريال صرف مباشر بسند فقط، فوقها موافقة المدير عبر القناة التي يستخدمها فريقك فعلاً، مع توثيق الموافقة نفسها مع السند."
+  },
+  "submit-expense-from-phone": {
+    "intro": "Field and remote staff spend money where the office isn't. Phone-based expense submission collapses the gap between purchase and record — the receipt is photographed in the shop, not reconstructed at month end.",
+    "steps": [
+      {"h": "Photograph at the till", "p": "Rule: receipt photo before leaving the counter. A 10-second habit that eliminates the month-end receipt hunt."},
+      {"h": "Submit minimal fields", "p": "Amount, category, purpose — three fields maximum for small spends; longer forms get skipped."},
+      {"h": "Attach to the right fund", "p": "Tag whether it drew from petty cash, needs reimbursement, or was a card spend — each route reconciles differently."},
+      {"h": "Get same-day confirmation", "p": "Custodian or manager acknowledges receipt — an unconfirmed submission is a pending liability."},
+      {"h": "Batch to accounting weekly", "p": "Phone submissions feed the register continuously; reconciliation reviews a queue instead of a shoebox."}
+    ],
+    "table": {"caption": "Submission quality checklist", "head": ["Field", "Bad", "Good"], "rows": [
+      ["Receipt image", "Blurry, cropped", "Full invoice, VAT line visible"],
+      ["Purpose", "Stuff for office", "Replacement router cable for meeting room"],
+      ["Category", "Misc", "IT supplies"],
+      ["Timing", "Submitted Friday for Monday's buy", "Same day"],
+      ["Fund tag", "Missing", "Marked petty cash / reimbursement / card"]
+    ]},
+    "tips": [
+      "Photo quality matters more than the app: receipt legible, VAT number visible, whole invoice in frame.",
+      "Kill the 'submit at month end' habit — same-day submission has ~zero reconstruction errors.",
+      "For cash-only vendors, a signed note photographed beside the goods is acceptable evidence when no invoice exists."
+    ],
+    "faq": [
+      {"q": "What is the minimum data for a phone expense submission?", "a": "Receipt photo, amount, category, one-line purpose. Anything more belongs in monthly review, not the moment of purchase."},
+      {"q": "How do remote workers handle petty cash?", "a": "They submit photo receipts for reimbursement or draw from a per-person digital balance — physical petty cash only makes sense at fixed sites."},
+      {"q": "Is a photo receipt enough for audits?", "a": "In practice yes — timestamped photos are stronger evidence than fading thermal paper, and they're accepted for VAT documentation in most workflows."}
+    ],
+    "ar_note": "موظفو الميدان يصرفون حيث لا يوجد مكتب، لذا قاعدة الجوال بسيطة: صورة الإيصال قبل مغادرة المحل، ثلاثة حقول فقط (مبلغ، فئة، غرض)، وتأكيد استلام في نفس اليوم. هكذا يختفي صندوق الإيصالات المفقودة نهاية الشهر."
+  },
+  "expense-reports-one-click": {
+    "intro": "The monthly expense report should be a button, not a project. When every transaction is already logged with category and receipt, 'reporting' is just a filter and an export — one click, not one afternoon.",
+    "steps": [
+      {"h": "Capture once, report forever", "p": "The only way to one-click reports is complete capture — every transaction already categorized with evidence attached."},
+      {"h": "Standardize categories", "p": "Fixed list, enforced at entry. Free-text categories are why reports need cleanup."},
+      {"h": "Define report templates", "p": "Monthly spend by category, per-fund reconciliation summary, VAT-ready invoice list — saved once, reused always."},
+      {"h": "Automate the recipients", "p": "Schedule delivery to the owner and accountant on the same day monthly."},
+      {"h": "Close with commentary", "p": "One-click produces the numbers; add three lines of human context on anomalies and trends."}
+    ],
+    "table": {"caption": "Report checklist before you trust the number", "head": ["Check", "Pass condition"], "rows": [
+      ["Voucher completeness", "No spend without a voucher/receipt photo"],
+      ["Category coverage", "Under 10% in 'miscellaneous'"],
+      ["Reconciliation", "Cash + vouchers = float, variance investigated"],
+      ["VAT fields", "Tax-invoice flag on claimable receipts"],
+      ["Period boundaries", "No carry-over expenses in this month's totals"]
+    ]},
+    "tips": [
+      "If the report takes manual cleanup every month, fix capture — the problem is upstream, not in reporting.",
+      "Send the report even in boring months; consistent delivery is what makes anomalies stand out later.",
+      "Archive reports alongside the month's vouchers — auditors trace report lines back to evidence."
+    ],
+    "faq": [
+      {"q": "Can expense reports really be generated with one click?", "a": "Only when capture is complete and categories enforced upstream — the 'one click' is earned by daily discipline, not the tool."},
+      {"q": "What should a monthly petty cash report contain?", "a": "Opening float, disbursements by category, replenishments, closing balance, variances and their explanations."},
+      {"q": "Who should receive the report?", "a": "The approver (owner/manager) and whoever posts accounting entries — same report, two different jobs."}
+    ],
+    "ar_note": "التقرير الشهري الصحيح نتيجة انضباط يومي لا مشروع نهاية شهر: كل عملية مسجلة بفئتها وإيصالها، فئات ثابتة بلا 'متنوعات' مفتوحة، وتسوية مكتملة — عندها يصبح التصدير ضغطة زر فعلاً."
+  },
+  "expense-transparency-team-trust": {
+    "intro": "Expense transparency is a cultural feature disguised as a finance process. When staff can see that every riyal is logged and rules apply to everyone equally, petty cash stops being a source of suspicion and starts being a service.",
+    "steps": [
+      {"h": "Publish the rules openly", "p": "Caps, categories, and the process visible to everyone — secrecy breeds the suspicion that rules bend for some."},
+      {"h": "Apply rules symmetrically", "p": "The owner's taxi fare follows the same voucher rule as the intern's coffee run. Nothing kills trust faster than exceptions."},
+      {"h": "Make outcomes visible", "p": "Monthly summary shared with the team — totals by category, no names attached unless investigating."},
+      {"h": "Close the feedback loop", "p": "When someone flags a problem ('the float runs out Thursdays'), act visibly. Ignored feedback reads as indifference."},
+      {"h": "Remove shame from asking", "p": "A petty cash request should feel like using the printer — routine, not a favor."}
+    ],
+    "table": {"caption": "Transparency practices ranked by impact", "head": ["Practice", "Trust impact", "Cost"], "rows": [
+      ["Same rules for all levels", "Very high", "Free — just discipline"],
+      ["Published policy", "High", "One page to write"],
+      ["Monthly shared summary", "High", "15 min to generate"],
+      ["Visible approval trail", "Medium", "Process feature"],
+      ["Named custodian + rotation", "Medium", "Administrative"]
+    ]},
+    "tips": [
+      "The transparency that matters most is symmetric application — one unexplained exception undoes a year of open reporting.",
+      "Share category totals, not individual transactions, in team-wide summaries — audit detail belongs in finance.",
+      "When you find an error, announce the fix, not the culprit — systems fail, people learn."
+    ],
+    "faq": [
+      {"q": "Does expense transparency reduce misuse?", "a": "Yes — visible processes deter misuse more effectively than hidden audits, because the deterrent is continuous rather than occasional."},
+      {"q": "How much expense detail should be shared company-wide?", "a": "Category totals and process outcomes — enough to show fairness, without publishing individual spends."},
+      {"q": "What destroys trust in an expense system?", "a": "Exceptions for senior staff, ignored feedback, and unexplained rule changes — in that order."}
+    ],
+    "ar_note": "شفافية المصروفات ثقافة لا إجراء: قواعد معلنة تسري على المالك والمتدرب بالتساوي، ملخص شهري بالفئات بلا أسماء، وقنوات طلب سهلة بلا حرج. استثناء واحد غير مبرر يهدم ثقة بُنيت في سنة."
+  },
+  "construction-petty-cash": {
+    "intro": "Construction sites break every petty cash assumption: no office, multiple subcontractors, cash-only vendors, and supervisors who consider paperwork a secondary trade. Site petty cash works when the process is built for dust, gloves, and phones — not desks.",
+    "steps": [
+      {"h": "One float per site, one custodian", "p": "Never share a float across sites. Each site's custodian is usually the site engineer or admin — named, in writing."},
+      {"h": "Size for site reality", "p": "Materials top-ups, fuel, water, tools — site floats typically run SAR 2,000–5,000, higher than office norms."},
+      {"h": "Photo receipts, no exceptions", "p": "Thermal receipts die in site conditions within days. Photograph at purchase; the photo IS the receipt."},
+      {"h": "Weekly site-head verification", "p": "Site manager witnesses the weekly count — remote head-office control alone invites drift."},
+      {"h": "Tag expenses to the project code", "p": "Every voucher carries the project/cost-center code so site spend posts to the right job, not a general pool."}
+    ],
+    "table": {"caption": "Site-specific petty cash risks", "head": ["Risk", "Why it's worse on sites", "Mitigation"], "rows": [
+      ["Lost receipts", "Dust, heat, no filing", "Photo at point of purchase"],
+      ["Cash-only vendors", "Markets and informal suppliers", "Signed note + photo of goods as evidence"],
+      ["Multiple hands", "Supervisors 'helping'", "Locked box, one custodian, spare key logged"],
+      ["Project cost leakage", "Spend posted to wrong job", "Mandatory project code on every voucher"],
+      ["Remote oversight", "Head office can't see the box", "Weekly photo of register page sent in"]
+    ]},
+    "tips": [
+      "Keep denominations practical — sites need change; a float of five SAR 500 notes is useless for a SAR 35 purchase.",
+      "Emergency material purchases happen at 6 AM — define the after-hours evidence rule before it happens, not after.",
+      "Reconcile site funds at project milestones, not just monthly — a closing site should close its petty cash too."
+    ],
+    "faq": [
+      {"q": "How much petty cash should a construction site hold?", "a": "Typically SAR 2,000–5,000 depending on crew size and delivery patterns — sites spend more and faster than offices."},
+      {"q": "How do you document cash purchases with no invoice?", "a": "A signed voucher plus a photo of the purchased goods and the vendor — acceptable evidence when invoices genuinely don't exist."},
+      {"q": "Should each site have its own petty cash?", "a": "Always. Shared floats across sites make discrepancies unassignable and project costing impossible."}
+    ],
+    "ar_note": "مواقع البناء تكسر كل افتراضات العهدة: لا مكتب ولا طابعة وبائعون نقديون. الحل عملي: صندوق لكل موقع بأمين مسمى، إيصال مصوّر بالجوال لحظة الشراء، رمز مشروع على كل سند، وجرد أسبوعي بشهادة مدير الموقع."
+  },
+  "petty-cash-healthcare": {
+    "intro": "Clinics and healthcare facilities carry a distinct petty cash profile: patient-facing incidentals, pharmacy top-ups, strict documentation expectations, and zero tolerance for cash drawers that don't balance. The fund must be invisible to patients and impeccable to auditors.",
+    "steps": [
+      {"h": "Separate medical from administrative spend", "p": "Consumables for operations (bandages, cleaning) versus office incidentals — different categories, sometimes different funds."},
+      {"h": "Keep custody away from front desk chaos", "p": "Reception handles patients, not cash control. A back-office admin or nurse-manager holds custody."},
+      {"h": "Document by shift", "p": "Clinics run shifts — log disbursements by shift so a discrepancy can be pinned to a window, not a month."},
+      {"h": "Apply healthcare-grade retention", "p": "Keep vouchers and registers per your regulatory retention requirements — medical facilities are audited harder."},
+      {"h": "Never mix with patient payments", "p": "The revenue till and the petty cash box are different universes; mixing them is the classic clinic audit failure."}
+    ],
+    "table": {"caption": "Clinic petty cash categories", "head": ["Category", "Examples", "Sensitivity"], "rows": [
+      ["Clinical consumables", "Gloves, dressings, sanitizers", "Document supplier for compliance"],
+      ["Facility incidentals", "Water, cleaning, minor repairs", "Routine"],
+      ["Pharmacy top-ups", "Urgent OTC stock", "High — restrict to named buyers"],
+      ["Patient-facing costs", "Refreshments, transport aid", "Document purpose carefully"],
+      ["Admin/office", "Supplies, postage", "Routine"]
+    ]},
+    "tips": [
+      "Two-drawer rule for clinics: patient payment drawer and petty cash box in different physical locations, always.",
+      "Shift handovers should include a 60-second cash + voucher count — discrepancies isolated to a shift are solvable.",
+      "For urgent clinical purchases, pre-authorize a small list of named buyers rather than opening access."
+    ],
+    "faq": [
+      {"q": "Who should hold petty cash custody in a clinic?", "a": "A back-office administrator or nurse manager — not front-desk staff who are already handling patient payments and can't separate the flows."},
+      {"q": "How is healthcare petty cash audited differently?", "a": "Retention requirements are stricter and segregation from patient revenue is non-negotiable — auditors check for mixed funds first."},
+      {"q": "What float suits a small clinic?", "a": "SAR 1,000–2,500 typically, with pharmacy-related spending either in a separate tighter fund or removed from petty cash entirely."}
+    ],
+    "ar_note": "العيادات تحتاج عهدة بقواعد صارمة: فصل تام عن إيرادات المرضى، أمين عهدة من الإدارة الخلفية لا الاستقبال، توثيق لكل وردية عمل، والاحتفاظ بالسندات لمدة الالتزام النظامي — فالمنشآت الصحية تُدقَّق بقسوة أكبر."
+  },
+  "free-pdf-merge-tools": {
+    "intro": "Merging PDFs is one of those tasks that should take seconds — combining invoices for a VAT filing, bundling receipts for an audit, or joining report pages. Free tools handle this well, with real differences in privacy and limits worth knowing.",
+    "steps": [
+      {"h": "Prefer offline for sensitive docs", "p": "Invoices and financial records stay on-device with tools that process locally — nothing uploads."},
+      {"h": "Check the file limits", "p": "Free tiers cap file count and size; a 200-page bundle needs a tool that handles it without paying."},
+      {"h": "Order before you merge", "p": "Arrange pages by date or voucher number before combining — a merged mess is worse than separate files."},
+      {"h": "Verify the output", "p": "Spot-check page count and that text is still selectable — some tools flatten pages to images."},
+      {"h": "Keep originals", "p": "Merges are one-way; retain source files until the merged version is verified and archived."}
+    ],
+    "table": {"caption": "What to check in a free PDF merger", "head": ["Criterion", "Why it matters"], "rows": [
+      ["Local vs cloud processing", "Financial documents shouldn't upload to unknown servers"],
+      ["File/page limits", "Free tiers often cap at 10–20 files or 50–100 MB"],
+      ["Text preservation", "Searchable output lets you Ctrl+F a voucher later"],
+      ["Watermark behavior", "Some 'free' tools brand your documents"],
+      ["Order control", "Drag-to-reorder pages before merging saves re-splits"]
+    ]},
+    "tips": [
+      "For audit bundles, merge in chronological order with a cover page listing contents — reviewers will thank you.",
+      "An online merger is fine for public documents; anything with VAT numbers, bank details, or payroll belongs offline.",
+      "Name the merged file by content and period — 'PettyCash_Vouchers_2026-10.pdf' beats 'merged_final_v2.pdf'."
+    ],
+    "faq": [
+      {"q": "Is it safe to merge financial PDFs online?", "a": "For non-sensitive files, reputable tools are fine. For invoices with VAT numbers or bank details, prefer offline/local processing."},
+      {"q": "Will merging keep my PDFs searchable?", "a": "Good tools preserve text layers; test with a Ctrl+F on a known word. Scanned-image inputs may need OCR first."},
+      {"q": "How do I merge receipts for an audit?", "a": "Sort by date, merge into one file per month, add a cover index, and keep the originals — the merged file is for convenience, not the only copy."}
+    ],
+    "ar_note": "دمج ملفات PDF يفيد كثيراً في تجميع الإيصالات والفواتير للتدقيق أو إقرار الضريبة. للمستندات المالية استخدم أداة تعمل محلياً دون رفع للسحابة، رتّب الصفحات قبل الدمج، وتأكد أن الناتج ما زال قابلاً للبحث النصي."
+  },
+  "free-plan-features": {
+    "intro": "Free tiers of expense tools range from genuinely useful to deliberately crippled. Knowing which features you actually need — receipt capture, multi-currency, export — tells you whether free is enough or a trap.",
+    "steps": [
+      {"h": "List your non-negotiables", "p": "For petty cash: receipt photos, a register, category reporting, and export. Everything else is negotiable."},
+      {"h": "Count the real limits", "p": "Free tiers cap users, receipts/month, or history retention — project your actual volume before committing."},
+      {"h": "Check export and lock-in", "p": "If you can't export your data, the free plan is a hostage situation, not a product."},
+      {"h": "Test with one month of real data", "p": "Run actual petty cash through it for 30 days — the friction points only appear under real load."},
+      {"h": "Price the upgrade trigger", "p": "Know exactly which limit you'll hit first and what the next tier costs — growth shouldn't surprise you."}
+    ],
+    "table": {"caption": "Free tier checklist", "head": ["Feature", "Need it for petty cash?"], "rows": [
+      ["Receipt photo capture", "Essential"],
+      ["Multi-user / roles", "Needed beyond one custodian"],
+      ["Export (CSV/PDF)", "Essential — your data must leave"],
+      ["VAT/tax fields", "Needed for Saudi input-VAT claims"],
+      ["Approval workflows", "Nice once headcount grows"],
+      ["API/integrations", "Usually overkill at this scale"]
+    ]},
+    "tips": [
+      "The limit that bites first is usually receipt count or user count — check both against your real monthly volume.",
+      "A free plan with export beats a paid plan that locks data in — portability is the feature that protects you.",
+      "Upgrade when a limit actually hurts, not when marketing suggests it — many small teams never need paid tiers."
+    ],
+    "faq": [
+      {"q": "What features do I actually need in a free expense tool?", "a": "Receipt capture, a searchable register, categories, and export. Approvals, APIs, and analytics can wait."},
+      {"q": "When does a free plan stop being enough?", "a": "When you hit user limits, need multi-site visibility, or lose hours to what automation handles — not before."},
+      {"q": "Is my data safe on a free plan?", "a": "Usually yes technically, but check export rights and retention — free plans sometimes limit history or charge for export."}
+    ],
+    "ar_note": "الخطة المجانية مناسبة إذا غطت الأساسيات: التقاط الإيصال بالصورة، سجل قابل للبحث، فئات ثابتة، وتصدير البيانات. انتبه لحدود عدد المستخدمين والإيصالات الشهرية، واختبر النظام ببياناتك الحقيقية شهراً كاملاً قبل الاعتماد."
+  },
+  "how-to-create-a-cost-management-plan": {
+    "intro": "A cost management plan is the document that turns 'we should spend less' into numbers, owners, and review dates. It doesn't need to be long — it needs to answer where money goes, who controls it, and how you'll know when control slips.",
+    "steps": [
+      {"h": "Baseline the last quarter", "p": "Pull three months of spend by category — this is your truth baseline, not your aspiration."},
+      {"h": "Set targets per category", "p": "Reduce where waste is visible, hold where spend drives revenue. A 10% cut everywhere is a lazy plan."},
+      {"h": "Assign cost owners", "p": "Every category gets one named owner with authority over its budget — unowned categories always overrun."},
+      {"h": "Define the control mechanisms", "p": "Approval thresholds, petty cash policy, vendor review schedule — the mechanisms that enforce the targets."},
+      {"h": "Schedule variance reviews", "p": "Monthly actual-vs-target review per category, with a required explanation for variances over ~10%."}
+    ],
+    "table": {"caption": "Plan skeleton", "head": ["Element", "Content", "Example"], "rows": [
+      ["Baseline", "Last quarter's actuals by category", "Supplies: SAR 4,200/quarter"],
+      ["Target", "Per-category goal", "Supplies: -15% via bulk ordering"],
+      ["Owner", "Named accountable person", "Office manager owns supplies"],
+      ["Mechanism", "How it's controlled", "Orders >SAR 300 need approval"],
+      ["Review", "When it's checked", "First Monday monthly"]
+    ]},
+    "tips": [
+      "A plan with three well-controlled categories beats one with fifteen ignored ones — start narrow.",
+      "Include petty cash and incidentals in the plan — 'small' categories are where unowned money leaks.",
+      "Review the plan quarterly, not just the numbers — targets that made sense in January may be wrong by June."
+    ],
+    "faq": [
+      {"q": "What is a cost management plan?", "a": "A document defining spend baselines, per-category targets, owners, control mechanisms, and review cadence — the operating system for 'where money goes'."},
+      {"q": "How detailed should a small business plan be?", "a": "One page per major category is enough — baseline, target, owner, mechanism, review date."},
+      {"q": "How often should the plan be updated?", "a": "Variance reviews monthly; the plan itself quarterly or when the business changes materially."}
+    ],
+    "ar_note": "خطة إدارة التكاليف تحول 'نريد تقليل الإنفاق' إلى أرقام ومسؤولين ومواعيد مراجعة: خط أساس من أرقام الربع الماضي، هدف لكل فئة باسم مسؤول واحد، آلية ضبط واضحة، ومراجعة شهرية للانحرافات."
+  },
+  "install-pwa-android": {
+    "intro": "Installing an app as a PWA on Android gives you the tool on your home screen with offline capability — without an app store download. For expense capture in the field, a PWA is often the fastest way to get the receipt camera in everyone's pocket.",
+    "steps": [
+      {"h": "Open the app URL in Chrome", "p": "Navigate to the app's address in Chrome on the Android device."},
+      {"h": "Tap 'Install app' or the menu", "p": "Chrome shows an install banner, or use the three-dot menu → 'Add to Home screen' / 'Install app'."},
+      {"h": "Confirm the install", "p": "The icon appears on the home screen and in the app drawer like a native app."},
+      {"h": "Test offline behavior", "p": "Open it with data off — a real PWA loads its shell and queues submissions."},
+      {"h": "Grant camera/files permissions", "p": "Receipt capture needs camera access — approve it on first use, or enable it in site settings."}
+    ],
+    "table": {"caption": "PWA vs native app for field expense capture", "head": ["Factor", "PWA", "Native app"], "rows": [
+      ["Install friction", "One tap, no store account", "Store download + account"],
+      ["Storage used", "Minimal", "Full app footprint"],
+      ["Offline mode", "Supported via service worker", "Native"],
+      ["Camera access", "Via browser permissions", "Native"],
+      ["Updates", "Automatic on open", "Store update cycle"]
+    ]},
+    "tips": [
+      "If 'Install app' doesn't appear, check the site is HTTPS and has a valid manifest — Chrome hides the option otherwise.",
+      "Have every field worker install the PWA on day one — a tool that isn't on the home screen doesn't get used.",
+      "Pin it to the dock next to the camera; receipt capture works when it's one tap away."
+    ],
+    "faq": [
+      {"q": "How do I install a PWA on Android?", "a": "Open the site in Chrome, tap the install banner or menu → 'Install app'. It lands on the home screen like a native app."},
+      {"q": "Does a PWA work offline?", "a": "A properly built one does — the interface loads offline and submissions sync when connectivity returns."},
+      {"q": "Is a PWA as good as a native app for receipts?", "a": "For capture workflows yes — camera access, offline queuing, and home-screen presence cover everything field staff need."}
+    ],
+    "ar_note": "تثبيت التطبيق كـPWA على أندرويد يضعه على الشاشة الرئيسية بضغطة واحدة دون متجر تطبيقات، مع عمل دون اتصال وكاميرا للإيصالات — وهو أسرع طريق لوضع أداة توثيق المصروفات في جيوب فريق الميدان."
+  },
+  "mobile-apps-for-petty-cash": {
+    "intro": "The right mobile tool turns petty cash from a box into a balance you can see from anywhere. The category spans simple log apps, prepaid card programs, and full expense platforms — the choice depends on whether your problem is documentation, control, or both.",
+    "steps": [
+      {"h": "Diagnose your actual pain", "p": "Lost receipts → capture app. Control gaps → prepaid balance. Multi-site → cloud platform. Don't buy all three."},
+      {"h": "Check the capture workflow", "p": "Receipt photo → auto-extract → categorize: if this takes more than ~15 seconds, field staff will skip it."},
+      {"h": "Verify offline behavior", "p": "Sites and field work lose signal; the app must queue entries offline and sync later."},
+      {"h": "Test the export", "p": "Your data must reach your accountant — CSV or direct sync; check before committing."},
+      {"h": "Pilot with the hardest user", "p": "Give it to your least tech-comfortable staff member for a week — if they adopt it, everyone will."}
+    ],
+    "table": {"caption": "Tool types compared", "head": ["Type", "Best for", "Limitation"], "rows": [
+      ["Log/register apps", "Documentation without changing payment", "Still manual custody of cash"],
+      ["Prepaid card programs", "Control — spend capped at balance", "Needs card acceptance"],
+      ["Full expense platforms", "Multi-user, approvals, reporting", "Cost and setup overhead"],
+      ["Accounting add-ons", "Teams already on that ledger", "Weakest capture UX usually"]
+    ]},
+    "tips": [
+      "The receipt-photo workflow is the feature that determines adoption — test it before anything else.",
+      "Match the tool to your volume: under ~30 expenses/month, a log app suffices; beyond that, automation earns its cost.",
+      "Whatever you choose, the custodian role doesn't disappear — software changes the record-keeping, not the accountability."
+    ],
+    "faq": [
+      {"q": "What should I look for in a petty cash app?", "a": "Fast receipt capture, offline mode, categories, export, and per-user roles — in that order."},
+      {"q": "Can an app replace the physical petty cash box?", "a": "Yes when paired with a prepaid balance — the app holds the records, the card holds the money, and the cash box retires."},
+      {"q": "How do I get field staff to actually use the app?", "a": "Pick the fastest capture flow, install it on their phones yourself, and enforce the same-day rule from week one."}
+    ],
+    "ar_note": "تطبيقات العهدة ثلاثة أنواع: سجل توثيق بسيط، برامج بطاقات مسبقة الدفع بحدود، ومنصات متكاملة. اختر حسب مشكلتك الفعلية: فقدان الإيصالات؟ ضعف الرقابة؟ تعدد المواقع؟ واختبر سرعة التقاط الإيصال قبل كل شيء."
+  },
+  "multilingual-team-expenses": {
+    "intro": "Mixed-language teams create a quiet failure mode: vouchers written in the wrong language, misunderstood categories, and requests denied because the approver couldn't read them. The fix is structural — standardize the fields, not the people.",
+    "steps": [
+      {"h": "Standardize categories in both languages", "p": "A fixed bilingual category list — المواصلات/Transport — removes translation variance entirely."},
+      {"h": "Make evidence language-agnostic", "p": "A receipt photo needs no translation; anchor the process on images, with text fields secondary."},
+      {"h": "Use bilingual voucher templates", "p": "Fields labeled in both languages so anyone can fill or audit either column."},
+      {"h": "Define the record language", "p": "Register entries in one canonical language (usually English or Arabic for Saudi audits) with free-text fields accepting either."},
+      {"h": "Brief the process in both languages", "p": "Five minutes per language at onboarding prevents months of malformed submissions."}
+    ],
+    "table": {"caption": "Multilingual friction points and fixes", "head": ["Problem", "Fix"], "rows": [
+      ["Category inconsistency", "Fixed bilingual dropdown categories"],
+      ["Approver can't read request", "Structured fields + receipt photo over free text"],
+      ["Vouchers in mixed scripts", "Bilingual template, numbers in Arabic numerals either way"],
+      ["Audit confusion", "One canonical register language"],
+      ["Onboarding gaps", "Process briefing in each team language"]
+    ]},
+    "tips": [
+      "Numbers are the universal language — amount, date, and receipt photo carry the record even when the text is imperfect.",
+      "Don't require perfect language in purpose fields; a rough note plus a clear receipt beats a polished fiction.",
+      "For Saudi operations, Arabic category names alongside English keep both staff and ZATCA-facing auditors comfortable."
+    ],
+    "faq": [
+      {"q": "How do I handle expense requests in a language I can't read?", "a": "Structured fields and the receipt photo carry the substance; machine translation handles the purpose note. Never reject on language alone."},
+      {"q": "Should expense categories be bilingual?", "a": "Yes — one fixed list shown in both languages eliminates the biggest source of inconsistent data."},
+      {"q": "What language should the expense register use?", "a": "One canonical language for reporting consistency — but accept receipt evidence in any language, since invoices come as they come."}
+    ],
+    "ar_note": "الفرق متعددة اللغات تحتاج هيكلاً لا ترجمات: قائمة فئات ثنائية اللغة ثابتة، إيصال مصور هو الدليل الأساسي، نموذج سند بعناوين بالعربية والإنجليزية، ولغة موحدة للسجل الرسمي مع قبول الملاحظات بأي لغة."
+  },
+  "petty-cash-for-site": null,
+  "receipt-management": {
+    "intro": "Receipts are where petty cash documentation lives or dies. A receipt photographed at purchase is evidence; a receipt found at month end is archaeology. The system is simple — capture immediately, store centrally, retain properly.",
+    "steps": [
+      {"h": "Capture at the point of purchase", "p": "Photo before leaving the counter — this single habit solves 80% of receipt problems."},
+      {"h": "Meet the content minimum", "p": "Vendor, date, amount, VAT number and amount (for Saudi tax claims), and items — check the photo is legible."},
+      {"h": "File to the transaction, not a folder", "p": "Attach the image to its register entry or voucher — receipts without linkage are orphans."},
+      {"h": "Back up centrally", "p": "Phone photos alone aren't a system; receipts land in shared storage the same day."},
+      {"h": "Retain for the statutory period", "p": "Keep receipts per your tax authority's retention rules — for Saudi ZATCA, years not months."}
+    ],
+    "table": {"caption": "Receipt quality standard", "head": ["Element", "Required"], "rows": [
+      ["Vendor name", "Yes — identifies the supplier"],
+      ["Date", "Yes — ties to the voucher"],
+      ["Amount + currency", "Yes — must match the payout"],
+      ["VAT number + VAT amount", "Needed for input-VAT deduction"],
+      ["Line items", "Preferred — supports categorization"],
+      ["Legibility", "Whole receipt in frame, readable"]
+    ]},
+    "tips": [
+      "Thermal paper fades — photograph every receipt even if you keep the original; the photo outlives the paper.",
+      "Name files by date-vendor-amount ('2026-12-01_AlNahdi_45.00.jpg') if storing loose; better still, let the app attach them.",
+      "Audit the chain monthly: pick five vouchers, verify each has a legible matching receipt — a sample check keeps standards real."
+    ],
+    "faq": [
+      {"q": "Is a photo of a receipt enough for tax purposes?", "a": "In practice yes for most workflows — the image must show vendor, date, amount, and VAT details legibly; keep it for the full retention period."},
+      {"q": "What if a vendor gives no receipt?", "a": "Create a signed voucher documenting vendor, goods, amount, and date — a photo of the goods alongside the voucher strengthens the evidence."},
+      {"q": "How long should receipts be kept?", "a": "Follow your jurisdiction — in Saudi Arabia, tax-relevant records have multi-year retention requirements; digital storage makes this cheap."}
+    ],
+    "ar_note": "إدارة الإيصالات ثلاث قواعد: صورة لحظة الشراء قبل مغادرة المحل، ربط الصورة بقيدها في السجل لا في مجلد منفصل، والاحتفاظ لمدة الالتزام النظامي. الورق الحراري يتلاشى — الصورة تبقى."
+  },
+  "reduce-petty-cash-fraud-digital": {
+    "intro": "Going digital doesn't just reduce petty cash fraud — it removes the physical mechanisms fraud depends on. No cash box means nothing to skim; automatic logs mean nothing to alter; photo receipts mean nothing to fabricate quietly.",
+    "steps": [
+      {"h": "Replace cash with a prepaid balance", "p": "A digital float can't be physically stolen — the balance exists in the system, spendable only through logged channels."},
+      {"h": "Make every spend auto-logged", "p": "Transactions create their own timestamped records; the 'unrecorded payout' disappears as a category."},
+      {"h": "Attach evidence at capture", "p": "Receipt photo linked to the transaction — backdating or fabricating gets structurally harder."},
+      {"h": "Turn on anomaly alerts", "p": "Duplicate receipt detection, unusual amounts, out-of-pattern timing — flagged the same day, not at audit."},
+      {"h": "Keep approvals in-app", "p": "Digital approval trails show who authorized what and when — no ambiguous verbal yeses."}
+    ],
+    "table": {"caption": "How digital closes each fraud channel", "head": ["Fraud channel", "Paper exposure", "Digital closure"], "rows": [
+      ["Cash skimming", "Physical access", "No physical cash exists"],
+      ["Fake receipts", "Paper forgery easy", "Photo + timestamp + OCR cross-check"],
+      ["Unrecorded payouts", "Custodian's word", "Balance math is automatic"],
+      ["Backdated entries", "Rewritable register", "Immutable timestamps"],
+      ["Approval ambiguity", "'He said yes'", "In-app approval trail"]
+    ]},
+    "tips": [
+      "Digital prevents the easy frauds; collusion still needs the human checks — witnessed counts become verification reviews.",
+      "The audit log is the product: immutable history is what makes digital evidence stronger than paper.",
+      "Don't keep a parallel cash float 'just in case' beyond a small emergency fund — two systems means two fraud surfaces."
+    ],
+    "faq": [
+      {"q": "Does digital petty cash eliminate fraud?", "a": "It eliminates the common mechanical frauds — skimming, fake slips, unrecorded payouts. Collusion and social engineering still need human controls."},
+      {"q": "What is the strongest single anti-fraud control?", "a": "Removing physical cash — a prepaid digital balance makes the classic theft literally impossible."},
+      {"q": "Is digital evidence accepted in audits?", "a": "Yes — timestamped logs and photo receipts are generally stronger than paper equivalents, which can be recreated after the fact."}
+    ],
+    "ar_note": "التحول الرقمي لا يقلل احتيال العهدة فقط بل يزيل آلياته المادية: لا صندوق نقدي فلا اختلاس، سجل تلقائي فلا تعديل، إيصال مصور بوقت محدد فلا تزوير هادئ. تبقى رقابة بشرية للتواطؤ فقط."
+  },
+  "set-employee-balances": {
+    "intro": "Per-employee balances distribute petty cash from one communal box to named individual floats — each person's spending visible, capped, and accountable. It's the model that scales past the single-office stage.",
+    "steps": [
+      {"h": "Decide who needs a balance", "p": "Field staff, site supervisors, frequent buyers — not everyone needs a float; restrict to genuine spenders."},
+      {"h": "Size balances by role", "p": "A delivery coordinator needs more than an office clerk — SAR 300–1,000 typical per-person ranges."},
+      {"h": "Set individual caps", "p": "Per-transaction and per-month limits per person, matching their role's real spend pattern."},
+      {"h": "Define the top-up trigger", "p": "Auto-replenish at a threshold (e.g. below 30%) or on a fixed schedule — per person."},
+      {"h": "Review per-person reports monthly", "p": "Individual spend patterns are the audit view — an outlier employee is visible instantly."}
+    ],
+    "table": {"caption": "Example balance structure", "head": ["Role", "Balance", "Monthly cap", "Top-up"], "rows": [
+      ["Office admin (custodian)", "SAR 1,500", "SAR 3,000", "Weekly"],
+      ["Site supervisor", "SAR 1,000", "SAR 2,500", "Below 30%"],
+      ["Delivery/field staff", "SAR 400", "SAR 1,000", "Below 30%"],
+      ["Occasional buyer", "SAR 200", "SAR 400", "On request"]
+    ]},
+    "tips": [
+      "Balances too large recreate the communal box problem at the individual level — start small and raise on demonstrated need.",
+      "Unused balances for 60+ days should return to the pool — dormant floats are risk without benefit.",
+      "Per-employee limits plus aggregate caps prevent 'spread the spend' workarounds across colleagues."
+    ],
+    "faq": [
+      {"q": "Should every employee get a petty cash balance?", "a": "No — only those with recurring legitimate spending. Balance-free staff still submit reimbursement or request through the custodian."},
+      {"q": "How much should each employee's balance be?", "a": "Match two weeks of their typical spend — usually SAR 200–1,000; adjust after the first month of real data."},
+      {"q": "What if an employee leaves with a balance?", "a": "Off-boarding includes balance settlement — cash returned or final expenses reconciled — written into the policy."}
+    ],
+    "ar_note": "الأرصدة الفردية للموظفين توزع العهدة من صندوق جماعي إلى عهد مسماة بحدود واضحة: كل موظف برصيد يتناسب مع دوره، سقف شهري، وتجديد تلقائي عند 30%. لا تعطِ رصيداً إلا لمن يصرف فعلاً."
+  },
+  "year-end-audit-ready": {
+    "intro": "Year-end audit readiness is built in November, not in the week the auditor arrives. For petty cash, readiness means one thing: every disbursement for the year traces to a voucher and a receipt, and the ledger balance equals physical cash.",
+    "steps": [
+      {"h": "Run a full-year completeness check", "p": "Voucher sequences unbroken, register current, every month reconciled — find gaps now, not during fieldwork."},
+      {"h": "Organize vouchers by period", "p": "Monthly bundles, numbered and indexed — auditors sample; make sampling easy."},
+      {"h": "Reconcile the year-end balance", "p": "The final count must match the ledger exactly; resolve every variance before closing."},
+      {"h": "Prepare the policy + custodian records", "p": "Signed policy, custodian acknowledgments, count sheets — the governance evidence auditors ask for first."},
+      {"h": "Document unusual items", "p": "Write the explanation for every variance, write-off, or policy exception while you remember why."}
+    ],
+    "table": {"caption": "Audit-readiness checklist", "head": ["Item", "Ready condition"], "rows": [
+      ["Voucher sequence", "Complete, no gaps, numbered"],
+      ["Receipts", "Photo/original attached to each voucher"],
+      ["Register", "Current, categorized, ties to vouchers"],
+      ["Reconciliations", "Monthly, signed, variance documented"],
+      ["Policy", "Signed, current version on file"],
+      ["Ledger balance", "Equals physical cash at year-end"],
+      ["VAT documentation", "Tax invoices on claimable receipts"]
+    ]},
+    "tips": [
+      "Do a mock audit in November — sampling 20 vouchers for receipts reveals the real state while there's time to fix it.",
+      "The explanation memo is gold: auditors forgive documented anomalies; they don't forgive unexplained ones.",
+      "Close dormant funds before year-end — a forgotten site float with SAR 47 in it still needs reconciliation and documentation."
+    ],
+    "faq": [
+      {"q": "What do auditors check in petty cash?", "a": "Existence (physical count), completeness (voucher sequence), authorization (approvals), and documentation (receipts, register, policy)."},
+      {"q": "How far back should petty cash records be audit-ready?", "a": "The full fiscal year plus your jurisdiction's retention period — organize by month so any period is retrievable."},
+      {"q": "What is the fastest way to fail a petty cash audit?", "a": "Gaps in voucher sequence, unbalanced final count, or missing governance documents — all preventable with a November readiness check."}
+    ],
+    "ar_note": "الاستعداد لتدقيق نهاية السنة يُبنى قبل وصول المدقق: تسلسل سندات مكتمل، كل شهر مسوّى بمحضر موقع، الإيصالات مربوطة بسنداتها، ورصيد دفتر الأستاذ يساوي النقد الفعلي تماماً. جرّب تدقيقاً وهمياً في نوفمبر ليكتشف الفجوات مبكراً."
+  },
+  "5-best-practices-petty-cash": {
+    "intro": "After all the policy detail, petty cash success reduces to five practices. None of them are sophisticated — the discipline is doing all five consistently, which is precisely where most funds fail.",
+    "steps": [
+      {"h": "1. One custodian, always named", "p": "Single accountability is the foundation; shared access is how SAR 40 disappears with nobody responsible."},
+      {"h": "2. Voucher before cash", "p": "Document first, disburse second — reversing the order is how undocumented spend begins."},
+      {"h": "3. Count on a rhythm", "p": "Weekly witnessed counts catch errors while they're small and remind everyone the fund is watched."},
+      {"h": "4. Reconcile before replenishing", "p": "Never pour money into an unbalanced fund — verify, then top up."},
+      {"h": "5. Use the data monthly", "p": "Category totals are a management signal, not bookkeeping trivia — review them like revenue numbers."}
+    ],
+    "table": {"caption": "The five practices, one line each", "head": ["Practice", "The failure it prevents"], "rows": [
+      ["Named custodian", "Shared-access ambiguity"],
+      ["Voucher-first", "Undocumented spend"],
+      ["Weekly counts", "Compounding errors"],
+      ["Reconcile → replenish", "Hidden discrepancies"],
+      ["Monthly review", "Repeating waste"]
+    ]},
+    "tips": [
+      "Post the five practices where the box lives — visible rules get followed.",
+      "Practice 4 is the one everyone skips; it's also the one that keeps the ledger honest.",
+      "When the fund is digital, all five practices still apply — the software is the register, not the control."
+    ],
+    "faq": [
+      {"q": "What is the single most important petty cash practice?", "a": "Voucher-first documentation — it's the habit every other control depends on."},
+      {"q": "How do I get staff to follow petty cash practices?", "a": "Make compliance easier than circumvention: fast payouts, simple vouchers, visible rules — people follow systems that don't slow them."},
+      {"q": "Do these practices apply to digital petty cash?", "a": "Identically — custody, documentation, counting, reconciliation, and review; the medium changes, the control logic doesn't."}
+    ],
+    "ar_note": "أفضل ممارسات العهدة خمس فقط لكنها تحتاج ثباتاً: أمين واحد مسمى، السند قبل النقد، جرد أسبوعي بشاهد، لا تجديد قبل التسوية، ومراجعة فئات المصروفات شهرياً كبيانات إدارية لا كمحاسبة روتينية."
+  },
+  "petty-cash-reconciliation": null
+}
