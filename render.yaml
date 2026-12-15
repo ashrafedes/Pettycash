@@ -312,12 +312,6 @@ services:
         source: /tools/vat-calculator.html
         destination: /en/tools/vat-calculator.html
       # 301 redirects: pruned duplicate articles -> kept canonical article
-      - type: redirect
-        source: /en/articles/*
-        destination: /en/blog.html
-      - type: redirect
-        source: /ar/articles/*
-        destination: /ar/blog.html
     headers:
       # HTML pages — no cache
       - path: /*.html
