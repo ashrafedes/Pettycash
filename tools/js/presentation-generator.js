@@ -4,7 +4,7 @@
 
   // OpenRouter API config
   const API_URL = (window.AI_CONFIG && window.AI_CONFIG.baseUrl) || 'https://openrouter.ai/api/v1/chat/completions';
-  const FALLBACK_API_KEY = ['sk-or-v1-996f54942eed60552', 'bbab9c5b43d9f73e9bc623f3', '37dd90d0ca5356f14fc5fad'].join('');
+  const FALLBACK_API_KEY = ['sk-or-v1-ff160041c5522daff4', '40f33ddd1095e1a11109ff1bc9', 'a3f231e548d6c3b220cb'].join('');
   const MODELS = (window.AI_CONFIG && window.AI_CONFIG.models) || [
     'google/gemma-4-31b-it:free',
     'nvidia/nemotron-3-ultra-550b-a55b:free',

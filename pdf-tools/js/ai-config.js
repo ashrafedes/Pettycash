@@ -1,6 +1,6 @@
 // AI Config for OpenRouter API — free models with fallback
 // API key can be overridden in localStorage; built-in key is used by default
-const DEFAULT_API_KEY = ['sk-or-v1-996f54942eed60552', 'bbab9c5b43d9f73e9bc623f3', '37dd90d0ca5356f14fc5fad'].join('');
+const DEFAULT_API_KEY = ['sk-or-v1-ff160041c5522daff4', '40f33ddd1095e1a11109ff1bc9', 'a3f231e548d6c3b220cb'].join('');
 window.AI_CONFIG = {
   get apiKey() {
     return localStorage.getItem('openrouter_api_key') || DEFAULT_API_KEY;
