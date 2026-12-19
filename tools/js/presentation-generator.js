@@ -3,16 +3,9 @@
   'use strict';
 
   // OpenRouter API config
-  const API_URL = (window.AI_CONFIG && window.AI_CONFIG.baseUrl) || 'https://openrouter.ai/api/v1/chat/completions';
-  const FALLBACK_API_KEY = ['sk-or-v1-ff160041c5522daff4', '40f33ddd1095e1a11109ff1bc9', 'a3f231e548d6c3b220cb'].join('');
-  const MODELS = (window.AI_CONFIG && window.AI_CONFIG.models) || [
-    'google/gemma-4-31b-it:free',
-    'nvidia/nemotron-3-ultra-550b-a55b:free',
-    'nvidia/nemotron-3.5-super-vl:free',
-    'nvidia/nemotron-3.5-lightning:free',
-    'google/gemma-4-26b-a4b-it:free',
-    'openrouter/free'
-  ];
+  const API_URL = (window.AI_CONFIG && window.AI_CONFIG.baseUrl) || 'https://text.pollinations.ai/openai';
+  const FALLBACK_API_KEY = '';
+  const MODELS = (window.AI_CONFIG && window.AI_CONFIG.models) || ['openai', 'openai', 'openai'];
 
   function getApiKey() {
     try {
@@ -117,12 +110,9 @@ Use varied layouts. Keep bullet points concise and impactful.`;
       max_tokens: 4000
     };
 
-    const headers = {
-      'Content-Type': 'application/json',
-      'Authorization': 'Bearer ' + getApiKey(),
-      'HTTP-Referer': window.location.origin,
-      'X-Title': 'PettyCash AI Presentation Generator'
-    };
+    const headers = { 'Content-Type': 'application/json' };
+    const apiKey = getApiKey();
+    if (apiKey) headers['Authorization'] = 'Bearer ' + apiKey;
 
     let lastError = null;
     for (const model of MODELS) {

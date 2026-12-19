@@ -2,11 +2,9 @@
 const ADMIN_PASSWORD = "PettyCash@Admin2026";
 const ADMIN_AUTH_KEY = "pettycash-admin-auth";
 const OPENROUTER_API_KEY_KEY = "pettycash-openrouter-key";
-const OPENROUTER_MODEL = "nvidia/nemotron-3-ultra-550b-a55b:free";
+const OPENROUTER_MODEL = "openai";
 const OPENROUTER_API_KEY_PARTS = [
-  "sk-or-v1-ff160041c5522daff4",
-  "40f33ddd1095e1a11109ff1bc9",
-  "a3f231e548d6c3b220cb"
+
 ];
 const OPENROUTER_API_KEY = OPENROUTER_API_KEY_PARTS.join("");
 
@@ -16,7 +14,7 @@ function getOpenRouterKey() {
     const key = stored ? stored.trim() : "";
     if (key.startsWith("sk-or-v1-") && key.length >= 70) return key;
   } catch (e) {}
-  return OPENROUTER_API_KEY;
+  return "keyless";
 }
 
 function setOpenRouterKey(key) {
@@ -630,14 +628,9 @@ async function translateWithOpenRouter(source) {
   const prompt = JSON.stringify(source);
 
   async function tryTranslate() {
-    const response = await fetch("https://openrouter.ai/api/v1/chat/completions", {
+    const response = await fetch("https://text.pollinations.ai/openai", {
       method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        "Authorization": "Bearer " + apiKey,
-        "HTTP-Referer": location.origin,
-        "X-Title": "Petty Cash Admin"
-      },
+      headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         model: OPENROUTER_MODEL,
         messages: [

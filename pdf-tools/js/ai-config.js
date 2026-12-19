@@ -1,6 +1,6 @@
 // AI Config for OpenRouter API — free models with fallback
 // API key can be overridden in localStorage; built-in key is used by default
-const DEFAULT_API_KEY = ['sk-or-v1-ff160041c5522daff4', '40f33ddd1095e1a11109ff1bc9', 'a3f231e548d6c3b220cb'].join('');
+const DEFAULT_API_KEY = '';
 window.AI_CONFIG = {
   get apiKey() {
     return localStorage.getItem('openrouter_api_key') || DEFAULT_API_KEY;
@@ -8,25 +8,10 @@ window.AI_CONFIG = {
   set apiKey(v) {
     localStorage.setItem('openrouter_api_key', v);
   },
-  baseUrl: 'https://openrouter.ai/api/v1/chat/completions',
-  models: [
-    'google/gemma-4-31b-it:free',
-    'nvidia/nemotron-3-ultra-550b-a55b:free',
-    'nvidia/nemotron-3.5-super-vl:free',
-    'nvidia/nemotron-3.5-lightning:free',
-    'google/gemma-4-26b-a4b-it:free',
-    'openrouter/free'
-  ],
+  baseUrl: 'https://text.pollinations.ai/openai',
+  models: ['openai', 'openai', 'openai'],
 
-  ensureApiKey() {
-    if (this.apiKey) return true;
-    const key = prompt('Enter your OpenRouter API key (free at openrouter.ai):');
-    if (key && key.trim()) {
-      this.apiKey = key.trim();
-      return true;
-    }
-    return false;
-  },
+  ensureApiKey() { return true; },
 
   async chat(messages, onProgress) {
     if (!this.ensureApiKey()) {
@@ -37,12 +22,7 @@ window.AI_CONFIG = {
       try {
         const res = await fetch(this.baseUrl, {
           method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            'Authorization': 'Bearer ' + this.apiKey,
-            'HTTP-Referer': 'https://pettycash.site',
-            'X-Title': 'PettyCash PDF Tools'
-          },
+          headers: Object.assign({ 'Content-Type': 'application/json' }, this.apiKey ? { 'Authorization': 'Bearer ' + this.apiKey } : {}),
           body: JSON.stringify({ model, messages, temperature: 0.3, max_tokens: 2000 })
         });
         if (!res.ok) {
