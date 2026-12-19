@@ -5,7 +5,7 @@
   // OpenRouter API config
   const API_URL = (window.AI_CONFIG && window.AI_CONFIG.baseUrl) || 'https://text.pollinations.ai/openai';
   const FALLBACK_API_KEY = '';
-  const MODELS = (window.AI_CONFIG && window.AI_CONFIG.models) || ['mistral', 'gpt-oss', 'gemini', 'openai'];
+  const MODELS = (window.AI_CONFIG && window.AI_CONFIG.models) || ['openai-fast', 'gpt-oss', 'ovh-reasoning', 'openai'];
 
   function getApiKey() {
     try {
