@@ -2,7 +2,7 @@
 const ADMIN_PASSWORD = "PettyCash@Admin2026";
 const ADMIN_AUTH_KEY = "pettycash-admin-auth";
 const OPENROUTER_API_KEY_KEY = "pettycash-openrouter-key";
-const OPENROUTER_MODEL = "openai";
+const OPENROUTER_MODEL = "mistral";
 const OPENROUTER_API_KEY_PARTS = [
 
 ];

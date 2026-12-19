@@ -9,7 +9,7 @@ window.AI_CONFIG = {
     localStorage.setItem('openrouter_api_key', v);
   },
   baseUrl: 'https://text.pollinations.ai/openai',
-  models: ['openai', 'openai', 'openai'],
+  models: ['mistral', 'gpt-oss', 'gemini', 'openai'],
 
   ensureApiKey() { return true; },
 
