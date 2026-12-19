@@ -2,7 +2,7 @@
 const ADMIN_PASSWORD = "PettyCash@Admin2026";
 const ADMIN_AUTH_KEY = "pettycash-admin-auth";
 const OPENROUTER_API_KEY_KEY = "pettycash-openrouter-key";
-const OPENROUTER_MODEL = "openai-fast";
+const OPENROUTER_MODEL = "chat";
 const OPENROUTER_API_KEY_PARTS = [
 
 ];
@@ -547,7 +547,7 @@ async function translateWithOpenRouter(source) {
   const prompt = JSON.stringify(source);
 
   async function tryTranslate() {
-    const response = await fetch("https://text.pollinations.ai/openai", {
+    const response = await fetch("https://pettycash-chat.onrender.com/chat", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({

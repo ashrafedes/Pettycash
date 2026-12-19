@@ -3,9 +3,9 @@
   'use strict';
 
   // OpenRouter API config
-  const API_URL = (window.AI_CONFIG && window.AI_CONFIG.baseUrl) || 'https://text.pollinations.ai/openai';
+  const API_URL = (window.AI_CONFIG && window.AI_CONFIG.baseUrl) || 'https://pettycash-chat.onrender.com/chat';
   const FALLBACK_API_KEY = '';
-  const MODELS = (window.AI_CONFIG && window.AI_CONFIG.models) || ['openai-fast', 'gpt-oss', 'ovh-reasoning', 'openai'];
+  const MODELS = (window.AI_CONFIG && window.AI_CONFIG.models) || ['chat'];
 
   function getApiKey() {
     try {

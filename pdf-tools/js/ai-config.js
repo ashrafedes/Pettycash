@@ -8,8 +8,8 @@ window.AI_CONFIG = {
   set apiKey(v) {
     localStorage.setItem('openrouter_api_key', v);
   },
-  baseUrl: 'https://text.pollinations.ai/openai',
-  models: ['openai-fast', 'gpt-oss', 'ovh-reasoning', 'openai'],
+  baseUrl: 'https://pettycash-chat.onrender.com/chat',
+  models: ['chat'],
 
   ensureApiKey() { return true; },
 
